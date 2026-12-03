@@ -1,0 +1,169 @@
+.student-transcript {
+  max-width: 72rem;
+  margin: 1.5rem auto;
+  padding: clamp(0.75rem, 3.5vw, 4rem);
+  background: #fff;
+  color: #000;
+  border: 1px solid #d5dce2;
+  font:
+    12px/1.25 Arial,
+    Helvetica,
+    sans-serif;
+}
+
+.transcript-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1rem;
+}
+
+.student-transcript button {
+  background: #173a58;
+  color: #fff;
+  border: 0;
+  border-radius: 0.375rem;
+  padding: 0.65rem 1rem;
+  cursor: pointer;
+}
+
+.transcript-heading h1 {
+  margin: 0 0 1.2em;
+  text-align: center;
+  font-size: 1.15em;
+}
+
+.transcript-identity {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0 1em;
+  margin: 0 0 1em;
+  font-weight: bold;
+}
+
+.transcript-identity dd {
+  margin: 0;
+}
+
+.transcript-identity .transcript-date {
+  margin-top: 1em;
+  font-weight: normal;
+}
+
+.transcript-record h2,
+.transcript-end {
+  font-weight: bold;
+  text-align: center;
+  font-size: 1em;
+  margin: 0 0 0.65em;
+  break-after: avoid;
+}
+
+.transcript-semester {
+  margin-bottom: 1.1em;
+  break-inside: avoid;
+}
+
+.transcript-term,
+.transcript-summary {
+  width: 100%;
+  border-collapse: collapse;
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+}
+
+.transcript-term caption {
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 0.55em;
+}
+
+.transcript-summary {
+  margin-top: 0.75em;
+}
+
+.student-transcript :is(th, td) {
+  padding: 0 0.2em;
+  vertical-align: top;
+  text-align: right;
+  font-weight: normal;
+}
+
+.student-transcript :is(th, td):nth-child(-n + 2) {
+  text-align: left;
+}
+
+.student-transcript thead th {
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
+}
+
+.transcript-term :is(th, td):nth-child(5) {
+  text-align: center;
+}
+
+.transcript-term tbody th {
+  min-width: 5em;
+}
+
+.student-transcript tr {
+  break-inside: avoid;
+}
+
+.student-transcript thead {
+  break-after: avoid;
+}
+
+@media screen and (min-width: 850px), print {
+  .transcript-record {
+    column-count: 2;
+    column-gap: 2.4em;
+  }
+}
+
+@media print {
+  @page {
+    size: letter landscape;
+    margin: 0.62in 0.75in;
+    @top-right {
+      content: "Page " counter(page) " of " counter(pages);
+      font:
+        8pt Arial,
+        Helvetica,
+        sans-serif;
+    }
+  }
+
+  .transcript-navigation,
+  .transcript-actions,
+  .student-transcript button,
+  .flow-ai-widget {
+    display: none !important;
+  }
+
+  html,
+  body:has(.student-transcript) {
+    background: #fff;
+    margin: 0;
+    min-height: 0;
+  }
+
+  .student-transcript {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 8.5pt;
+  }
+
+  .transcript-record {
+    column-fill: auto;
+  }
+
+  .transcript-semester {
+    break-inside: auto;
+  }
+
+  .transcript-summary {
+    break-inside: avoid;
+  }
+}

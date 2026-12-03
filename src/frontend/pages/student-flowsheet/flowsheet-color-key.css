@@ -1,0 +1,55 @@
+.flow-color-key {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid #d9e2ed;
+  border-radius: 16px;
+  background: #fff;
+  color: #263547;
+  max-width: 100%;
+}
+.flow-color-key h2 {
+  margin: 0 0 14px;
+  font-size: 18px;
+  line-height: 1.4;
+}
+.flow-color-key ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 24px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.flow-color-key li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: 100%;
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.flow-color-key .flow-visual-key {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 26px;
+  width: 26px;
+  height: 26px;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 700;
+}
+.flow-color-key-color {
+  color: #52647a;
+}
+@media (max-width: 600px) {
+  .flow-color-key {
+    padding: 16px;
+  }
+  .flow-color-key ul {
+    flex-direction: column;
+  }
+}

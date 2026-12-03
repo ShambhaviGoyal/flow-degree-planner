@@ -1,0 +1,11 @@
+program_id,program_name,course_code,title,credits,professor,meeting_time,location,year,semester,status
+10,Accounting,MGA 301,,,,,,,,NEEDS_CATALOG_AND_SCHEMA_REVIEW
+10,Accounting,MGA 311,,,,,,,,NEEDS_CATALOG_AND_SCHEMA_REVIEW
+10,Accounting,MGA 302,,,,,,,,NEEDS_CATALOG_AND_SCHEMA_REVIEW
+10,Accounting,MGA 312,,,,,,,,NEEDS_CATALOG_AND_SCHEMA_REVIEW
+11,Finance,MGQ 301,,,,,,,,NEEDS_CATALOG_AND_SCHEMA_REVIEW
+11,Finance,MGF 120,,,,,,,,NEEDS_CATALOG_AND_SCHEMA_REVIEW
+11,Finance,MGF 200,,,,,,,,NEEDS_CATALOG_AND_SCHEMA_REVIEW
+11,Finance,MGF 301,,,,,,,,NEEDS_CATALOG_AND_SCHEMA_REVIEW
+12,Information Technology and Management,MGS 101,,,,,,,,NEEDS_CATALOG_AND_SCHEMA_REVIEW
+12,Information Technology and Management,MGS 102,,,,,,,,NEEDS_CATALOG_AND_SCHEMA_REVIEW

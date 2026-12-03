@@ -1,0 +1,5 @@
+program_id,program_name,course_id,course_code,year_number,semester,approval_status,planning_note
+10,Accounting,60,MGA 201,2,Fall,REVIEW_REQUIRED,"Proposed sophomore fall; sequence inferred from prerequisites; verify against 2026 UB catalog/AAR"
+10,Accounting,62,MGA 202,2,Spring,REVIEW_REQUIRED,"Proposed sophomore spring after MGA 201; verify against 2026 UB catalog/AAR"
+11,Finance,55,MTH 131,1,Fall,REVIEW_REQUIRED,"Proposed first-year fall only; alternative calculus pathways may apply; verify 2026 plan"
+11,Finance,54,ECO 181,1,Spring,REVIEW_REQUIRED,"Proposed first-year spring only; exact term NOT confirmed; verify 2026 plan"

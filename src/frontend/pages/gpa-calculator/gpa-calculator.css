@@ -1,0 +1,45 @@
+.gpa-calculator .gpa-card {
+  margin-bottom: 1rem;
+  padding: 1.25rem;
+}
+
+.gpa-card h2 {
+  margin: 0 0 0.75rem;
+}
+
+.gpa-card h3 {
+  margin: 1.25rem 0 0.5rem;
+}
+
+.gpa-card summary,
+.gpa-card dt {
+  font-weight: 600;
+}
+
+.gpa-card dd {
+  margin: 0.25rem 0 0.75rem;
+}
+
+.gpa-table-scroll {
+  overflow-x: auto;
+}
+
+.gpa-card table {
+  border-collapse: collapse;
+}
+
+.gpa-card th,
+.gpa-card td {
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+}
+
+.gpa-card thead th {
+  background: #f1f5f9;
+}
+
+.gpa-card select {
+  font: inherit;
+  padding: 0.35rem;
+}

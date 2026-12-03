@@ -1,0 +1,259 @@
+.flow-visual-page{box-sizing:border-box;max-width:1700px;margin:0 auto;padding:24px 24px 70px;color:#1e293b}
+.flow-visual-page *{box-sizing:border-box}
+.flow-visual-back{display:inline-block;margin-bottom:14px;color:#276096;text-decoration:none;font-weight:600}
+.flow-visual-back:hover{text-decoration:underline}
+.flow-visual-page-header{display:flex;justify-content:space-between;gap:20px;align-items:end;flex-wrap:wrap;margin-bottom:16px}
+.flow-visual-eyebrow{font-size:11px;letter-spacing:.17em;font-weight:800;margin:0 0 7px;color:#617791}
+.flow-visual-page-header h1{margin:0;font-size:clamp(25px,2.6vw,36px);line-height:1.17;font-weight:800;color:#1d3652}
+.flow-visual-page-header h1 span{font-weight:550;color:#4f6680}
+.flow-visual-page-header p:last-child{font-size:13px;color:#64748b;margin:9px 0 0}
+.flow-visual-metrics{display:flex;gap:8px;flex-wrap:wrap}
+.flow-visual-metrics>div{background:#f4f7fb;border:1px solid #dce5ef;border-radius:8px;min-width:101px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.flow-visual-metrics strong{font-size:20px;color:#21486b}
+.flow-visual-metrics small{font-size:10px;color:#627991}
+.flow-visual-demo-note{background:#f3f7fa;border-left:3px solid #8caec9;padding:10px 12px;margin:0 0 12px;color:#475d70;font-size:12px;line-height:1.55}
+.flow-visual-legend{display:flex;align-items:center;flex-wrap:wrap;gap:8px 15px;margin-bottom:14px;font-size:11px;color:#56657a}
+.flow-visual-legend span{display:flex;align-items:center;gap:6px}
+.flow-visual-key{width:11px;height:11px;border:1px solid #acb7c2;display:inline-block}
+.flow-visual-layout{display:grid;grid-template-columns:minmax(0,1fr) 295px;align-items:start;gap:18px}
+.flow-visual-main-column{min-width:0}
+.flow-visual-scroll{width:100%;overflow-x:auto;border:1px solid #c7cdd4;background:#fff}
+.flow-visual-scroll:focus-visible{outline:3px solid #8abaf1;outline-offset:2px}
+.flow-visual-grid{min-width:1024px;display:grid;grid-template-columns:repeat(8,minmax(128px,1fr))}
+.flow-visual-year-heading{grid-column:span 2;background:#46484b;color:#fff;font-size:12px;font-weight:800;padding:9px 7px;border-right:1px solid #a3a5a7}
+.flow-visual-semester-heading,.flow-visual-units-heading{background:#525457;color:#fff;padding:8px 7px;font-weight:750;font-size:12px;border-right:1px solid #a3a5a7;border-top:1px solid #858789}
+.flow-visual-units-heading{font-size:11px;background:#606265}
+.flow-visual-term{min-width:0;min-height:360px;display:flex;flex-direction:column;gap:3px;padding:4px;border-right:1px solid #d7dce0;background:#f8f9fa}
+.flow-visual-term:last-child{border-right:0}
+.flow-visual-empty{padding:22px 6px;color:#9da7b3;font-size:11px;text-align:center;line-height:1.45}
+.flow-visual-tile{display:flex;flex-direction:column;gap:5px;min-height:108px;width:100%;padding:8px;text-align:left;color:#263547;border:1px solid #becbd6;background:#eef2f6;cursor:pointer;font-family:inherit;border-radius:0;transition:box-shadow .12s,border-color .12s}
+.flow-visual-tile:hover{border-color:#4a89bd;box-shadow:inset 0 0 0 1px #4a89bd}
+.flow-visual-tile:focus-visible{outline:3px solid #267fb8;outline-offset:0}
+.flow-visual-tile--selected{outline:2px solid #2362a1;outline-offset:-2px}
+.flow-visual-tile-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:5px;font-size:12px;line-height:1.25}
+.flow-visual-tile-heading strong{font-weight:800}
+.flow-visual-status-symbol{font-size:16px;font-weight:700;line-height:1}
+.flow-visual-tile-title{font-size:10px;line-height:1.45;color:#4b5563;flex-grow:1}
+.flow-visual-tile-bottom{font-size:10px;display:flex;flex-direction:column;gap:3px;color:#1e5a90;font-weight:650}
+.flow-visual-inspector{border:1px solid #bdc8d3;background:#fff;min-height:450px;position:sticky;top:15px}
+.flow-visual-inspector-empty{padding:32px 20px;color:#58677a}
+.flow-visual-inspector-icon{display:block;font-size:32px;margin-bottom:18px;color:#8092a5}
+.flow-visual-inspector h2{font-size:20px;line-height:1.3;font-weight:700;margin:0 0 10px;color:#263747}
+.flow-visual-inspector p{font-size:12px;line-height:1.6}
+.flow-visual-inspector-heading{display:flex;justify-content:space-between;align-items:start;gap:8px;padding:17px 16px 10px;border-bottom:1px solid #e3e9ee}
+.flow-visual-inspector-heading small{display:block;font-size:10px;letter-spacing:.08em;font-weight:750;color:#6686a3;margin-bottom:6px}
+.flow-visual-inspector-heading button{border:1px solid #d0dce4;background:#f6f8fa;border-radius:4px;cursor:pointer;font-size:18px;width:29px;height:29px}
+.flow-visual-inspector-heading p{margin:0 0 6px;color:#5c6c7a}
+.flow-visual-inspector-body{padding:13px 16px}
+.flow-visual-inspector h3{font-size:16px;margin:0 0 7px}
+.flow-visual-inspector-label{font-weight:700;margin:0 0 5px}
+.flow-visual-options{padding:0;margin:9px 0 14px;list-style:none;border-top:1px solid #e5e9ed}
+.flow-visual-options li{border-bottom:1px solid #e5e9ed}
+.flow-visual-options button{display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left;border:0;background:transparent;padding:10px 3px;cursor:pointer;color:#215782;gap:8px;font-family:inherit}
+.flow-visual-options button:hover,.flow-visual-options button:focus-visible{background:#f0f7fe}
+.flow-visual-options strong{font-size:12px;display:block}
+.flow-visual-options small{font-size:11px;color:#677787;display:block;margin-top:3px}
+.flow-visual-helper{padding:10px;background:#f6f9fc;border:1px solid #e3ebf2;color:#60758a;font-size:11px!important}
+.flow-visual-inspector-footer{display:flex;flex-direction:column;gap:5px;border-top:1px solid #e3e9ee;padding-top:14px;margin-top:18px;font-size:12px;color:#3f5366}
+.flow-visual-extra{margin-top:16px;border:1px solid #dce4ec;padding:14px;background:#f8fafc}
+.flow-visual-extra h2{font-size:16px;margin:0 0 10px;color:#334963}
+.flow-visual-extra-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px}
+.flow-visual-alert{border:1px solid #d2dde7;background:#f6f8fb;padding:20px;color:#364f63}
+.flow-visual-dialog-backdrop{position:fixed;inset:0;background:rgba(26,33,44,.55);z-index:9000;display:flex;align-items:center;justify-content:center;padding:18px}
+.flow-visual-dialog{background:white;width:min(650px,100%);max-height:85vh;overflow-y:auto;box-shadow:0 16px 55px rgba(0,0,0,.24);border:1px solid #bbb}
+.flow-visual-dialog-topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#e69e35;color:#fff;border-bottom:3px solid #cf8c20;padding:10px 14px}
+.flow-visual-dialog-topbar h2{font-size:17px;color:#fff;margin:0;font-weight:750}
+.flow-visual-dialog-topbar button{background:#fff;border:1px solid #d3d9e0;color:#914b00;border-radius:3px;font-size:22px;font-weight:800;min-width:29px;height:29px;cursor:pointer}
+.flow-visual-dialog-body{padding:20px 22px;color:#333;font-size:14px}
+.flow-visual-dialog-body h3{font-size:17px;margin:0 0 22px}
+.flow-visual-course-description{line-height:1.7}
+.flow-visual-muted{color:#67798b;font-size:12px;line-height:1.55}
+.flow-visual-course-facts{display:grid;gap:12px;margin:24px 0}
+.flow-visual-course-facts div{display:grid;grid-template-columns:140px 1fr;gap:10px}
+.flow-visual-course-facts dt{font-weight:750}
+.flow-visual-course-facts dd{margin:0}
+@media(max-width:1000px){.flow-visual-layout{grid-template-columns:minmax(0,1fr)}.flow-visual-inspector{position:static;min-height:unset}.flow-visual-inspector-empty{padding:17px 20px}}
+@media(max-width:650px){.flow-visual-page{padding:18px 12px 45px}.flow-visual-metrics>div{min-width:90px}.flow-visual-page-header{align-items:start}.flow-visual-dialog-body{padding:16px}.flow-visual-course-facts div{grid-template-columns:1fr;gap:2px}}
+
+/* v3 degree-progress and elective draft enhancements */
+.flow-v3-demo-control{display:flex;justify-content:space-between;align-items:center;gap:16px;background:#eaf3fc;border:1px solid #c5dbef;border-radius:12px;padding:14px 17px;margin:0 0 16px}
+.flow-v3-demo-control>div{display:flex;flex-direction:column;gap:4px}
+.flow-v3-demo-control strong{color:#163e66;font-size:14px}
+.flow-v3-demo-control span{color:#416585;font-size:12px;line-height:1.5}
+.flow-v3-switch-label{display:flex;align-items:center;gap:10px;white-space:nowrap;background:#fff;padding:8px 11px;border-radius:24px;border:1px solid #b4cce2;cursor:pointer;font-weight:700;color:#224e78;font-size:12px}
+.flow-v3-switch-label input{width:18px;height:18px;accent-color:#2563a8;cursor:pointer}
+.flow-v3-overview{background:#fff;border:1px solid #dce5ed;border-radius:12px;padding:19px 20px;margin-bottom:14px;box-shadow:0 3px 15px rgba(35,64,94,.05)}
+.flow-v3-overview-top{display:flex;align-items:start;justify-content:space-between;gap:14px}
+.flow-v3-small-caps{font-size:10px;font-weight:850;letter-spacing:.15em;color:#4d78a1;margin:0 0 5px}
+.flow-v3-overview h2{margin:0 0 5px;color:#203b59;font-size:21px}
+.flow-v3-overview p:not(.flow-v3-small-caps){font-size:11px;line-height:1.6;color:#667789;margin:0}
+.flow-v3-overview-tag{display:inline-block;font-size:10px;font-weight:800;border-radius:15px;color:#517095;background:#f0f5fa;padding:7px 10px;white-space:nowrap}
+.flow-v3-progress-track{height:12px;background:#e9eef4;border:1px solid #d5e1ea;border-radius:50px;overflow:hidden;margin-top:17px}
+.flow-v3-progress-track>div{height:100%;background:linear-gradient(90deg,#277c5b,#38b88b);border-radius:50px;transition:width .25s ease}
+.flow-v3-progress-legend{font-size:11px;color:#728096;margin:7px 0 16px;text-align:right}
+.flow-v3-stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.flow-v3-stat-grid>div{background:#f7f9fc;border:1px solid #e4eaf0;border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:3px}
+.flow-v3-stat-grid small{font-size:11px;color:#66798a;font-weight:650}
+.flow-v3-stat-grid strong{font-size:26px;letter-spacing:-.03em;color:#203c5a;line-height:1.2}
+.flow-v3-stat-grid span{font-size:10px;color:#8390a0}
+.flow-v3-strong-warning{background:#fff7e9;border-left-color:#dc922d;color:#795018}
+.flow-v3-tile-demo{font-size:8px;letter-spacing:.05em;font-weight:850;color:#536b75}
+.flow-v3-selected-course{font-size:10px;line-height:1.4;color:#1d6994;font-weight:750;padding:4px 5px;background:rgba(255,255,255,.65)}
+.flow-v3-inspector-tip{border-left:3px solid #c6d8e8;padding-left:9px}
+.flow-v3-inspector-status{display:flex;align-items:center;gap:7px;margin-bottom:18px;font-size:12px;font-weight:750;color:#51647b}
+.flow-v3-status-dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:#bbc6d1}
+.flow-v3-current-choice{display:flex;justify-content:space-between;align-items:center;gap:7px;padding:10px;background:#eaf3ff;border:1px solid #bdd6f3;border-radius:6px;font-size:11px;color:#285687;margin:10px 0}
+.flow-v3-current-choice button{border:1px solid #94b6dd;color:#234b70;background:white;border-radius:5px;padding:5px 9px;cursor:pointer;font-size:11px}
+.flow-v3-choice-list{list-style:none;margin:10px 0;padding:0;display:grid;gap:8px}
+.flow-v3-choice-list li{border:1px solid #e0e7ed;border-radius:8px;padding:10px;background:#fbfcfe;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.flow-v3-choice-list li>div:first-child{min-width:0;display:grid;gap:3px}
+.flow-v3-choice-list strong{font-size:12px;color:#274c69}
+.flow-v3-choice-list small{font-size:10px;color:#6d7b88}
+.flow-v3-choice-actions{display:flex;flex-direction:column;align-items:stretch;gap:5px;flex-shrink:0}
+.flow-v3-choice-actions button{background:#fff;border:1px solid #bcd1e5;color:#27628b;border-radius:5px;padding:5px 8px;font-size:11px;font-weight:650;cursor:pointer}
+.flow-v3-choice-actions .flow-v3-choose-btn{background:#2376a8;color:#fff;border-color:#2376a8}
+.flow-v3-choice-actions button:disabled{background:#e8ebef;color:#65798c;border-color:#d5dce2;cursor:default}
+.flow-v3-demo-disclaimer{font-size:11px!important;background:#fff8ea;padding:9px;border:1px solid #eed4a2;border-radius:6px;color:#89601b}
+@media(max-width:850px){.flow-v3-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.flow-v3-demo-control,.flow-v3-overview-top{align-items:stretch;flex-direction:column}.flow-v3-overview-tag{align-self:start}.flow-v3-stat-grid strong{font-size:23px}}
+
+/* Tasks #129/#130: show private student notes without changing the existing layout. */
+.flow-v3-student-comments { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.6; }
+
+/* Student-only, persistent drag-and-drop planning controls */
+.flow-student-drag-controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:14px;margin:12px 0;background:#edf5fc;border:1px solid #b5d1e8;border-radius:8px}
+.flow-student-drag-controls input{width:110px;padding:7px;border:1px solid #8299ad;border-radius:4px}
+.flow-student-drag-controls span{font-size:12px}
+.flow-visual-tile[draggable="true"]{cursor:grab}
+.flow-visual-tile[draggable="true"]:active{cursor:grabbing}
+.flow-visual-term:has(.flow-visual-tile[draggable="true"]){outline-offset:-3px}
+
+
+/* V4: explicit transactional Save and complete Course Catalog details */
+.flow-v4-save-row{display:flex;align-items:center;flex-wrap:wrap;gap:10px;width:100%;margin-top:4px}
+.flow-v4-save-button{background:#176baf;border:1px solid #115b98;color:#fff;padding:10px 18px;border-radius:7px;font-size:13px;font-weight:800;cursor:pointer}
+.flow-v4-save-button:hover:not(:disabled){background:#105486}
+.flow-v4-save-button:disabled{background:#a9bbcb;border-color:#a9bbcb;cursor:not-allowed}
+.flow-v4-discard-button{background:#fff;border:1px solid #7b94a9;color:#2d4b62;padding:10px 14px;border-radius:7px;font-size:13px;font-weight:700;cursor:pointer}
+.flow-v4-discard-button:disabled{opacity:.5;cursor:not-allowed}
+.flow-v4-unsaved{font-size:12px;color:#a45c0a}
+.flow-v4-saved{font-size:12px;color:#21734b}
+.flow-student-drag-controls .flow-v4-instructions{width:100%;line-height:1.6}
+.flow-student-drag-controls .flow-v4-save-message{width:100%;margin:0;font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+.flow-v4-description-heading{margin:19px 0 7px;font-size:14px;color:#2d4358}
+.flow-visual-course-description{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65}
+
+/* V5: compact, collapsed prerequisite review below the full flowsheet. */
+.flow-v5-requisites{margin:18px 0 10px;border:1px solid #c9d9e7;border-radius:9px;background:#f8fbff;color:#243e53;overflow:hidden}
+.flow-v5-requisites-summary{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;padding:11px 14px;cursor:pointer;list-style:none;user-select:none}
+.flow-v5-requisites-summary::-webkit-details-marker{display:none}
+.flow-v5-requisites-summary::after{content:"+";margin-left:auto;color:#376f99;font-size:20px;line-height:1;font-weight:700}
+.flow-v5-requisites[open] .flow-v5-requisites-summary::after{content:"−"}
+.flow-v5-requisites-summary:focus-visible{outline:3px solid #78b5e5;outline-offset:-3px;border-radius:9px}
+.flow-v5-requisites-title{font-size:13px;font-weight:750}
+.flow-v5-requisites-count{font-size:11px;color:#51758d;background:#e9f2f8;padding:3px 8px;border-radius:14px}
+.flow-v5-requisites-content{padding:11px 14px 13px;border-top:1px solid #dfebf4;max-height:min(340px,45vh);overflow-y:auto;line-height:1.5;font-size:12px}
+.flow-v5-requisites-content p{margin:3px 0 9px;font-size:12px}
+.flow-v5-requisites-content ul{padding-left:20px;margin:7px 0}
+.flow-v5-requisites-content>ul>li{margin:8px 0;padding-bottom:8px;border-bottom:1px solid #d8e6ee}
+.flow-v5-requisites-content a{color:#175b95}
+@media(max-width:650px){.flow-v5-requisites-summary{align-items:flex-start}.flow-v5-requisites-content{max-height:40vh}}
+.flow-v5-search-label{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:700;margin:12px 0}
+.flow-v5-search-label input{width:100%;max-width:100%;padding:9px;border:1px solid #9db5c9;border-radius:6px;font:inherit}
+
+/* V5 course selection: keep long eligible-course lists compact and independently scrollable. */
+.flow-v5-choice-scroll {
+  max-height: min(330px, 45vh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 1px solid #dce6ef;
+  border-radius: 9px;
+  background: #f8fbfe;
+  scrollbar-gutter: stable;
+}
+.flow-v5-choice-scroll:focus-visible {
+  outline: 3px solid #78b5e5;
+  outline-offset: 2px;
+}
+.flow-v5-choice-scroll .flow-v3-choice-list {
+  margin: 0;
+  padding: 8px;
+}
+.flow-v5-choice-hint {
+  margin: 8px 0 12px;
+  color: #60758a;
+  font-size: 11px !important;
+  line-height: 1.5;
+}
+@media (max-width: 650px) {
+  .flow-v5-choice-scroll { max-height: min(280px, 40vh); }
+}
+
+/* V5.1 compact pathway selection */
+.flow-v51-rules{margin:12px 0}
+.flow-v51-rules-toggle,.flow-v51-more{border:1px solid #bcd1e5;background:#f4f9fd;color:#175b95;border-radius:7px;padding:9px 12px;cursor:pointer;font-weight:650}
+.flow-v51-rules ul{max-height:180px;overflow:auto;padding-left:20px}
+.flow-v51-save-row{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:12px 0}
+.flow-v51-save-row span{font-size:12px;color:#a14b15}
+.flow-v51-save{background:#2376a8;color:#fff;border:0;border-radius:6px;padding:9px 13px;font-weight:700;cursor:pointer}
+.flow-v51-save:disabled{background:#e8ebef;color:#65798c;cursor:default}
+
+/* Phase 2: match the student dashboard without changing the status colors in the grid. */
+.flow-visual-page { width: min(1440px, 100%); max-width: 1440px; padding: 96px 6.25% 90px; color: #1b1d28; font-family: Inter, Arial, Helvetica, sans-serif; }
+.flow-visual-page-header { align-items: center; gap: 32px; margin-bottom: 32px; }
+.flow-visual-eyebrow { color: #526c86; font-size: 13px; letter-spacing: .09em; }
+.flow-visual-page-header h1, .flow-visual-alert h1 { color: #1b1d28; font-size: clamp(34px, 3.4vw, 46px); line-height: 1.18; letter-spacing: -1.8px; }
+.flow-visual-page-header h1 span { color: #5e6d81; }
+.flow-visual-page-header p:last-child, .flow-visual-alert p { color: #5e6d81; font-size: 18px; line-height: 1.5; }
+.flow-visual-metrics > div { background: transparent; border: 0; border-radius: 0; padding: 4px 12px; }
+.flow-visual-metrics strong { color: #1b1d28; font-size: 24px; }
+.flow-visual-metrics small { color: #5e6d81; font-size: 12px; }
+.flow-visual-scroll, .flow-visual-inspector, .flow-visual-extra, .flow-v3-overview, .flow-visual-alert { border: 1px solid #dfe8f3; border-radius: 14px; background: white; box-shadow: 0 10px 28px rgb(56 77 103 / 7%); }
+.flow-visual-alert { padding: 30px; }
+.flow-visual-alert h1 { margin-bottom: 16px; }
+.flow-visual-inspector { overflow: hidden; }
+.flow-visual-grid { min-width: 1024px; }
+.flow-visual-year-heading, .flow-visual-semester-heading, .flow-visual-units-heading { background: #364957; border-color: #667b8e; }
+.flow-visual-term { background: #f8fafc; }
+.flow-visual-page input:not([type="checkbox"]), .flow-visual-page select, .flow-visual-page textarea { border: 1px solid #c9d6e3; border-radius: 9px; background: white; color: #1b1d28; font: inherit; }
+.flow-visual-page .flow-v4-save-button, .flow-visual-page .flow-v51-save, .flow-visual-page .flow-v3-choose-btn { border: 0; border-radius: 999px; background: #1b1d28; color: white; }
+.flow-visual-page .flow-v4-save-button:hover:not(:disabled), .flow-visual-page .flow-v51-save:hover:not(:disabled), .flow-visual-page .flow-v3-choose-btn:hover:not(:disabled) { background: #303544; }
+.flow-visual-page :focus-visible { outline: 3px solid #53799b; outline-offset: 3px; }
+@media (max-width: 650px) { .flow-visual-page { padding: 48px 6.25% 70px; } .flow-visual-page-header p:last-child, .flow-visual-alert p { font-size: 16px; } }
+.flow-v51-more{margin:8px 0}
+
+/* Phase 7: keep the planning controls and review panels in the dashboard card system. */
+.flow-visual-page-header > div:first-child { flex: 1 1 510px; min-width: 0; }
+.flow-visual-page-header h1 { overflow-wrap: anywhere; }
+.flow-visual-page-header .flow-visual-metrics { flex: 0 1 auto; justify-content: flex-end; gap: 20px; }
+.flow-visual-page-header .flow-visual-metrics > div { min-width: 110px; max-width: 210px; padding: 0; }
+.flow-visual-page-header .flow-visual-metrics small { font-size: 13px; line-height: 1.35; }
+.flow-student-drag-controls { display: block; margin: 0 0 24px; padding: 26px 28px; border: 1px solid #dfe8f3; border-radius: 14px; background: #fff; box-shadow: 0 10px 28px rgb(56 77 103 / 7%); }
+.flow-student-drag-controls h2 { margin: 0 0 20px; color: #1b1d28; font-size: 24px; letter-spacing: -.5px; }
+.flow-admission-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 220px)); gap: 16px 20px; margin-bottom: 20px; }
+.flow-admission-field { display: grid; gap: 8px; min-width: 0; }
+.flow-admission-field label { color: #37485b; font-size: 14px; font-weight: 650; }
+.flow-visual-page .flow-admission-field :is(input, select) { width: 100%; min-height: 44px; padding: 9px 12px; }
+.flow-student-drag-controls .flow-v4-instructions { max-width: 980px; margin: 0 0 12px; color: #5e6d81; font-size: 14px; line-height: 1.6; }
+.flow-student-drag-controls .flow-v4-save-row { margin: 22px 0 16px; gap: 12px; }
+.flow-visual-page .flow-student-drag-controls :is(.flow-v4-save-button, .flow-v4-discard-button) { min-height: 44px; padding: 10px 18px; border-radius: 10px; font-size: 14px; }
+.flow-visual-page .flow-student-drag-controls .flow-v4-discard-button { border: 1px solid #c9d6e3; background: #fff; color: #243d55; }
+.flow-visual-page .flow-student-drag-controls .flow-v4-discard-button:hover:not(:disabled) { background: #eef3f8; }
+.flow-student-drag-controls > a { color: #243d55; font-size: 14px; font-weight: 650; text-underline-offset: 3px; }
+.flow-visual-inspector:has(.flow-visual-inspector-empty) { min-height: 0; }
+.flow-visual-inspector-empty { padding: 26px; color: #5e6d81; }
+.flow-visual-inspector-icon { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 18px; border-radius: 10px; background: #e8eef5; color: #526c86; font-size: 26px; }
+.flow-visual-inspector-empty h2 { color: #1b1d28; font-size: 21px; }
+.flow-visual-inspector-empty p { margin: 0 0 12px; color: #5e6d81; font-size: 14px; line-height: 1.55; }
+.flow-visual-inspector-empty .flow-v3-inspector-tip { margin: 0; font-size: 13px; }
+.flow-visual-page .flow-v5-requisites { margin: 24px 0 10px; border: 1px solid #dfe8f3; border-radius: 14px; background: #fff; color: #243d55; box-shadow: 0 10px 28px rgb(56 77 103 / 7%); }
+.flow-visual-page .flow-v5-requisites-summary { padding: 18px 22px; }
+.flow-visual-page .flow-v5-requisites-title { color: #1b1d28; font-size: 17px; }
+.flow-visual-page .flow-v5-requisites-count { color: #526c86; background: #eef3f8; font-size: 12px; font-weight: 650; }
+.flow-visual-page .flow-v5-requisites-content { padding: 20px 22px; border-top-color: #dfe8f3; font-size: 14px; line-height: 1.6; }
+.flow-visual-page .flow-v5-requisites-content p { margin: 0 0 16px; color: #5e6d81; font-size: 14px; }
+.flow-visual-page .flow-v5-requisites-content > ul > li { margin: 0 0 16px; padding: 0 0 16px; border-bottom-color: #dfe8f3; }
+.flow-visual-page .flow-v5-requisites-content > ul > li:last-child { border-bottom: 0; }
+.flow-visual-page .flow-v5-requisites-content a { color: #245d8b; text-underline-offset: 3px; }
+@media (max-width: 760px) { .flow-visual-page-header .flow-visual-metrics { justify-content: flex-start; width: 100%; } .flow-admission-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .flow-student-drag-controls { padding: 22px 18px; } .flow-admission-fields { grid-template-columns: 1fr; } .flow-visual-page-header .flow-visual-metrics { gap: 16px; } .flow-visual-page-header .flow-visual-metrics > div { min-width: 0; flex: 1 1 120px; } }

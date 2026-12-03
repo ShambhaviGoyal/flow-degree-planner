@@ -1,0 +1,14 @@
+program_id,year_number,semester,requirement,credits_if_fixed,notes
+10,1,Fall,UB Seminar,3,Required generic category; no specific course code
+10,1,Fall,ENG 105 OR Pathway,,Choose ENG 105 (4) OR Pathway (3); example displays ENG 105 in Year 1 Fall
+10,1,Spring,Pathway,3,Pathway category
+10,1,Spring,Pathway (instead of ENG 105 in spring),3,"Selected sample branch: ENG 105 in Fall, Pathway 3 credits in Spring; do not duplicate ENG105"
+10,2,Fall,Scientific Literacy & Inquiry 1,3,General education category
+10,2,Fall,Pathway,3,Pathway category
+10,2,Spring,Pathway,3,First Pathway category
+10,2,Spring,Scientific Literacy & Inquiry 2,3,General education category
+10,2,Spring,Scientific Literacy Lab,1,Lab requirement
+10,2,Spring,Pathway,3,Second Pathway category
+10,3,Spring,Pathway,3,Pathway category
+10,4,Fall,Elective,2,Free elective credits
+10,4,Spring,Finance Elective (MGF 400 Level),3,"Choice of 400-level MGF course, NOT one fixed course"

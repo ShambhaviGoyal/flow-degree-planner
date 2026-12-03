@@ -1,0 +1,30 @@
+program_id,program_name,catalog_year,year_number,semester,course_code,title,credits,source_url,note
+10,Accounting,2026,1,Fall,ECO 181,Introduction to Macroeconomics,4,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,1,Fall,MTH 131,Mathematical Analysis for Management,4,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course; database title may differ (Mathematical Analysis for Business)
+10,Accounting,2026,1,Fall,ENG 105,Writing and Rhetoric,4,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,SAMPLE CHOICE: ENG 105 Fall; alternatively ENG 105 Spring or Pathway per published OR
+10,Accounting,2026,1,Spring,MGG 150,Business and Society,3,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,1,Spring,ECO 182,Introduction to Microeconomics,4,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,1,Spring,PSY 101,Introductory Psychology,3,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,2,Fall,MGA 201,Introduction to Financial Accounting,3,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course; already linked to Accounting
+10,Accounting,2026,2,Fall,MGQ 201,Introduction to Statistics for Analytics,4,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,2,Fall,MGG 303,Communication Literacy 2,3,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,2,Spring,MGA 202,Introduction to Management Accounting,3,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course; already linked to Accounting
+10,Accounting,2026,2,Spring,MGG 215,Career Connections 1,1,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,3,Fall,MGA 301,Intermediate Financial Accounting I: Assets and Income Determination,3,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,3,Fall,MGA 311,Accounting Information Systems,3,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,3,Fall,MGQ 301,Statistical Decisions in Management,3,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,3,Fall,MGG 315,Career Connections 2,1,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,3,Fall,MGS 351,Introduction to Management Information Systems,4,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,3,Spring,MGA 312,Introduction to Data Analytics for Accountants,3,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,3,Spring,MGA 302,Intermediate Financial Accounting II: Equities and Liabilities,3,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,3,Spring,MGO 302,Production and Operations Management,3,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,3,Spring,MGF 301,Corporation Finance,3,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,3,Spring,UBC 399,UB Curriculum Capstone,1,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,4,Fall,MGA 403,Introduction to Federal Income Taxes,3,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,4,Fall,MGT 403,Business Law,3,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,4,Fall,MGA 404,Advanced Financial Accounting,3,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,4,Fall,MGE 302,Applied Economics,3,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,4,Spring,MGO 403,Fundamentals of Strategic Management,3,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,4,Spring,MGB 301,Organizational Behavior and Administration,3,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,4,Spring,MGA 402,Auditing,3,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course
+10,Accounting,2026,4,Spring,MGM 301,Introduction to Marketing,3,https://catalogs.buffalo.edu/preview_program.php?catoid=21&poid=7893&returnto=1177,Required course

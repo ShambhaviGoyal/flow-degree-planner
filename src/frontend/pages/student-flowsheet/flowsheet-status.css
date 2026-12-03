@@ -1,0 +1,51 @@
+/* One authoritative palette for course tiles, key swatches and inspector dots.
+ * Qualify status modifiers with their base class: App.jsx injects the base
+ * flowsheet stylesheet as route CSS after the bundled palette, which otherwise
+ * lets its neutral defaults override status colors. Status colors must win regardless of stylesheet order.
+ */
+
+.flow-visual-tile.flow-visual-tile--completed,
+.flow-visual-key.flow-visual-key--completed,
+.flow-v3-status-dot.flow-v3-status-dot--completed {
+  background: #d4f3de;
+  border-color: #99d2a9;
+}
+
+.flow-visual-tile.flow-visual-tile--in-progress,
+.flow-visual-key.flow-visual-key--in-progress,
+.flow-visual-tile.flow-visual-tile--enrolled,
+.flow-visual-key.flow-visual-key--enrolled,
+.flow-v3-status-dot.flow-v3-status-dot--in-progress,
+.flow-v3-status-dot.flow-v3-status-dot--enrolled {
+  background: #fbf2cb;
+  border-color: #e0cb83;
+}
+
+.flow-visual-tile.flow-visual-tile--planned,
+.flow-visual-key.flow-visual-key--planned,
+.flow-v3-status-dot.flow-v3-status-dot--planned {
+  background: #e3ebff;
+  border-color: #a4bce3;
+}
+
+.flow-visual-tile.flow-visual-tile--missing,
+.flow-visual-key.flow-visual-key--missing,
+.flow-visual-tile.flow-visual-tile--failed,
+.flow-visual-key.flow-visual-key--failed,
+.flow-v3-status-dot.flow-v3-status-dot--missing,
+.flow-v3-status-dot.flow-v3-status-dot--failed {
+  background: #f8dadd;
+  border-color: #d99da6;
+}
+
+.flow-visual-tile.flow-visual-tile--required,
+.flow-visual-key.flow-visual-key--required,
+.flow-v3-status-dot.flow-v3-status-dot--required {
+  background: #eff2f5;
+  border-color: #c1ccd5;
+}
+
+.flow-visual-tile:focus-visible {
+  outline: 3px solid #2362a1;
+  outline-offset: 2px;
+}
