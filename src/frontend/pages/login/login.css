@@ -1,0 +1,206 @@
+.login-page,
+.login-page * {
+  box-sizing: border-box;
+}
+body:has(.login-page) {
+  margin: 0;
+}
+.login-page {
+  min-height: 100vh;
+  padding: 24px 48px 64px;
+  color: #1b1d28;
+  font-family: Inter, Arial, Helvetica, sans-serif;
+  background: linear-gradient(180deg, #fcfcfa, #f3f5f5 40%, #d7e1eb);
+}
+.login-brand {
+  display: inline-flex;
+  width: 76px;
+  height: 48px;
+}
+.login-brand img {
+  width: 76px;
+  height: 48px;
+  object-fit: contain;
+}
+.login-container {
+  min-height: calc(100vh - 136px);
+  display: grid;
+  place-items: center;
+  padding: 32px 16px;
+}
+.login-card {
+  width: min(100%, 430px);
+  padding: 38px 40px;
+  border: 1px solid #dfe8f3;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 10px 28px rgb(56 77 103 / 7%);
+}
+.login-card h1 {
+  margin: 0 0 8px;
+  font-size: 30px;
+  letter-spacing: -0.8px;
+  text-align: center;
+}
+.login-card .subtitle {
+  margin: 0 0 28px;
+  color: #5e6d81;
+  font-size: 15px;
+  text-align: center;
+}
+.account-type-section {
+  margin-bottom: 24px;
+}
+.account-type-label,
+.login-card > label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+.role-selector {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid #dfe8f3;
+  border-radius: 10px;
+  background: #f3f6fa;
+}
+.role-button {
+  flex: 1;
+  min-height: 40px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #5e6d81;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.role-button.active {
+  background: #1b1d28;
+  color: white;
+}
+.login-card input,
+.login-card .login-school-select {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 14px;
+  border: 1px solid #cfd8e3;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: #1b1d28;
+  font: inherit;
+}
+.login-card #email {
+  margin-bottom: 20px;
+}
+.password-container {
+  position: relative;
+  margin-bottom: 16px;
+}
+.password-container input {
+  padding-right: 48px;
+}
+.eye-button {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  padding: 6px;
+  border: 0;
+  background: transparent;
+  color: #1b1d28;
+  cursor: pointer;
+}
+.login-options {
+  margin-bottom: 20px;
+  text-align: right;
+}
+.login-options a,
+.signup-text a {
+  color: #25344e;
+  font-size: 14px;
+  font-weight: 600;
+}
+.logout-notice {
+  margin: 0 0 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #dcfce7;
+  color: #166534;
+  font-size: 13px;
+}
+.error-message {
+  min-height: 18px;
+  margin: 0 0 10px;
+  color: #b42318;
+  font-size: 13px;
+}
+.login-button {
+  width: 100%;
+  min-height: 48px;
+  border: 0;
+  border-radius: 999px;
+  background: #1b1d28;
+  color: white;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.login-button:hover {
+  background: #303544;
+}
+.login-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+.divider {
+  height: 1px;
+  margin: 25px 0 20px;
+  background: #dfe8f3;
+}
+.signup-text {
+  margin: 0;
+  color: #5e6d81;
+  font-size: 14px;
+  text-align: center;
+}
+.login-page :focus-visible {
+  outline: 3px solid #53799b;
+  outline-offset: 3px;
+}
+@media (max-width: 600px) {
+  .login-page {
+    padding: 16px 20px 40px;
+  }
+  .login-container {
+    min-height: calc(100vh - 104px);
+    padding: 24px 0;
+  }
+  .login-card {
+    padding: 30px 24px;
+  }
+}
+
+.login-school-select {
+  margin-bottom: 20px;
+}
+
+/* Dedicated return-link styling, matching the existing login links. */
+.login-page .login-back-to-ub {
+  display: inline-block;
+  font: inherit;
+  color: #25344e;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.login-page .login-back-to-ub:focus-visible {
+  outline: 3px solid #53799b;
+  outline-offset: 3px;
+}
