@@ -1,0 +1,67 @@
+/* Opt-in styles keep native select behavior and existing form actions. */
+.flow-select {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  min-width: 0;
+  min-height: 46px;
+  margin-top: 8px;
+  padding: 10px 14px;
+  border: 1px solid #cfd8e3;
+  border-radius: 9px;
+  background: #fff;
+  color: #1b1d28;
+  font: inherit;
+  line-height: 1.5;
+}
+.flow-primary-button,
+.flow-secondary-button {
+  box-sizing: border-box;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 10px 18px;
+  border: 1px solid #cfd6df;
+  border-radius: 9px;
+  background: #fff;
+  color: #243d55;
+  font: inherit;
+  font-weight: 650;
+  line-height: 1.5;
+  cursor: pointer;
+}
+.flow-primary-button {
+  border-color: #1b1d28;
+  border-radius: 999px;
+  background: #1b1d28;
+  color: #fff;
+}
+.flow-secondary-button:hover:not(:disabled) {
+  background: #eef3f8;
+}
+.flow-primary-button:hover:not(:disabled) {
+  background: #303544;
+}
+.flow-select:focus-visible,
+.flow-primary-button:focus-visible,
+.flow-secondary-button:focus-visible {
+  outline: 3px solid #7aa7d1;
+  outline-offset: 2px;
+}
+.flow-select:disabled,
+.flow-primary-button:disabled,
+.flow-secondary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.flow-select:disabled {
+  background: #f3f5f7;
+}
+.forgot-password-card .flow-select {
+  max-width: none;
+  background: #f8fafc;
+}
+.gpa-card td .flow-select {
+  min-width: 120px;
+  margin-top: 0;
+}

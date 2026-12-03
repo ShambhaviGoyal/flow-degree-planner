@@ -1,0 +1,32 @@
+/* Keep native picker labels, selection, and keyboard behavior. */
+input.flow-file-input[type="file"] {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  font: inherit;
+  color: #243d55;
+}
+input.flow-file-input[type="file"]::file-selector-button {
+  min-height: 44px;
+  margin-right: 12px;
+  padding: 10px 16px;
+  border: 1px solid #cfd6df;
+  border-radius: 9px;
+  background: white;
+  color: #243d55;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+input.flow-file-input[type="file"]:not(:disabled)::file-selector-button:hover {
+  background: #eef3f8;
+}
+input.flow-file-input[type="file"]:focus-visible {
+  outline: 3px solid #7aa7d1;
+  outline-offset: 2px;
+}
+input.flow-file-input[type="file"]:disabled::file-selector-button {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

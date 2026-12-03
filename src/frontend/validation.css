@@ -1,0 +1,20 @@
+.flow-field-error {
+  display: block;
+  color: #a61b1b;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin: 0.35rem 0 0.6rem;
+  overflow-wrap: anywhere;
+}
+
+.flow-calendar-notice {
+  color: #344e67;
+  background: #edf4fa;
+  border: 1px solid #cbdbea;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  margin: 0.5rem 0 1rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
