@@ -1,0 +1,40 @@
+<?php
+require __DIR__ . '/../backend/features/appointments/scheduling.php';
+$failed = 0;
+function blockCheck(bool $ok, string $message): void { global $failed; echo ($ok ? '[PASS] ' : '[FAIL] ') . $message . "\n"; $failed += !$ok; }
+function blockThrows(callable $f, string $class, string $message): void { try { $f(); blockCheck(false, $message); } catch (Throwable $e) { blockCheck($e instanceof $class, $message); } }
+$pdo = new PDO('sqlite::memory:', null, null, [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]);
+$pdo->exec("CREATE TABLE users(id INTEGER PRIMARY KEY,role TEXT,email TEXT);CREATE TABLE students(student_id INTEGER PRIMARY KEY,user_id INTEGER,first_name TEXT,last_name TEXT);CREATE TABLE advisor_availability(advisor_id INTEGER,available_date TEXT,block_index INTEGER,PRIMARY KEY(advisor_id,available_date,block_index));CREATE TABLE appointment_requests(request_id INTEGER PRIMARY KEY AUTOINCREMENT,advisor_id INTEGER,student_user_id INTEGER,meeting_date TEXT,start_block INTEGER,end_block INTEGER,meeting_mode TEXT,building TEXT,room TEXT,notes TEXT,status TEXT);INSERT INTO users VALUES(1,'advisor','advisor@buffalo.edu'),(2,'student','student@buffalo.edu'),(3,'student','other@buffalo.edu'),(4,'advisor','otheradvisor@buffalo.edu');INSERT INTO students VALUES(1,2,'Alex','Student'),(2,3,'Other','Student');");
+$date = (new DateTimeImmutable('now', new DateTimeZone('America/New_York')))->modify('+1 day')->format('Y-m-d');
+$id = blockSlotId(1, $date, 4);
+blockCheck(usesBlockAvailability($pdo), 'detects existing Aptitude block schema');
+foreach ([['slotId'=>'invalid','mode'=>'Online'],['slotId'=>$id,'mode'=>'Online','note'=>str_repeat('x',1001)],['slotId'=>$id,'mode'=>'In person','building'=>'Alfiero','room'=>''],['slotId'=>$id,'mode'=>'In person','building'=>str_repeat('x',151),'room'=>'204'],['slotId'=>$id,'mode'=>'In person','building'=>'Alfiero','room'=>str_repeat('x',101)],['slotId'=>'1:2026-02-30:4','mode'=>'Online'],['slotId'=>'1:2026-10-10:28','mode'=>'Online']] as $input) blockThrows(fn()=>blockRequestInput($input), InvalidArgumentException::class, 'validates table field limits and dates');
+publishAvailability($pdo, 1, [$date.':4',$date.':5']);
+publishAvailability($pdo, 4, [$date.':4']);
+blockCheck(count(blockCalendarData($pdo,2,'student')['slots'])===3, 'loads published slots from existing availability');
+$request=requestAppointment($pdo,2,['slotId'=>$id,'mode'=>'In person','building'=>'Alfiero','room'=>'204','note'=>'Review graduation']);
+$row=$pdo->query('SELECT * FROM appointment_requests')->fetch();
+blockCheck($row['student_user_id']==2 && $row['status']==='pending' && $row['building']==='Alfiero' && $row['room']==='204' && $row['notes']==='Review graduation' && $row['end_block']==5, 'saves pending request with user IDs and separate building and room');
+blockThrows(fn()=>requestAppointment($pdo,3,['slotId'=>$id,'mode'=>'Online']), AppointmentConflict::class, 'prevents duplicate advisor reservation');
+blockThrows(fn()=>requestAppointment($pdo,2,['slotId'=>blockSlotId(4,$date,4),'mode'=>'Online']), AppointmentConflict::class, 'prevents student overlap across advisors');
+blockCheck(count(blockCalendarData($pdo,2,'student')['slots'])===1, 'hides conflicting student and advisor times');
+blockCheck(count(blockCalendarData($pdo,3,'student')['appointments'])===0, 'keeps student meeting history private');
+$meetings=blockCalendarData($pdo,2,'student')['appointments'];
+blockCheck(count($meetings)===1 && $meetings[0]['status']==='Requested' && $meetings[0]['note']==='Review graduation', 'returns saved request in stable frontend contract');
+$advisor=blockCalendarData($pdo,1,'advisor');
+blockCheck(count($advisor['requests'])===1 && $advisor['requests'][0]['first_name']==='Alex', 'advisor sees student details and request');
+blockThrows(fn()=>decideAppointment($pdo,4,$request,'Scheduled'), AppointmentConflict::class, 'prevents another advisor deciding request');
+decideAppointment($pdo,1,$request,'Scheduled');
+blockCheck($pdo->query('SELECT status FROM appointment_requests')->fetchColumn()==='accepted', 'acceptance stores existing accepted enum');
+blockThrows(fn()=>decideAppointment($pdo,1,$request,'Denied'), AppointmentConflict::class, 'rejects repeated decisions');
+$pdo->exec("UPDATE appointment_requests SET status='denied'");
+blockCheck(count(blockCalendarData($pdo,2,'student')['slots'])===3, 'denial reopens slot');
+publishAvailability($pdo,1,[]);
+blockCheck(count(blockCalendarData($pdo,2,'student')['appointments'])===1, 'changing availability preserves saved meeting history');
+blockThrows(fn()=>requestAppointment($pdo,3,['slotId'=>$id,'mode'=>'Online']), AppointmentConflict::class, 'rejects withdrawn availability');
+publishAvailability($pdo,1,[$date.':4']);
+$pdo->exec("CREATE TRIGGER fail_insert BEFORE INSERT ON appointment_requests BEGIN SELECT RAISE(ABORT,'forced failure'); END;");
+blockThrows(fn()=>requestAppointment($pdo,3,['slotId'=>$id,'mode'=>'Online']), PDOException::class, 'reports insert failure');
+blockCheck(!$pdo->inTransaction() && (int)$pdo->query('SELECT COUNT(*) FROM appointment_requests')->fetchColumn()===1, 'rolls back failed request');
+blockCheck(blockTimes('2026-10-10',4,5)[0]==='2026-10-10 13:00:00' && blockTimes('2026-11-10',4,5)[0]==='2026-11-10 14:00:00', 'converts Eastern blocks correctly across DST');
+exit($failed ? 1 : 0);

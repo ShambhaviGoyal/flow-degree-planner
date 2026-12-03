@@ -1,0 +1,1866 @@
+[
+  {
+    "label": "ub Fall 2026 before Eastern midnight",
+    "school": "ub",
+    "now": "2026-08-24T03:59:59Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2026
+    }
+  },
+  {
+    "label": "ub Fall 2026 at Eastern midnight",
+    "school": "ub",
+    "now": "2026-08-24T04:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2026,
+      "estimated": false
+    }
+  },
+  {
+    "label": "ub Winter 2027 before Eastern midnight",
+    "school": "ub",
+    "now": "2026-12-24T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2026
+    }
+  },
+  {
+    "label": "ub Winter 2027 at Eastern midnight",
+    "school": "ub",
+    "now": "2026-12-24T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2027,
+      "estimated": false
+    }
+  },
+  {
+    "label": "ub Spring 2027 before Eastern midnight",
+    "school": "ub",
+    "now": "2027-01-20T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2027
+    }
+  },
+  {
+    "label": "ub Spring 2027 at Eastern midnight",
+    "school": "ub",
+    "now": "2027-01-20T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2027,
+      "estimated": false
+    }
+  },
+  {
+    "label": "ub Summer 2027 before Eastern midnight",
+    "school": "ub",
+    "now": "2027-05-24T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2027
+    }
+  },
+  {
+    "label": "ub Summer 2027 at Eastern midnight",
+    "school": "ub",
+    "now": "2027-05-24T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2027,
+      "estimated": false
+    }
+  },
+  {
+    "label": "ub Winter 2028 before Eastern midnight",
+    "school": "ub",
+    "now": "2027-12-24T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2027
+    }
+  },
+  {
+    "label": "ub Winter 2028 at Eastern midnight",
+    "school": "ub",
+    "now": "2027-12-24T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2028,
+      "estimated": true
+    }
+  },
+  {
+    "label": "ub Spring 2028 before Eastern midnight",
+    "school": "ub",
+    "now": "2028-01-20T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2028
+    }
+  },
+  {
+    "label": "ub Spring 2028 at Eastern midnight",
+    "school": "ub",
+    "now": "2028-01-20T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2028,
+      "estimated": true
+    }
+  },
+  {
+    "label": "ub Summer 2028 before Eastern midnight",
+    "school": "ub",
+    "now": "2028-05-24T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2028
+    }
+  },
+  {
+    "label": "ub Summer 2028 at Eastern midnight",
+    "school": "ub",
+    "now": "2028-05-24T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2028,
+      "estimated": true
+    }
+  },
+  {
+    "label": "ub Fall 2028 before Eastern midnight",
+    "school": "ub",
+    "now": "2028-08-24T03:59:59Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2028
+    }
+  },
+  {
+    "label": "ub Fall 2028 at Eastern midnight",
+    "school": "ub",
+    "now": "2028-08-24T04:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2028,
+      "estimated": true
+    }
+  },
+  {
+    "label": "ub Winter 2030 before Eastern midnight",
+    "school": "ub",
+    "now": "2029-12-24T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2029
+    }
+  },
+  {
+    "label": "ub Winter 2030 at Eastern midnight",
+    "school": "ub",
+    "now": "2029-12-24T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "ub Spring 2030 before Eastern midnight",
+    "school": "ub",
+    "now": "2030-01-20T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2030
+    }
+  },
+  {
+    "label": "ub Spring 2030 at Eastern midnight",
+    "school": "ub",
+    "now": "2030-01-20T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "ub Summer 2030 before Eastern midnight",
+    "school": "ub",
+    "now": "2030-05-24T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2030
+    }
+  },
+  {
+    "label": "ub Summer 2030 at Eastern midnight",
+    "school": "ub",
+    "now": "2030-05-24T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "ub Fall 2030 before Eastern midnight",
+    "school": "ub",
+    "now": "2030-08-24T03:59:59Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2030
+    }
+  },
+  {
+    "label": "ub Fall 2030 at Eastern midnight",
+    "school": "ub",
+    "now": "2030-08-24T04:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "ub Winter 2040 before Eastern midnight",
+    "school": "ub",
+    "now": "2039-12-24T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2039
+    }
+  },
+  {
+    "label": "ub Winter 2040 at Eastern midnight",
+    "school": "ub",
+    "now": "2039-12-24T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2040,
+      "estimated": true
+    }
+  },
+  {
+    "label": "ub Spring 2040 before Eastern midnight",
+    "school": "ub",
+    "now": "2040-01-20T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2040
+    }
+  },
+  {
+    "label": "ub Spring 2040 at Eastern midnight",
+    "school": "ub",
+    "now": "2040-01-20T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2040,
+      "estimated": true
+    }
+  },
+  {
+    "label": "ub Summer 2040 before Eastern midnight",
+    "school": "ub",
+    "now": "2040-05-24T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2040
+    }
+  },
+  {
+    "label": "ub Summer 2040 at Eastern midnight",
+    "school": "ub",
+    "now": "2040-05-24T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2040,
+      "estimated": true
+    }
+  },
+  {
+    "label": "ub Fall 2040 before Eastern midnight",
+    "school": "ub",
+    "now": "2040-08-24T03:59:59Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2040
+    }
+  },
+  {
+    "label": "ub Fall 2040 at Eastern midnight",
+    "school": "ub",
+    "now": "2040-08-24T04:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2040,
+      "estimated": true
+    }
+  },
+  {
+    "label": "ub Winter 2100 before Eastern midnight",
+    "school": "ub",
+    "now": "2099-12-24T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2099
+    }
+  },
+  {
+    "label": "ub Winter 2100 at Eastern midnight",
+    "school": "ub",
+    "now": "2099-12-24T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2100,
+      "estimated": true
+    }
+  },
+  {
+    "label": "ub Spring 2100 before Eastern midnight",
+    "school": "ub",
+    "now": "2100-01-20T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2100
+    }
+  },
+  {
+    "label": "ub Spring 2100 at Eastern midnight",
+    "school": "ub",
+    "now": "2100-01-20T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2100,
+      "estimated": true
+    }
+  },
+  {
+    "label": "ub Summer 2100 before Eastern midnight",
+    "school": "ub",
+    "now": "2100-05-24T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2100
+    }
+  },
+  {
+    "label": "ub Summer 2100 at Eastern midnight",
+    "school": "ub",
+    "now": "2100-05-24T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2100,
+      "estimated": true
+    }
+  },
+  {
+    "label": "ub Fall 2100 before Eastern midnight",
+    "school": "ub",
+    "now": "2100-08-24T03:59:59Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2100
+    }
+  },
+  {
+    "label": "ub Fall 2100 at Eastern midnight",
+    "school": "ub",
+    "now": "2100-08-24T04:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2100,
+      "estimated": true
+    }
+  },
+  {
+    "label": "ub rollover/continued operation 2027-05-01T03:59:59Z",
+    "school": "ub",
+    "now": "2027-05-01T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2027,
+      "estimated": false
+    }
+  },
+  {
+    "label": "ub rollover/continued operation 2027-05-01T04:00:00Z",
+    "school": "ub",
+    "now": "2027-05-01T04:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2027,
+      "estimated": false
+    }
+  },
+  {
+    "label": "ub rollover/continued operation 2030-01-01T04:59:59Z",
+    "school": "ub",
+    "now": "2030-01-01T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "ub rollover/continued operation 2030-01-01T05:00:00Z",
+    "school": "ub",
+    "now": "2030-01-01T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "ub rollover/continued operation 2030-12-31T17:00:00Z",
+    "school": "ub",
+    "now": "2030-12-31T17:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2031,
+      "estimated": true
+    }
+  },
+  {
+    "label": "buffalo-state Summer 2026 before Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2026-05-26T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2026
+    }
+  },
+  {
+    "label": "buffalo-state Summer 2026 at Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2026-05-26T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2026,
+      "estimated": false
+    }
+  },
+  {
+    "label": "buffalo-state Fall 2026 before Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2026-08-31T03:59:59Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2026
+    }
+  },
+  {
+    "label": "buffalo-state Fall 2026 at Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2026-08-31T04:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2026,
+      "estimated": false
+    }
+  },
+  {
+    "label": "buffalo-state Winter 2027 before Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2027-01-04T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2026
+    }
+  },
+  {
+    "label": "buffalo-state Winter 2027 at Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2027-01-04T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2027,
+      "estimated": false
+    }
+  },
+  {
+    "label": "buffalo-state Spring 2027 before Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2027-01-25T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2027
+    }
+  },
+  {
+    "label": "buffalo-state Spring 2027 at Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2027-01-25T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2027,
+      "estimated": false
+    }
+  },
+  {
+    "label": "buffalo-state Winter 2028 before Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2028-01-04T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2027
+    }
+  },
+  {
+    "label": "buffalo-state Winter 2028 at Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2028-01-04T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2028,
+      "estimated": true
+    }
+  },
+  {
+    "label": "buffalo-state Spring 2028 before Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2028-01-25T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2028
+    }
+  },
+  {
+    "label": "buffalo-state Spring 2028 at Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2028-01-25T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2028,
+      "estimated": true
+    }
+  },
+  {
+    "label": "buffalo-state Summer 2028 before Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2028-05-26T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2028
+    }
+  },
+  {
+    "label": "buffalo-state Summer 2028 at Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2028-05-26T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2028,
+      "estimated": true
+    }
+  },
+  {
+    "label": "buffalo-state Fall 2028 before Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2028-08-31T03:59:59Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2028
+    }
+  },
+  {
+    "label": "buffalo-state Fall 2028 at Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2028-08-31T04:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2028,
+      "estimated": true
+    }
+  },
+  {
+    "label": "buffalo-state Winter 2030 before Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2030-01-04T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2029
+    }
+  },
+  {
+    "label": "buffalo-state Winter 2030 at Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2030-01-04T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "buffalo-state Spring 2030 before Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2030-01-25T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2030
+    }
+  },
+  {
+    "label": "buffalo-state Spring 2030 at Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2030-01-25T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "buffalo-state Summer 2030 before Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2030-05-26T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2030
+    }
+  },
+  {
+    "label": "buffalo-state Summer 2030 at Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2030-05-26T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "buffalo-state Fall 2030 before Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2030-08-31T03:59:59Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2030
+    }
+  },
+  {
+    "label": "buffalo-state Fall 2030 at Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2030-08-31T04:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "buffalo-state Winter 2040 before Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2040-01-04T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2039
+    }
+  },
+  {
+    "label": "buffalo-state Winter 2040 at Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2040-01-04T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2040,
+      "estimated": true
+    }
+  },
+  {
+    "label": "buffalo-state Spring 2040 before Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2040-01-25T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2040
+    }
+  },
+  {
+    "label": "buffalo-state Spring 2040 at Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2040-01-25T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2040,
+      "estimated": true
+    }
+  },
+  {
+    "label": "buffalo-state Summer 2040 before Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2040-05-26T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2040
+    }
+  },
+  {
+    "label": "buffalo-state Summer 2040 at Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2040-05-26T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2040,
+      "estimated": true
+    }
+  },
+  {
+    "label": "buffalo-state Fall 2040 before Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2040-08-31T03:59:59Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2040
+    }
+  },
+  {
+    "label": "buffalo-state Fall 2040 at Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2040-08-31T04:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2040,
+      "estimated": true
+    }
+  },
+  {
+    "label": "buffalo-state Winter 2100 before Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2100-01-04T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2099
+    }
+  },
+  {
+    "label": "buffalo-state Winter 2100 at Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2100-01-04T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2100,
+      "estimated": true
+    }
+  },
+  {
+    "label": "buffalo-state Spring 2100 before Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2100-01-25T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2100
+    }
+  },
+  {
+    "label": "buffalo-state Spring 2100 at Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2100-01-25T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2100,
+      "estimated": true
+    }
+  },
+  {
+    "label": "buffalo-state Summer 2100 before Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2100-05-26T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2100
+    }
+  },
+  {
+    "label": "buffalo-state Summer 2100 at Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2100-05-26T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2100,
+      "estimated": true
+    }
+  },
+  {
+    "label": "buffalo-state Fall 2100 before Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2100-08-31T03:59:59Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2100
+    }
+  },
+  {
+    "label": "buffalo-state Fall 2100 at Eastern midnight",
+    "school": "buffalo-state",
+    "now": "2100-08-31T04:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2100,
+      "estimated": true
+    }
+  },
+  {
+    "label": "buffalo-state rollover/continued operation 2027-05-01T03:59:59Z",
+    "school": "buffalo-state",
+    "now": "2027-05-01T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2027,
+      "estimated": false
+    }
+  },
+  {
+    "label": "buffalo-state rollover/continued operation 2027-05-01T04:00:00Z",
+    "school": "buffalo-state",
+    "now": "2027-05-01T04:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2027,
+      "estimated": false
+    }
+  },
+  {
+    "label": "buffalo-state rollover/continued operation 2030-01-01T04:59:59Z",
+    "school": "buffalo-state",
+    "now": "2030-01-01T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2029,
+      "estimated": true
+    }
+  },
+  {
+    "label": "buffalo-state rollover/continued operation 2030-01-01T05:00:00Z",
+    "school": "buffalo-state",
+    "now": "2030-01-01T05:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2029,
+      "estimated": true
+    }
+  },
+  {
+    "label": "buffalo-state rollover/continued operation 2030-12-31T17:00:00Z",
+    "school": "buffalo-state",
+    "now": "2030-12-31T17:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "stony-brook Fall 2026 before Eastern midnight",
+    "school": "stony-brook",
+    "now": "2026-08-24T03:59:59Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2026
+    }
+  },
+  {
+    "label": "stony-brook Fall 2026 at Eastern midnight",
+    "school": "stony-brook",
+    "now": "2026-08-24T04:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2026,
+      "estimated": false
+    }
+  },
+  {
+    "label": "stony-brook Winter 2027 before Eastern midnight",
+    "school": "stony-brook",
+    "now": "2027-01-05T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2026
+    }
+  },
+  {
+    "label": "stony-brook Winter 2027 at Eastern midnight",
+    "school": "stony-brook",
+    "now": "2027-01-05T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2027,
+      "estimated": false
+    }
+  },
+  {
+    "label": "stony-brook Spring 2027 before Eastern midnight",
+    "school": "stony-brook",
+    "now": "2027-01-25T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2027
+    }
+  },
+  {
+    "label": "stony-brook Spring 2027 at Eastern midnight",
+    "school": "stony-brook",
+    "now": "2027-01-25T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2027,
+      "estimated": false
+    }
+  },
+  {
+    "label": "stony-brook Summer 2027 before Eastern midnight",
+    "school": "stony-brook",
+    "now": "2027-05-22T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2027
+    }
+  },
+  {
+    "label": "stony-brook Summer 2027 at Eastern midnight",
+    "school": "stony-brook",
+    "now": "2027-05-22T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2027,
+      "estimated": false
+    }
+  },
+  {
+    "label": "stony-brook Winter 2028 before Eastern midnight",
+    "school": "stony-brook",
+    "now": "2028-01-05T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2027
+    }
+  },
+  {
+    "label": "stony-brook Winter 2028 at Eastern midnight",
+    "school": "stony-brook",
+    "now": "2028-01-05T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2028,
+      "estimated": true
+    }
+  },
+  {
+    "label": "stony-brook Spring 2028 before Eastern midnight",
+    "school": "stony-brook",
+    "now": "2028-01-25T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2028
+    }
+  },
+  {
+    "label": "stony-brook Spring 2028 at Eastern midnight",
+    "school": "stony-brook",
+    "now": "2028-01-25T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2028,
+      "estimated": true
+    }
+  },
+  {
+    "label": "stony-brook Summer 2028 before Eastern midnight",
+    "school": "stony-brook",
+    "now": "2028-05-22T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2028
+    }
+  },
+  {
+    "label": "stony-brook Summer 2028 at Eastern midnight",
+    "school": "stony-brook",
+    "now": "2028-05-22T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2028,
+      "estimated": true
+    }
+  },
+  {
+    "label": "stony-brook Fall 2028 before Eastern midnight",
+    "school": "stony-brook",
+    "now": "2028-08-24T03:59:59Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2028
+    }
+  },
+  {
+    "label": "stony-brook Fall 2028 at Eastern midnight",
+    "school": "stony-brook",
+    "now": "2028-08-24T04:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2028,
+      "estimated": true
+    }
+  },
+  {
+    "label": "stony-brook Winter 2030 before Eastern midnight",
+    "school": "stony-brook",
+    "now": "2030-01-05T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2029
+    }
+  },
+  {
+    "label": "stony-brook Winter 2030 at Eastern midnight",
+    "school": "stony-brook",
+    "now": "2030-01-05T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "stony-brook Spring 2030 before Eastern midnight",
+    "school": "stony-brook",
+    "now": "2030-01-25T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2030
+    }
+  },
+  {
+    "label": "stony-brook Spring 2030 at Eastern midnight",
+    "school": "stony-brook",
+    "now": "2030-01-25T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "stony-brook Summer 2030 before Eastern midnight",
+    "school": "stony-brook",
+    "now": "2030-05-22T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2030
+    }
+  },
+  {
+    "label": "stony-brook Summer 2030 at Eastern midnight",
+    "school": "stony-brook",
+    "now": "2030-05-22T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "stony-brook Fall 2030 before Eastern midnight",
+    "school": "stony-brook",
+    "now": "2030-08-24T03:59:59Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2030
+    }
+  },
+  {
+    "label": "stony-brook Fall 2030 at Eastern midnight",
+    "school": "stony-brook",
+    "now": "2030-08-24T04:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "stony-brook Winter 2040 before Eastern midnight",
+    "school": "stony-brook",
+    "now": "2040-01-05T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2039
+    }
+  },
+  {
+    "label": "stony-brook Winter 2040 at Eastern midnight",
+    "school": "stony-brook",
+    "now": "2040-01-05T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2040,
+      "estimated": true
+    }
+  },
+  {
+    "label": "stony-brook Spring 2040 before Eastern midnight",
+    "school": "stony-brook",
+    "now": "2040-01-25T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2040
+    }
+  },
+  {
+    "label": "stony-brook Spring 2040 at Eastern midnight",
+    "school": "stony-brook",
+    "now": "2040-01-25T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2040,
+      "estimated": true
+    }
+  },
+  {
+    "label": "stony-brook Summer 2040 before Eastern midnight",
+    "school": "stony-brook",
+    "now": "2040-05-22T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2040
+    }
+  },
+  {
+    "label": "stony-brook Summer 2040 at Eastern midnight",
+    "school": "stony-brook",
+    "now": "2040-05-22T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2040,
+      "estimated": true
+    }
+  },
+  {
+    "label": "stony-brook Fall 2040 before Eastern midnight",
+    "school": "stony-brook",
+    "now": "2040-08-24T03:59:59Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2040
+    }
+  },
+  {
+    "label": "stony-brook Fall 2040 at Eastern midnight",
+    "school": "stony-brook",
+    "now": "2040-08-24T04:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2040,
+      "estimated": true
+    }
+  },
+  {
+    "label": "stony-brook Winter 2100 before Eastern midnight",
+    "school": "stony-brook",
+    "now": "2100-01-05T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2099
+    }
+  },
+  {
+    "label": "stony-brook Winter 2100 at Eastern midnight",
+    "school": "stony-brook",
+    "now": "2100-01-05T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2100,
+      "estimated": true
+    }
+  },
+  {
+    "label": "stony-brook Spring 2100 before Eastern midnight",
+    "school": "stony-brook",
+    "now": "2100-01-25T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2100
+    }
+  },
+  {
+    "label": "stony-brook Spring 2100 at Eastern midnight",
+    "school": "stony-brook",
+    "now": "2100-01-25T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2100,
+      "estimated": true
+    }
+  },
+  {
+    "label": "stony-brook Summer 2100 before Eastern midnight",
+    "school": "stony-brook",
+    "now": "2100-05-22T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2100
+    }
+  },
+  {
+    "label": "stony-brook Summer 2100 at Eastern midnight",
+    "school": "stony-brook",
+    "now": "2100-05-22T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2100,
+      "estimated": true
+    }
+  },
+  {
+    "label": "stony-brook Fall 2100 before Eastern midnight",
+    "school": "stony-brook",
+    "now": "2100-08-24T03:59:59Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2100
+    }
+  },
+  {
+    "label": "stony-brook Fall 2100 at Eastern midnight",
+    "school": "stony-brook",
+    "now": "2100-08-24T04:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2100,
+      "estimated": true
+    }
+  },
+  {
+    "label": "stony-brook rollover/continued operation 2027-05-01T03:59:59Z",
+    "school": "stony-brook",
+    "now": "2027-05-01T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2027,
+      "estimated": false
+    }
+  },
+  {
+    "label": "stony-brook rollover/continued operation 2027-05-01T04:00:00Z",
+    "school": "stony-brook",
+    "now": "2027-05-01T04:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2027,
+      "estimated": false
+    }
+  },
+  {
+    "label": "stony-brook rollover/continued operation 2030-01-01T04:59:59Z",
+    "school": "stony-brook",
+    "now": "2030-01-01T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2029,
+      "estimated": true
+    }
+  },
+  {
+    "label": "stony-brook rollover/continued operation 2030-01-01T05:00:00Z",
+    "school": "stony-brook",
+    "now": "2030-01-01T05:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2029,
+      "estimated": true
+    }
+  },
+  {
+    "label": "stony-brook rollover/continued operation 2030-12-31T17:00:00Z",
+    "school": "stony-brook",
+    "now": "2030-12-31T17:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "binghamton Fall 2026 before Eastern midnight",
+    "school": "binghamton",
+    "now": "2026-08-18T03:59:59Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2026
+    }
+  },
+  {
+    "label": "binghamton Fall 2026 at Eastern midnight",
+    "school": "binghamton",
+    "now": "2026-08-18T04:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2026,
+      "estimated": false
+    }
+  },
+  {
+    "label": "binghamton Winter 2027 before Eastern midnight",
+    "school": "binghamton",
+    "now": "2026-12-17T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2026
+    }
+  },
+  {
+    "label": "binghamton Winter 2027 at Eastern midnight",
+    "school": "binghamton",
+    "now": "2026-12-17T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2027,
+      "estimated": false
+    }
+  },
+  {
+    "label": "binghamton Spring 2027 before Eastern midnight",
+    "school": "binghamton",
+    "now": "2027-01-19T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2027
+    }
+  },
+  {
+    "label": "binghamton Spring 2027 at Eastern midnight",
+    "school": "binghamton",
+    "now": "2027-01-19T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2027,
+      "estimated": false
+    }
+  },
+  {
+    "label": "binghamton Summer 2027 before Eastern midnight",
+    "school": "binghamton",
+    "now": "2027-05-24T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2027
+    }
+  },
+  {
+    "label": "binghamton Summer 2027 at Eastern midnight",
+    "school": "binghamton",
+    "now": "2027-05-24T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2027,
+      "estimated": false
+    }
+  },
+  {
+    "label": "binghamton Winter 2028 before Eastern midnight",
+    "school": "binghamton",
+    "now": "2027-12-17T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2027
+    }
+  },
+  {
+    "label": "binghamton Winter 2028 at Eastern midnight",
+    "school": "binghamton",
+    "now": "2027-12-17T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2028,
+      "estimated": true
+    }
+  },
+  {
+    "label": "binghamton Spring 2028 before Eastern midnight",
+    "school": "binghamton",
+    "now": "2028-01-19T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2028
+    }
+  },
+  {
+    "label": "binghamton Spring 2028 at Eastern midnight",
+    "school": "binghamton",
+    "now": "2028-01-19T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2028,
+      "estimated": true
+    }
+  },
+  {
+    "label": "binghamton Summer 2028 before Eastern midnight",
+    "school": "binghamton",
+    "now": "2028-05-24T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2028
+    }
+  },
+  {
+    "label": "binghamton Summer 2028 at Eastern midnight",
+    "school": "binghamton",
+    "now": "2028-05-24T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2028,
+      "estimated": true
+    }
+  },
+  {
+    "label": "binghamton Fall 2028 before Eastern midnight",
+    "school": "binghamton",
+    "now": "2028-08-18T03:59:59Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2028
+    }
+  },
+  {
+    "label": "binghamton Fall 2028 at Eastern midnight",
+    "school": "binghamton",
+    "now": "2028-08-18T04:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2028,
+      "estimated": true
+    }
+  },
+  {
+    "label": "binghamton Winter 2030 before Eastern midnight",
+    "school": "binghamton",
+    "now": "2029-12-17T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2029
+    }
+  },
+  {
+    "label": "binghamton Winter 2030 at Eastern midnight",
+    "school": "binghamton",
+    "now": "2029-12-17T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "binghamton Spring 2030 before Eastern midnight",
+    "school": "binghamton",
+    "now": "2030-01-19T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2030
+    }
+  },
+  {
+    "label": "binghamton Spring 2030 at Eastern midnight",
+    "school": "binghamton",
+    "now": "2030-01-19T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "binghamton Summer 2030 before Eastern midnight",
+    "school": "binghamton",
+    "now": "2030-05-24T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2030
+    }
+  },
+  {
+    "label": "binghamton Summer 2030 at Eastern midnight",
+    "school": "binghamton",
+    "now": "2030-05-24T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "binghamton Fall 2030 before Eastern midnight",
+    "school": "binghamton",
+    "now": "2030-08-18T03:59:59Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2030
+    }
+  },
+  {
+    "label": "binghamton Fall 2030 at Eastern midnight",
+    "school": "binghamton",
+    "now": "2030-08-18T04:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "binghamton Winter 2040 before Eastern midnight",
+    "school": "binghamton",
+    "now": "2039-12-17T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2039
+    }
+  },
+  {
+    "label": "binghamton Winter 2040 at Eastern midnight",
+    "school": "binghamton",
+    "now": "2039-12-17T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2040,
+      "estimated": true
+    }
+  },
+  {
+    "label": "binghamton Spring 2040 before Eastern midnight",
+    "school": "binghamton",
+    "now": "2040-01-19T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2040
+    }
+  },
+  {
+    "label": "binghamton Spring 2040 at Eastern midnight",
+    "school": "binghamton",
+    "now": "2040-01-19T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2040,
+      "estimated": true
+    }
+  },
+  {
+    "label": "binghamton Summer 2040 before Eastern midnight",
+    "school": "binghamton",
+    "now": "2040-05-24T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2040
+    }
+  },
+  {
+    "label": "binghamton Summer 2040 at Eastern midnight",
+    "school": "binghamton",
+    "now": "2040-05-24T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2040,
+      "estimated": true
+    }
+  },
+  {
+    "label": "binghamton Fall 2040 before Eastern midnight",
+    "school": "binghamton",
+    "now": "2040-08-18T03:59:59Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2040
+    }
+  },
+  {
+    "label": "binghamton Fall 2040 at Eastern midnight",
+    "school": "binghamton",
+    "now": "2040-08-18T04:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2040,
+      "estimated": true
+    }
+  },
+  {
+    "label": "binghamton Winter 2100 before Eastern midnight",
+    "school": "binghamton",
+    "now": "2099-12-17T04:59:59Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2099
+    }
+  },
+  {
+    "label": "binghamton Winter 2100 at Eastern midnight",
+    "school": "binghamton",
+    "now": "2099-12-17T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2100,
+      "estimated": true
+    }
+  },
+  {
+    "label": "binghamton Spring 2100 before Eastern midnight",
+    "school": "binghamton",
+    "now": "2100-01-19T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2100
+    }
+  },
+  {
+    "label": "binghamton Spring 2100 at Eastern midnight",
+    "school": "binghamton",
+    "now": "2100-01-19T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2100,
+      "estimated": true
+    }
+  },
+  {
+    "label": "binghamton Summer 2100 before Eastern midnight",
+    "school": "binghamton",
+    "now": "2100-05-24T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2100
+    }
+  },
+  {
+    "label": "binghamton Summer 2100 at Eastern midnight",
+    "school": "binghamton",
+    "now": "2100-05-24T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2100,
+      "estimated": true
+    }
+  },
+  {
+    "label": "binghamton Fall 2100 before Eastern midnight",
+    "school": "binghamton",
+    "now": "2100-08-18T03:59:59Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2100
+    }
+  },
+  {
+    "label": "binghamton Fall 2100 at Eastern midnight",
+    "school": "binghamton",
+    "now": "2100-08-18T04:00:00Z",
+    "expected": {
+      "term": "Fall",
+      "year": 2100,
+      "estimated": true
+    }
+  },
+  {
+    "label": "binghamton rollover/continued operation 2027-05-01T03:59:59Z",
+    "school": "binghamton",
+    "now": "2027-05-01T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2027,
+      "estimated": false
+    }
+  },
+  {
+    "label": "binghamton rollover/continued operation 2027-05-01T04:00:00Z",
+    "school": "binghamton",
+    "now": "2027-05-01T04:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2027,
+      "estimated": false
+    }
+  },
+  {
+    "label": "binghamton rollover/continued operation 2030-01-01T04:59:59Z",
+    "school": "binghamton",
+    "now": "2030-01-01T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "binghamton rollover/continued operation 2030-01-01T05:00:00Z",
+    "school": "binghamton",
+    "now": "2030-01-01T05:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2030,
+      "estimated": true
+    }
+  },
+  {
+    "label": "binghamton rollover/continued operation 2030-12-31T17:00:00Z",
+    "school": "binghamton",
+    "now": "2030-12-31T17:00:00Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2031,
+      "estimated": true
+    }
+  },
+  {
+    "label": "ub Spring 2030 before Eastern midnight",
+    "school": "ub",
+    "now": "2030-01-10T04:59:59Z",
+    "expected": {
+      "term": "Winter",
+      "year": 2030
+    },
+    "overrides": [
+      {
+        "term": "Spring",
+        "year": 2030,
+        "startsOn": "2030-01-10"
+      },
+      {
+        "term": "Spring",
+        "year": 2031,
+        "startsOn": "2031-01-20"
+      },
+      {
+        "term": "Summer",
+        "year": 2030,
+        "startsOn": "2030-06-02"
+      },
+      {
+        "term": "Summer",
+        "year": 2031,
+        "startsOn": "2031-05-24"
+      }
+    ]
+  },
+  {
+    "label": "ub Spring 2030 at Eastern midnight",
+    "school": "ub",
+    "now": "2030-01-10T05:00:00Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2030,
+      "estimated": false
+    },
+    "overrides": [
+      {
+        "term": "Spring",
+        "year": 2030,
+        "startsOn": "2030-01-10"
+      },
+      {
+        "term": "Spring",
+        "year": 2031,
+        "startsOn": "2031-01-20"
+      },
+      {
+        "term": "Summer",
+        "year": 2030,
+        "startsOn": "2030-06-02"
+      },
+      {
+        "term": "Summer",
+        "year": 2031,
+        "startsOn": "2031-05-24"
+      }
+    ]
+  },
+  {
+    "label": "ub Summer 2030 before Eastern midnight",
+    "school": "ub",
+    "now": "2030-06-02T03:59:59Z",
+    "expected": {
+      "term": "Spring",
+      "year": 2030
+    },
+    "overrides": [
+      {
+        "term": "Spring",
+        "year": 2030,
+        "startsOn": "2030-01-10"
+      },
+      {
+        "term": "Spring",
+        "year": 2031,
+        "startsOn": "2031-01-20"
+      },
+      {
+        "term": "Summer",
+        "year": 2030,
+        "startsOn": "2030-06-02"
+      },
+      {
+        "term": "Summer",
+        "year": 2031,
+        "startsOn": "2031-05-24"
+      }
+    ]
+  },
+  {
+    "label": "ub Summer 2030 at Eastern midnight",
+    "school": "ub",
+    "now": "2030-06-02T04:00:00Z",
+    "expected": {
+      "term": "Summer",
+      "year": 2030,
+      "estimated": false
+    },
+    "overrides": [
+      {
+        "term": "Spring",
+        "year": 2030,
+        "startsOn": "2030-01-10"
+      },
+      {
+        "term": "Spring",
+        "year": 2031,
+        "startsOn": "2031-01-20"
+      },
+      {
+        "term": "Summer",
+        "year": 2030,
+        "startsOn": "2030-06-02"
+      },
+      {
+        "term": "Summer",
+        "year": 2031,
+        "startsOn": "2031-05-24"
+      }
+    ]
+  },
+  {
+    "label": "February29 estimate clamps to February28 in non-leap year",
+    "school": "ub",
+    "now": "2033-02-28T05:00:00Z",
+    "overrides": [
+      {
+        "term": "Spring",
+        "year": 2032,
+        "startsOn": "2032-02-29"
+      }
+    ],
+    "expected": {
+      "term": "Spring",
+      "year": 2033,
+      "startsOn": "2033-02-28",
+      "estimated": true
+    }
+  }
+]

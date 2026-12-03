@@ -1,0 +1,526 @@
+body:has(.advising-page) {
+  margin: 0;
+  background: #f5f7fa;
+  color: #1b293d;
+  font-family: Inter, system-ui, sans-serif;
+}
+.advising-page {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 36px 32px 64px;
+}
+.advising-page * {
+  box-sizing: border-box;
+}
+.advising-eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  font-weight: 750;
+  color: #526882;
+  margin: 0 0 10px;
+}
+.advising-page h1 {
+  font-size: 32px;
+  letter-spacing: -0.03em;
+  margin: 0 0 8px;
+}
+.advising-page-heading p:last-child {
+  margin: 0;
+  color: #617086;
+}
+.advising-workspace {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  background: white;
+  border: 1px solid #dbe2eb;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px #20365306;
+}
+.advising-sidebar {
+  background: #fbfcfe;
+  border-right: 1px solid #e2e7ef;
+  padding: 24px 16px;
+  min-width: 0;
+}
+.advising-sidebar h2 {
+  font-size: 15px;
+  margin: 0 8px 24px;
+}
+.advising-sidebar h2 > span {
+  font-size: 12px;
+  color: #526882;
+  padding: 3px 7px;
+  background: #eaf0f7;
+  border-radius: 6px;
+  margin-left: 6px;
+}
+.advising-sidebar label {
+  font-size: 12px;
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+.advising-sidebar input {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #cdd7e4;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  font: inherit;
+  font-size: 13px;
+}
+.advising-thread {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  text-align: left;
+  border: 1px solid transparent;
+  background: transparent;
+  border-radius: 10px;
+  padding: 14px 10px;
+  cursor: pointer;
+  color: #1b293d;
+  font: inherit;
+}
+.advising-thread[aria-pressed="true"] {
+  background: #eaf1f9;
+  border-color: #d4e1f0;
+}
+.advising-thread > span:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+}
+.advising-thread strong,
+.advising-thread small {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.advising-thread strong {
+  font-size: 14px;
+}
+.advising-thread small {
+  color: #596e86;
+  font-size: 11px;
+  margin-top: 5px;
+}
+.advising-avatar {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  background: #dae6f3;
+  color: #385579;
+  border-radius: 50%;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+.advising-conversation {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.advising-conversation-header {
+  padding: 22px 26px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid #e5eaf0;
+}
+.advising-conversation-header h2 {
+  font-size: 16px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.advising-conversation-header p {
+  font-size: 12px;
+  color: #627389;
+  margin: 5px 0 0;
+}
+.advising-private {
+  margin-left: auto;
+  white-space: nowrap;
+  color: #526882;
+  font-size: 11px;
+  border: 1px solid #dbe2eb;
+  padding: 6px 9px;
+  border-radius: 6px;
+}
+.advising-history {
+  height: 380px;
+  flex: 0 0 380px;
+  min-width: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.advising-empty {
+  text-align: center;
+  margin: auto;
+  max-width: 350px;
+  color: #66768a;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.advising-empty h3 {
+  color: #263b56;
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+.advising-empty-icon {
+  display: inline-flex;
+  width: 48px;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  font-size: 25px;
+  background: #edf3fa;
+  color: #4a6c96;
+}
+.advising-message {
+  flex: 0 0 auto;
+  min-width: 0;
+  width: fit-content;
+  max-width: min(78%, 36rem);
+  align-self: flex-start;
+}
+.advising-message-mine {
+  align-self: flex-end;
+}
+.advising-message-meta {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 7px;
+  font-size: 11px;
+  color: #66768a;
+}
+.advising-message-meta strong {
+  color: #455c78;
+}
+.advising-message p {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.65;
+  font-size: 14px;
+  background: #f0f3f7;
+  border-radius: 2px 12px 12px;
+  padding: 13px 17px;
+}
+.advising-message-mine p {
+  background: #243e61;
+  color: white;
+  border-radius: 12px 2px 12px 12px;
+}
+.advising-composer {
+  padding: 20px 26px;
+  border-top: 1px solid #e5eaf0;
+}
+.advising-composer label {
+  display: block;
+  font-size: 12px;
+  font-weight: 650;
+  margin-bottom: 8px;
+}
+.advising-composer textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 90px;
+  max-height: 240px;
+  padding: 12px;
+  border: 1px solid #cdd7e4;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 14px;
+  color: #1b293d;
+}
+.advising-composer-footer {
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+.advising-composer small {
+  color: #66768a;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.advising-composer button,
+.advising-error button {
+  background: #243e61;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.advising-page button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.advising-page :is(button, a, input, textarea, [tabindex]):focus-visible {
+  outline: 3px solid #527fae;
+  outline-offset: 3px;
+}
+.advising-composer [role="status"] {
+  font-size: 12px;
+  color: #286044;
+}
+.advising-composer #advising-send-error {
+  margin: 8px 0 0;
+  color: #a12a35;
+  font-size: 13px;
+}
+.advising-error {
+  padding: 16px 24px;
+  background: #fff3f3;
+  color: #902c36;
+  font-size: 13px;
+}
+.advising-error button {
+  margin-left: 12px;
+}
+.advising-no-assignment {
+  padding: 64px 24px;
+  text-align: center;
+  background: white;
+  border: 1px solid #dbe2eb;
+  border-radius: 16px;
+}
+.advising-no-assignment p {
+  color: #627389;
+}
+.advising-no-assignment a {
+  color: #243e61;
+}
+@media (max-width: 760px) {
+  .advising-page {
+    padding: 24px 16px 40px;
+  }
+  .advising-workspace {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .advising-sidebar {
+    border-right: 0;
+    border-bottom: 1px solid #e2e7ef;
+    padding: 16px;
+  }
+  .advising-sidebar h2 {
+    margin: 0 0 12px;
+  }
+  .advising-thread-list {
+    max-height: 165px;
+    overflow-y: auto;
+  }
+  .advising-conversation-header {
+    padding: 18px 16px;
+  }
+  .advising-private {
+    display: none;
+  }
+  .advising-history {
+    height: 330px;
+    flex-basis: 330px;
+    padding: 20px 16px;
+  }
+  .advising-message {
+    max-width: 90%;
+  }
+  .advising-composer {
+    padding: 16px;
+  }
+  .advising-composer-footer {
+    align-items: flex-start;
+  }
+  .advising-composer-footer button {
+    padding: 12px;
+  }
+}
+
+.advising-message-meta button,
+.advising-edited {
+  border: 0;
+  background: transparent;
+  padding: 3px 0;
+  color: #46648a;
+  font: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.advising-message-meta button {
+  margin-left: auto;
+}
+.advising-edited {
+  display: block;
+  font-size: 11px;
+  margin-top: 5px;
+}
+.advising-message-mine .advising-edited {
+  margin-left: auto;
+}
+.advising-message-editing {
+  width: min(78%, 36rem);
+}
+.advising-message-editor {
+  padding: 12px;
+  border: 1px solid #b9cbe0;
+  border-radius: 10px;
+  background: #f7faff;
+}
+.advising-message-editor label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.advising-message-editor textarea {
+  display: block;
+  width: 100%;
+  min-height: 100px;
+  max-height: 250px;
+  resize: vertical;
+  padding: 10px;
+  border: 1px solid #b9cbe0;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 14px;
+}
+.advising-message-editor small {
+  display: block;
+  color: #526882;
+  font-size: 11px;
+  margin-top: 8px;
+}
+.advising-edit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 12px;
+}
+.advising-edit-actions button {
+  min-height: 36px;
+  padding: 8px 12px;
+  border: 1px solid #bac9db;
+  background: white;
+  border-radius: 6px;
+  color: #243e61;
+  cursor: pointer;
+}
+.advising-edit-actions button[type="submit"],
+.advising-history-close {
+  background: #243e61;
+  color: white;
+}
+.advising-edit-error {
+  margin-top: 12px;
+  color: #a12a35;
+  font-size: 12px;
+}
+.advising-history-dialog {
+  box-sizing: border-box;
+  width: min(560px, calc(100vw - 32px));
+  max-height: 80vh;
+  overflow-y: auto;
+  border: 1px solid #dbe2eb;
+  border-radius: 16px;
+  padding: 24px;
+  color: #1b293d;
+  font-family: Inter, system-ui, sans-serif;
+}
+.advising-history-dialog::backdrop {
+  background: #16253b88;
+}
+.advising-history-dialog header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+.advising-history-dialog h2 {
+  margin: 0;
+  font-size: 20px;
+}
+.advising-history-dialog header p {
+  color: #617086;
+  font-size: 13px;
+  margin: 8px 0;
+}
+.advising-history-dialog header button {
+  border: 0;
+  background: #edf2f8;
+  border-radius: 50%;
+  min-width: 36px;
+  height: 36px;
+  font-size: 22px;
+  cursor: pointer;
+}
+.advising-history-dialog ol {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+.advising-history-dialog li {
+  margin-bottom: 18px;
+  border-left: 2px solid #d7e2ef;
+  padding-left: 14px;
+}
+.advising-history-dialog li:last-child {
+  border-color: #243e61;
+}
+.advising-history-dialog li > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: baseline;
+  font-size: 12px;
+}
+.advising-history-dialog time {
+  font-size: 11px;
+  color: #617086;
+}
+.advising-history-dialog li p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #f0f4f9;
+  border-radius: 8px;
+  padding: 12px;
+  line-height: 1.6;
+  font-size: 14px;
+}
+.advising-history-close {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 18px;
+  float: right;
+  cursor: pointer;
+}
+.advising-history-dialog button:focus-visible {
+  outline: 3px solid #527fae;
+  outline-offset: 3px;
+}
+@media (max-width: 760px) {
+  .advising-message-editing {
+    width: 90%;
+  }
+  .advising-history-dialog {
+    padding: 20px;
+  }
+}

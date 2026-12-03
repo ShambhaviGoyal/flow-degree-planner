@@ -1,0 +1,43 @@
+<?php
+require __DIR__.'/../backend/features/appointments/scheduling.php';
+$failed=0;
+function checkAppointment($value,$message){global $failed;echo ($value?'[PASS] ':'[FAIL] ').$message."\n";$failed+=!$value;}
+function appointmentThrows(callable $f,string $class,string $message){try{$f();checkAppointment(false,$message);}catch(Throwable $e){checkAppointment($e instanceof $class,$message);}}
+checkAppointment(appointmentAccess([], 'student')===401,'requires authentication');
+checkAppointment(appointmentAccess(['user_id'=>1,'role'=>'advisor'],'student')===403,'rejects the wrong role');
+checkAppointment(appointmentAccess(['user_id'=>1,'role'=>'student'],'student')===null,'allows student sessions');
+foreach([['slotId'=>0,'mode'=>'Online'],['slotId'=>1,'mode'=>'Unknown'],['slotId'=>1,'mode'=>'In person','location'=>''],['slotId'=>1,'mode'=>'Online','note'=>str_repeat('x',2001)],['slotId'=>1,'mode'=>'Online','note'=>[]]] as $input)appointmentThrows(fn()=>appointmentInput($input),InvalidArgumentException::class,'rejects invalid request fields');
+checkAppointment(appointmentInput(['slotId'=>1,'mode'=>'Online','location'=>'ignored'])['location']==='Online','online requests ignore proposed rooms');
+$now=new DateTimeImmutable('2026-10-09 00:00:00',new DateTimeZone('UTC'));
+$blocks=availabilityBlocks(['2026-10-10:4','2026-10-10:4'],$now);
+checkAppointment(count($blocks)===1&&$blocks[0]===['2026-10-10 13:00:00','2026-10-10 13:30:00'],'deduplicates 30-minute Eastern blocks and stores UTC');
+$winter=availabilityBlocks(['2026-11-10:4'],$now);
+checkAppointment($winter[0][0]==='2026-11-10 14:00:00','handles Eastern daylight saving offset changes');
+foreach([['2026-02-30:4'],['2026-10-10:28'],['2026-10-08:4'],['2027-10-10:4'],['bad']] as $keys)appointmentThrows(fn()=>availabilityBlocks($keys,$now),InvalidArgumentException::class,'rejects invalid, past, or out-of-range availability');
+$pdo=new PDO('sqlite::memory:',null,null,[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION,PDO::ATTR_DEFAULT_FETCH_MODE=>PDO::FETCH_ASSOC]);
+$pdo->exec('CREATE TABLE users(id INTEGER PRIMARY KEY,role TEXT);CREATE TABLE students(student_id INTEGER PRIMARY KEY,user_id INTEGER UNIQUE);CREATE TABLE advisor_availability(slot_id INTEGER PRIMARY KEY AUTOINCREMENT,advisor_user_id INTEGER,starts_at TEXT,ends_at TEXT,active INTEGER,UNIQUE(advisor_user_id,starts_at));CREATE TABLE appointments(appointment_id INTEGER PRIMARY KEY AUTOINCREMENT,advisor_user_id INTEGER,student_id INTEGER,slot_id INTEGER,starts_at TEXT,ends_at TEXT,status TEXT,meeting_mode TEXT,location TEXT,student_note TEXT);INSERT INTO users VALUES(1,"advisor"),(2,"student"),(3,"student"),(4,"advisor");INSERT INTO students VALUES(1,2),(2,3);');
+$tomorrow=(new DateTimeImmutable('now',new DateTimeZone('America/New_York')))->modify('+1 day')->format('Y-m-d');
+publishAvailability($pdo,1,[$tomorrow.':4',$tomorrow.':5']);
+checkAppointment((int)$pdo->query('SELECT COUNT(*) FROM advisor_availability WHERE active=1')->fetchColumn()===2,'persists advisor availability');
+$slot=(int)$pdo->query('SELECT slot_id FROM advisor_availability ORDER BY slot_id LIMIT 1')->fetchColumn();
+$id=requestAppointment($pdo,2,['slotId'=>$slot,'mode'=>'In person','location'=>'Alfiero 204','note'=>'Discuss prerequisites']);
+$row=$pdo->query('SELECT * FROM appointments')->fetch();
+checkAppointment($row['status']==='Requested'&&$row['student_note']==='Discuss prerequisites'&&$row['location']==='Alfiero 204','saves a pending request with its note and location');
+appointmentThrows(fn()=>requestAppointment($pdo,3,['slotId'=>$slot,'mode'=>'Online']),AppointmentConflict::class,'prevents two students booking the same slot');
+appointmentThrows(fn()=>decideAppointment($pdo,4,$id,'Scheduled'),AppointmentConflict::class,'another advisor cannot change the request');
+decideAppointment($pdo,1,$id,'Scheduled');
+checkAppointment($pdo->query('SELECT status FROM appointments')->fetchColumn()==='Scheduled','advisor acceptance confirms the appointment');
+appointmentThrows(fn()=>decideAppointment($pdo,1,$id,'Denied'),AppointmentConflict::class,'prevents stale repeated decisions');
+$pdo->exec("UPDATE appointments SET status='Denied'");
+$id2=requestAppointment($pdo,3,['slotId'=>$slot,'mode'=>'Online']);
+checkAppointment($id2>$id,'a denied slot can be requested again');
+$pdo->exec("UPDATE appointments SET status='Denied'");
+publishAvailability($pdo,1,[]);
+appointmentThrows(fn()=>requestAppointment($pdo,2,['slotId'=>$slot,'mode'=>'Online']),AppointmentConflict::class,'withdrawn availability is not bookable');
+publishAvailability($pdo,1,[$tomorrow.':4']);
+checkAppointment((int)$pdo->query('SELECT COUNT(*) FROM advisor_availability')->fetchColumn()===2,'republishing does not duplicate slots');
+$pdo->exec("CREATE TRIGGER fail_request BEFORE INSERT ON appointments BEGIN SELECT RAISE(ABORT,'forced failure'); END;");
+$count=(int)$pdo->query('SELECT COUNT(*) FROM appointments')->fetchColumn();
+appointmentThrows(fn()=>requestAppointment($pdo,2,['slotId'=>$slot,'mode'=>'Online']),PDOException::class,'reports database errors');
+checkAppointment(!$pdo->inTransaction()&&(int)$pdo->query('SELECT COUNT(*) FROM appointments')->fetchColumn()===$count,'failed request rolls back its transaction');
+exit($failed?1:0);
