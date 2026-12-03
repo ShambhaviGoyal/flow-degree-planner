@@ -1,0 +1,203 @@
+.flow-ai {
+  max-width: 900px;
+  min-width: 0;
+  margin: 0 auto;
+  padding: 102px 6.25% 96px;
+}
+
+.flow-ai-intro {
+  margin-bottom: 32px;
+}
+
+.flow-ai-eyebrow {
+  margin-bottom: 12px;
+  color: #526c86;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.flow-ai-intro h1 {
+  color: #1b1d28;
+}
+
+.flow-ai-intro > p:last-child {
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.flow-ai-chat {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 24px;
+}
+
+.flow-ai-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 320px;
+  max-height: 480px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.flow-ai-message {
+  max-width: 82%;
+  padding: 12px 16px;
+  border-radius: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.flow-ai-message.is-assistant {
+  align-self: flex-start;
+  background: #eef2f6;
+  color: #1b1d28;
+}
+
+.flow-ai-message.is-user {
+  align-self: flex-end;
+  background: #1f4e79;
+  color: #fff;
+}
+
+.flow-ai-message p {
+  white-space: pre-wrap;
+}
+
+.flow-ai-message.is-error {
+  align-self: flex-start;
+  background: #fdecea;
+  color: #7a1c14;
+}
+
+.flow-ai-disclaimer {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.flow-ai-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+
+.flow-ai-new-chat {
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: #1f4e79;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.flow-ai-sender {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+.flow-ai-typing {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.flow-ai-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.flow-ai-suggestions button {
+  padding: 8px 14px;
+  border: 1px solid #d5e0eb;
+  border-radius: 999px;
+  background: #fff;
+  color: #1f4e79;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.flow-ai-suggestions button:hover:not(:disabled) {
+  background: #eef2f6;
+}
+
+.flow-ai-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.flow-ai-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.flow-ai-form input {
+  flex: 1 1 240px;
+  min-width: 0;
+  min-height: 46px;
+  padding: 10px 14px;
+  border: 1px solid #b9c7d6;
+  border-radius: 10px;
+  background: #fff;
+  color: #1b1d28;
+  font: inherit;
+}
+
+.flow-ai-form button {
+  min-height: 46px;
+  padding: 10px 24px;
+  border: 0;
+  border-radius: 10px;
+  background: #1f4e79;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.flow-ai-form button:disabled,
+.flow-ai-suggestions button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.flow-ai-new-chat:focus-visible,
+.flow-ai button:focus-visible,
+.flow-ai input:focus-visible {
+  outline: 3px solid #7aa7d1;
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .flow-ai {
+    padding: 88px 16px 64px;
+  }
+
+  .flow-ai-chat {
+    padding: 16px;
+  }
+
+  .flow-ai-message {
+    max-width: 94%;
+  }
+}
