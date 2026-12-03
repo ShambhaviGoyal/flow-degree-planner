@@ -1,0 +1,55 @@
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+
+# JetBrains IDEs: WebStorm, PhpStorm, IntelliJ
+.idea/
+*.iml
+*.iws
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs
+dist/
+build/
+out/
+
+# Cache/temp files
+.cache/
+.tmp/
+tmp/
+temp/
+
+# PHP dependency metadata/cache
+composer.lock
+.phpunit.result.cache
+
+# XAMPP/local server files
+xampp-control.log
+.env
+database_information.php
+flow_ai_config.php
+
+# Generated React registration page
+/src/app/
+
+# Python packaging caches
+__pycache__/
+*.pyc
+
+# Private persistent attachment storage configuration
+interest_group_uploads.php
