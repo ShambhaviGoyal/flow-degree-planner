@@ -1,0 +1,160 @@
+.planner-page .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.planner-link,
+.planner-page button,
+.planner-error button {
+  padding: 8px 14px;
+  border: 1px solid #c9d6e4;
+  border-radius: 999px;
+  background: #fff;
+  color: #1b1d28;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.planner-page button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.planner-page button.planner-primary {
+  border-color: #1b1d28;
+  background: #1b1d28;
+  color: #fff;
+}
+.planner-card {
+  margin-bottom: 16px;
+  padding: 16px 20px;
+}
+.planner-card h2 {
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+.planner-form {
+  display: grid;
+  gap: 12px;
+  max-width: 560px;
+}
+.planner-form label {
+  display: grid;
+  gap: 4px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.planner-form input,
+.planner-form select,
+.planner-form textarea {
+  padding: 8px 10px;
+  border: 1px solid #c9d6e4;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 400;
+}
+.planner-form-buttons {
+  display: flex;
+  gap: 8px;
+}
+.planner-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.planner-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 14px;
+  align-items: start;
+  padding: 14px 0;
+  border-bottom: 1px solid #e1e7ef;
+}
+.planner-item:last-child {
+  border-bottom: 0;
+}
+.planner-item.done .planner-title {
+  color: #6b7a8d;
+  text-decoration: line-through;
+}
+.planner-title {
+  margin: 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.planner-notes {
+  margin: 4px 0 0;
+  color: #4a5668;
+  font-size: 15px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+.planner-due {
+  margin: 6px 0 0;
+  color: #6b7a8d;
+  font-size: 13px;
+}
+.planner-badge,
+.planner-state {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #e8eef6;
+  color: #2f5d8c;
+  font-size: 12px;
+  font-weight: 600;
+}
+.planner-state.overdue {
+  background: #fef3f2;
+  color: #b42318;
+}
+.planner-state.today,
+.planner-state.soon {
+  background: #fff4e0;
+  color: #8a5300;
+}
+.planner-state.done {
+  background: #e6f4ea;
+  color: #1e6b34;
+}
+.planner-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.planner-empty {
+  padding: 8px 0;
+  color: #4a5668;
+}
+.planner-error {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding: 12px 16px;
+  border: 1px solid #fecdca;
+  border-radius: 10px;
+  background: #fef3f2;
+  color: #b42318;
+  font-weight: 600;
+}
+.planner-error p {
+  margin: 0;
+}
+@media (max-width: 640px) {
+  .planner-item {
+    grid-template-columns: 1fr;
+  }
+  .planner-buttons {
+    justify-content: flex-start;
+  }
+}
