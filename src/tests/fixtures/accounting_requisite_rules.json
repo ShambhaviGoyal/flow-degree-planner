@@ -1,0 +1,791 @@
+{
+  "MTH 131": {
+    "allOf": [],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre-Requisite: Score of 70/100 or better on both the Fundamentals and the Algebra portions of the Math Readiness Assessment, or a C or better in ULC 148, MTH 108, MTH 113, MTH 114, MTH 115, MTH 116, a D or better in MTH 121, MTH 131, MTH 141, or a score of 3 on AP Calculus, or a score of 4 or 5 on AP Pre-Calculus.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151217",
+    "catalogYear": "2026-2027"
+  },
+  "PSY 101": {
+    "allOf": [],
+    "minimumCredits": 0,
+    "reviewNotes": "",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151913",
+    "catalogYear": "2026-2027"
+  },
+  "ECO 181": {
+    "allOf": [],
+    "minimumCredits": 0,
+    "reviewNotes": "",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149645",
+    "catalogYear": "2026-2027"
+  },
+  "ECO 182": {
+    "allOf": [],
+    "minimumCredits": 0,
+    "reviewNotes": "",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149646",
+    "catalogYear": "2026-2027"
+  },
+  "MGA 201": {
+    "allOf": [],
+    "minimumCredits": 30,
+    "reviewNotes": "30+ credit hours",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150986",
+    "catalogYear": "2026-2027"
+  },
+  "MGA 202": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGA 201"
+        ],
+        "timing": "before"
+      }
+    ],
+    "minimumCredits": 30,
+    "reviewNotes": "Pre-requisite: MGA 201, 30+ credit hours",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150987",
+    "catalogYear": "2026-2027"
+  },
+  "MGQ 201": {
+    "allOf": [],
+    "minimumCredits": 0,
+    "reviewNotes": "",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151094",
+    "catalogYear": "2026-2027"
+  },
+  "MGG 215": {
+    "allOf": [],
+    "minimumCredits": 30,
+    "reviewNotes": "Pre-requisite: 30+ credit hours. School of Management majors only.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151033",
+    "catalogYear": "2026-2027"
+  },
+  "MGG 303": {
+    "allOf": [
+      {
+        "anyOf": [
+          "ENG 105"
+        ],
+        "timing": "before"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre-requisites: ENG 105, School of Management majors only.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151038",
+    "catalogYear": "2026-2027"
+  },
+  "MGA 301": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGA 201"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGA 202"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGA 311"
+        ],
+        "timing": "same"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre-requisites: MGA 201 and MGA 202 with minimum grade of B in each; concurrent registration in MGA 311; Accounting majors only",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150989",
+    "catalogYear": "2026-2027"
+  },
+  "MGA 302": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGA 301"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGA 311"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGA 312"
+        ],
+        "timing": "same"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre-requisites: MGA 301 and MGA 311 with minimum grade of C in each; concurrent registration in MGA 312; Accounting majors only",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150997",
+    "catalogYear": "2026-2027"
+  },
+  "MGA 311": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGA 201"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGA 202"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGQ 201"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGS 351",
+          "MGS 102"
+        ],
+        "timing": "before_or_same"
+      },
+      {
+        "anyOf": [
+          "MGA 301"
+        ],
+        "timing": "same"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre-requisites: MGA 201 and MGA 202 with minimum grade of B in each; MGQ 201; completion of or concurrent registration in MGS 351 or MGS 102; concurrent registration in MGA 301; Accounting majors only.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150996",
+    "catalogYear": "2026-2027"
+  },
+  "MGA 312": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGA 301"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGA 311"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGA 302"
+        ],
+        "timing": "same"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre-requisites: MGA 301 and MGA 311 with minimum grades of C in each; concurrent registration in MGA 302; Accounting majors only.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150999",
+    "catalogYear": "2026-2027"
+  },
+  "MGA 402": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGA 301"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGA 302"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGA 311"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGA 312"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGF 301"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGE 302"
+        ],
+        "timing": "before_or_same"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre-requisites: MGA 301, MGA 302, MGA 311 and MGA 312 (with minimum grades of C in each), MGF 301, completion of or concurrent registration in MGE 302; Accounting majors only. Students cannot take more than two 400 level accounting courses in one semester",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150998",
+    "catalogYear": "2026-2027"
+  },
+  "MGA 403": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGA 301"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGA 302"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGA 311"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGA 312"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGF 301"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGE 302"
+        ],
+        "timing": "before_or_same"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre-requisites: MGA 301, MGA 302, MGA 311 and MGA 312 (with minimum grades of C in each), MGF 301, completion of or concurrent registration in MGE 302; Accounting majors only. Students cannot take more than two 400 level accounting courses in one semester",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150991",
+    "catalogYear": "2026-2027"
+  },
+  "MGA 404": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGA 301"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGA 302"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGA 311"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGA 312"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGF 301"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGE 302"
+        ],
+        "timing": "before_or_same"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre-requisites: MGA 301, MGA 302, MGA 311 & MGA 312 (with minimum grades of C in each), MGF 301, completion of or concurrent registration in MGE 302; Accounting majors only. Students cannot take more than two 400 level accounting courses in one semester",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150992",
+    "catalogYear": "2026-2027"
+  },
+  "MGG 315": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGG 215"
+        ],
+        "timing": "before"
+      }
+    ],
+    "minimumCredits": 60,
+    "reviewNotes": "Pre-requisites: MGG 215, 60+ credit hours, School of Management majors only.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151042",
+    "catalogYear": "2026-2027"
+  },
+  "MGB 301": {
+    "allOf": [
+      {
+        "anyOf": [
+          "PSY 101"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGG 102",
+          "MGG 150"
+        ],
+        "timing": "before_or_same"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre Requisites: PSY 101. Completion of or concurrent enrollment in MGG 102 or MGG 150, School of Management majors, Management minors, Organizational Leadership minors, and Human Resources Management minors only.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151004",
+    "catalogYear": "2026-2027"
+  },
+  "MGE 302": {
+    "allOf": [
+      {
+        "anyOf": [
+          "ECO 181"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGQ 201"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MTH 131",
+          "MTH 121",
+          "MTH 141"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGG 102",
+          "MGG 150"
+        ],
+        "timing": "before_or_same"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre-requisites: ECO 181, MGQ 201, MTH 131 OR MTH 121 OR MTH 141, completion of or concurrent enrollment in MGG 102 or MGG 150, School of Management majors only.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151012",
+    "catalogYear": "2026-2027"
+  },
+  "MGF 301": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGA 201"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGG 102",
+          "MGG 150"
+        ],
+        "timing": "before_or_same"
+      },
+      {
+        "anyOf": [
+          "MGQ 301"
+        ],
+        "timing": "before_or_same"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre-requisites: MGA 201 and School of Management majors, Mathematics (Actuarial Science) majors, and Management minors only. Management majors and minors must have completion of or concurrent enrollment in MGG 102 or MGG 150 and MGQ 301.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151016",
+    "catalogYear": "2026-2027"
+  },
+  "MGM 301": {
+    "allOf": [
+      {
+        "anyOf": [
+          "ECO 182",
+          "MGE 302"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "PSY 101"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGG 102",
+          "MGG 150"
+        ],
+        "timing": "before_or_same"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre-Requisite: ECO 182 or MGE 302, PSY 101, completion of or concurrent enrollment in MGG 102 or MGG 150, School of Management majors, Management minors, and Marketing minors only.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151062",
+    "catalogYear": "2026-2027"
+  },
+  "MGO 302": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGQ 201"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGG 102",
+          "MGG 150"
+        ],
+        "timing": "before_or_same"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre-Requisite: MGQ 201, Completion of or concurrent enrollment in MGG 102 or MGG 150, School of Management majors and Management minors only.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151080",
+    "catalogYear": "2026-2027"
+  },
+  "MGQ 301": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGQ 201"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGG 102",
+          "MGG 150"
+        ],
+        "timing": "before_or_same"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "School of Management majors, Mathematics (Actuarial Science) majors, and Management minors only. Management majors and minors must have MGQ 201 and completion of or concurrent enrollment in MGG 102 or MGG 150.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151098",
+    "catalogYear": "2026-2027"
+  },
+  "MGS 351": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGQ 201"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGG 102",
+          "MGG 150"
+        ],
+        "timing": "before_or_same"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "MGQ 201 and completion of or concurrent enrollment in MGG 102 or MGG 150, Accounting, Business Administration majors, and Management Minors only",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151109",
+    "catalogYear": "2026-2027"
+  },
+  "MGT 403": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGG 102",
+          "MGG 150"
+        ],
+        "timing": "before_or_same"
+      }
+    ],
+    "minimumCredits": 60,
+    "reviewNotes": "Completion of or concurrent enrollment in MGG 102 or MGG 150, 60+ credit hours, Accounting majors only",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151126",
+    "catalogYear": "2026-2027"
+  },
+  "MGO 403": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGQ 301"
+        ],
+        "timing": "before_or_same"
+      },
+      {
+        "anyOf": [
+          "MGF 301"
+        ],
+        "timing": "before_or_same"
+      },
+      {
+        "anyOf": [
+          "MGM 301"
+        ],
+        "timing": "before_or_same"
+      },
+      {
+        "anyOf": [
+          "MGB 301"
+        ],
+        "timing": "before_or_same"
+      },
+      {
+        "anyOf": [
+          "MGS 351"
+        ],
+        "timing": "before_or_same"
+      },
+      {
+        "anyOf": [
+          "MGO 302"
+        ],
+        "timing": "before_or_same"
+      },
+      {
+        "anyOf": [
+          "MGE 302"
+        ],
+        "timing": "before_or_same"
+      }
+    ],
+    "minimumCredits": 90,
+    "reviewNotes": "Pre-Requisite: MGQ 301, MGF 301, MGM 301, MGB 301, MGS 351, MGO 302 and MGE 302; or a minimum of three completed and concurrent registration in remaining three; 90+ credit hours. Accounting and Business Administration majors and School of Management honors students in Information Technology and Management. Catalog alternative-completion wording requires advisor review; no automatic course-sequence pass is inferred.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151092",
+    "catalogYear": "2026-2027"
+  },
+  "MGF 401": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGQ 301"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGF 301"
+        ],
+        "timing": "before"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre-requisites: MGQ 301, MGF 301, School of Management majors only.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151017",
+    "catalogYear": "2026-2027"
+  },
+  "MGF 402": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGQ 301"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGF 301"
+        ],
+        "timing": "before"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre-requisites: MGQ 301, MGF 301, School of Management majors only.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151025",
+    "catalogYear": "2026-2027"
+  },
+  "MGF 403": {
+    "allOf": [
+      {
+        "anyOf": [
+          "ECO 181"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGQ 301"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGF 301"
+        ],
+        "timing": "before"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre-requisites: ECO 181, MGQ 301, MGF 301, School of Management majors only.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151018",
+    "catalogYear": "2026-2027"
+  },
+  "MGF 405": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGQ 301"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGF 301"
+        ],
+        "timing": "before"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre-requisites: MGQ 301 and MGF 301, School of Management majors and Mathematics (Actuarial Science) majors only. Note: Actuarial Science majors may use an alternate statistics course.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151019",
+    "catalogYear": "2026-2027"
+  },
+  "MGF 407": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MTH 131",
+          "MTH 121",
+          "MTH 141"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGQ 301"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGF 301"
+        ],
+        "timing": "before"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre-requisites: MTH 131 or MTH 121 or MTH 141, MGQ 301, MGF 301, School of Management majors only.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151020",
+    "catalogYear": "2026-2027"
+  },
+  "MGF 420": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGQ 301"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGF 301"
+        ],
+        "timing": "before"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "MGQ 301, MGF 301, junior or senior standing, and School of Management majors only.\n\nNote: This is a tutorial or topical course wherein content varies from semester to semester. As such, credit and grade replacement per the Course Repeat policy will not apply. For more details, please refer to the complete Course Repeat policy in the  Academic Policies and Procedures section of this catalog. Additionally, it is important to review specific program requirements, as some majors impose restrictions on the number of credits allowed toward degree requirements.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151023",
+    "catalogYear": "2026-2027"
+  },
+  "MGF 439": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGQ 301"
+        ],
+        "timing": "before"
+      },
+      {
+        "anyOf": [
+          "MGF 301"
+        ],
+        "timing": "before"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "MGQ 301, MGF 301, junior or senior standing, and School of Management majors only.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151024",
+    "catalogYear": "2026-2027"
+  },
+  "MGB 359": {
+    "allOf": [],
+    "minimumCredits": 0,
+    "reviewNotes": "School of Management Honors Program students only",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151010",
+    "catalogYear": "2026-2027"
+  },
+  "MGB 360": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGB 359"
+        ],
+        "timing": "before"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre-requisites: MGB 359, School of Management Honors Program students only",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151009",
+    "catalogYear": "2026-2027"
+  },
+  "MGB 361": {
+    "allOf": [
+      {
+        "anyOf": [
+          "MGB 360"
+        ],
+        "timing": "before"
+      }
+    ],
+    "minimumCredits": 0,
+    "reviewNotes": "Pre-requisites: MGB 360, School of Management Honors Program students only",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151008",
+    "catalogYear": "2026-2027"
+  },
+  "ENG 105": {
+    "allOf": [],
+    "minimumCredits": 0,
+    "reviewNotes": "ENG 105 non-Z Requisite",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149885",
+    "catalogYear": "2026-2027"
+  },
+  "MGG 150": {
+    "allOf": [],
+    "minimumCredits": 0,
+    "reviewNotes": "School of Management majors, Entrepreneurship minors, Management minors, Organizational Leadership minors, and Human Resources Management minors only.",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151027",
+    "catalogYear": "2026-2027"
+  },
+  "UBC 399": {
+    "allOf": [],
+    "minimumCredits": 0,
+    "reviewNotes": "UB Seminar must be completed and all other UB Curriculum courses must be completed or in-progress to enroll in UBC 399. UBC 399 enrollment will be available the day after all enrollment conditions are met. Questions? Email: ubcurriculum@buffalo.edu",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152595",
+    "catalogYear": "2026-2027"
+  }
+}
