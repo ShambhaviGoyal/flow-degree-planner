@@ -1,0 +1,159 @@
+.profile-intro {
+  position: relative;
+}
+.profile-edit-trigger {
+  position: absolute;
+  right: 0;
+  top: 0;
+  cursor: pointer;
+}
+.profile-photo {
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.profile-history + .profile-history {
+  border-top: 1px solid #d9e4ec;
+  margin-top: 18px;
+  padding-top: 10px;
+}
+.profile-edit-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(850px, calc(100% - 32px));
+  max-width: none;
+  max-height: calc(100dvh - 40px);
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: white;
+  color: #14202d;
+  overflow-y: auto;
+}
+.profile-edit-dialog::backdrop {
+  background: rgba(20, 32, 45, 0.5);
+}
+.profile-edit-card {
+  box-shadow: none;
+}
+.profile-edit-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 18px;
+}
+.profile-close {
+  border: 0;
+  background: transparent;
+  color: #14202d;
+  font-size: 24px;
+  padding: 0 8px;
+  cursor: pointer;
+}
+.profile-edit-fields {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.profile-edit-fields section + section {
+  border-top: 1px solid #d9e4ec;
+  margin-top: 28px;
+  padding-top: 28px;
+}
+.profile-edit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.profile-edit-dialog label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #14202d;
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+.profile-edit-dialog input,
+.profile-edit-dialog select,
+.profile-edit-dialog textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #d9e4ec;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font: inherit;
+  color: #14202d;
+  background: white;
+}
+.profile-edit-dialog textarea {
+  resize: vertical;
+}
+.profile-edit-wide {
+  grid-column: 1/-1;
+}
+.profile-edit-dialog input[readonly] {
+  background: #f4f8fb;
+  color: #5e6b7d;
+}
+.profile-photo-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.profile-photo-row .initials {
+  flex: 0 0 58px;
+}
+.profile-education-row {
+  border: 1px solid #d9e4ec;
+  border-radius: 8px;
+  padding: 18px;
+  margin-bottom: 18px;
+}
+.profile-edit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 28px;
+}
+.profile-primary,
+.profile-secondary {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.profile-primary {
+  background: #171b28;
+  color: white;
+}
+.profile-secondary {
+  background: #f4f8fb;
+  color: #345463;
+  border: 1px solid #d9e4ec;
+}
+.profile-edit-dialog button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.profile-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+@media (max-width: 800px) {
+  .profile-edit-grid {
+    grid-template-columns: 1fr;
+  }
+  .profile-edit-trigger {
+    position: static;
+    float: right;
+  }
+  .profile-photo-row {
+    align-items: flex-start;
+  }
+}

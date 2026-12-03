@@ -1,0 +1,6 @@
+<?php
+$failures=0;$token=str_repeat('a',64);
+foreach(['student-profile.php','photo.php'] as $endpoint){$controller=realpath(__DIR__.'/../backend/controllers/student-profile/'.$endpoint);$cases=[['GET',[],null,401],['GET',['user_id'=>1,'role'=>'advisor'],null,403],['DELETE',['user_id'=>1,'role'=>'student'],null,405]];if($endpoint==='student-profile.php')$cases[]=['POST',['user_id'=>1,'role'=>'student','profile_csrf'=>$token],'wrong',403];
+ foreach($cases as [$method,$session,$header,$expected]){$code='session_start();$_SESSION='.var_export($session,true).';$_SERVER["REQUEST_METHOD"]='.var_export($method,true).';'.($header===null?'':'$_SERVER["HTTP_X_CSRF_TOKEN"]='.var_export($header,true).';').'register_shutdown_function(function(){echo "\nSTATUS:".http_response_code();});require '.var_export($controller,true).';';$lines=[];exec(escapeshellarg(PHP_BINARY).' -d '.escapeshellarg('session.save_path='.sys_get_temp_dir()).' -r '.escapeshellarg($code),$lines,$exit);$parts=explode("\nSTATUS:",implode("\n",$lines));$ok=$exit===0&&(int)($parts[1]??0)===$expected&&isset(json_decode($parts[0],true)['error']);echo ($ok?'[PASS] ':'[FAIL] ')."$endpoint $method returns $expected\n";$failures+=!$ok;}
+}
+exit($failures?1:0);

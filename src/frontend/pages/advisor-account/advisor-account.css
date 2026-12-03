@@ -1,0 +1,262 @@
+.advisor-account-page .courses-heading {
+  padding: 0;
+  margin-bottom: 28px;
+}
+.advisor-account-label {
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #245466;
+}
+.advisor-account-identity {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding-bottom: 30px;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #d9e4ec;
+}
+.advisor-account-identity p {
+  font-size: 14px;
+  color: #5e6b7d;
+  margin-top: 8px;
+  overflow-wrap: anywhere;
+}
+.advisor-account-identity > a {
+  margin-left: auto;
+}
+.advisor-account-initials {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #e8f1ff;
+  color: #3b6470;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+.advisor-account-column {
+  display: grid;
+  gap: 24px;
+}
+.advisor-account-page .availability-card {
+  padding: 28px;
+}
+.advisor-account-page .profile-experience-heading h2 {
+  font-size: 24px;
+}
+.advisor-account-page .availability-card > p {
+  font-size: 14px;
+}
+.advisor-account-pill {
+  display: inline-block;
+  background: #e8f4f2;
+  color: #35666a;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  margin: 12px 8px 0 0;
+}
+.advisor-account-quote {
+  background: #f4f8fb;
+  padding: 24px;
+  border-radius: 8px;
+  margin-top: 22px;
+  border-left: 3px solid #c9d6e4;
+}
+.advisor-account-quote blockquote {
+  margin: 0 0 18px;
+  line-height: 1.65;
+  color: #34475e;
+  font-size: 19px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.advisor-account-quote p {
+  font-size: 14px;
+}
+.advisor-account-empty {
+  margin: 24px 0;
+}
+.advisor-account-page .profile-experience-help {
+  font-size: 12px;
+  margin-top: 18px;
+}
+.advisor-account-page .profile-edit-dialog {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.advisor-account-meetings {
+  margin-top: 28px;
+}
+.advisor-account-meetings p {
+  margin: 8px 0 14px;
+  font-size: 14px;
+}
+.advisor-account-students {
+  margin-top: 28px;
+}
+.advisor-account-student {
+  border-top: 1px solid #d9e4ec;
+  margin-top: 20px;
+  padding-top: 20px;
+}
+.advisor-account-student summary {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.advisor-account-student summary span {
+  font-size: 14px;
+  color: #5e6b7d;
+  overflow-wrap: anywhere;
+}
+.advisor-account-student[open] summary {
+  margin-bottom: 20px;
+}
+.advisor-account-student h3 {
+  font-size: 17px;
+  margin: 20px 0 10px;
+}
+.advisor-account-student p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+.advisor-account-page .experience-dialog p {
+  margin: 12px 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.advisor-account-page .profile-edit-fields label span {
+  font-size: 12px;
+  font-weight: normal;
+  line-height: 1.5;
+}
+.advisor-account-page .profile-experience-actions .availability-primary {
+  margin-top: 0;
+}
+.advisor-account-page button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+@media (max-width: 800px) {
+  .advisor-account-page .availability-layout {
+    grid-template-columns: 1fr;
+  }
+  .advisor-account-identity {
+    flex-wrap: wrap;
+  }
+  .advisor-account-identity > a {
+    margin-left: 0;
+  }
+  .advisor-account-page .courses-heading {
+    gap: 16px;
+  }
+}
+@media (max-width: 480px) {
+  .advisor-account-page .courses-heading {
+    flex-wrap: wrap;
+  }
+  .advisor-account-page .availability-card {
+    padding: 24px;
+  }
+  .advisor-account-quote {
+    padding: 20px;
+  }
+}
+
+/* Account controls are scoped here so this frontend task builds independently. */
+.advisor-account-page .profile-experience-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+.advisor-account-page .profile-experience-heading h2 {
+  margin: 0;
+}
+.advisor-account-page .profile-experience-count {
+  background: #f4f8fb;
+  color: #345463;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+.advisor-account-page .profile-experience-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.advisor-account-page .profile-experience-secondary {
+  display: inline-block;
+  text-decoration: none;
+  font:
+    700 13px Arial,
+    Helvetica,
+    sans-serif;
+  border: 1px solid #d9e4ec;
+  border-radius: 20px;
+  background: white;
+  color: #34475e;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+.advisor-account-page .profile-experience-link {
+  font:
+    14px Arial,
+    Helvetica,
+    sans-serif;
+  color: #34475e;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.advisor-account-page .profile-experience-error {
+  color: #b42318;
+  font-size: 14px;
+}
+.advisor-account-page .profile-experience-description,
+.advisor-account-page .profile-experience-quote {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+}
+.advisor-account-page .profile-experience-label {
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #245466;
+}
+.advisor-account-page .profile-experience-internship {
+  margin-top: 20px;
+}
+.advisor-account-page .experience-dialog {
+  width: min(720px, calc(100% - 32px));
+}
+.advisor-account-page .experience-dialog .profile-edit-card {
+  padding: 28px;
+  background: white;
+}
+.advisor-account-page .experience-dialog .profile-edit-heading {
+  margin-bottom: 18px;
+}
+.advisor-account-page .experience-dialog .profile-experience-actions {
+  padding-top: 20px;
+  border-top: 1px solid #d9e4ec;
+}
+@media (max-width: 800px) {
+  .advisor-account-page .profile-experience-heading {
+    flex-wrap: wrap;
+  }
+}
