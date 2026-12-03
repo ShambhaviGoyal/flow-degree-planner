@@ -1,0 +1,1494 @@
+.interest-groups-page {
+  max-width: 1440px;
+  min-width: 0;
+  margin: 0 auto;
+  padding: 102px 6.25% 96px;
+}
+
+.interest-groups-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 40px;
+}
+
+.interest-groups-intro > div {
+  max-width: 760px;
+}
+
+.interest-groups-eyebrow {
+  margin-bottom: 12px;
+  color: #526c86;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.interest-groups-intro h1 {
+  color: #1b1d28;
+}
+
+.interest-groups-intro > div > p:last-child {
+  margin-top: 16px;
+  color: #5e6d81;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.interest-group-primary,
+.interest-group-secondary {
+  min-height: 44px;
+  border-radius: 9px;
+  padding: 10px 17px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.interest-group-primary {
+  border: 1px solid #1b1d28;
+  background: #1b1d28;
+  color: #fff;
+}
+
+.interest-group-primary:hover:not(:disabled) {
+  background: #34394a;
+}
+
+.interest-group-secondary {
+  border: 1px solid #b9c9d9;
+  background: #fff;
+  color: #243d55;
+}
+
+.interest-group-secondary:hover:not(:disabled) {
+  background: #eef3f8;
+}
+
+.interest-group-primary:disabled,
+.interest-group-secondary:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.interest-groups-page button:focus-visible,
+.interest-groups-page input:focus-visible,
+.interest-group-dialog button:focus-visible,
+.interest-group-dialog input:focus-visible {
+  outline: 3px solid #53799b;
+  outline-offset: 3px;
+}
+
+.interest-group-create {
+  flex: 0 0 auto;
+}
+
+.interest-groups-controls {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 22px;
+}
+
+.interest-groups-views {
+  display: inline-flex;
+  padding: 4px;
+  border: 1px solid #d5e0eb;
+  border-radius: 11px;
+  background: #eef2f6;
+}
+
+.interest-groups-views button {
+  min-height: 42px;
+  border: 0;
+  border-radius: 8px;
+  padding: 9px 19px;
+  background: transparent;
+  color: #516277;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.interest-groups-views button[aria-pressed="true"] {
+  background: #fff;
+  color: #1b1d28;
+  box-shadow: 0 2px 8px rgb(56 77 103 / 10%);
+}
+
+.interest-groups-search {
+  display: grid;
+  flex: 0 1 350px;
+  min-width: min(100%, 260px);
+  gap: 8px;
+  color: #37485b;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.interest-groups-search input,
+.interest-group-dialog input {
+  width: 100%;
+  min-height: 46px;
+  border: 1px solid #c9d6e3;
+  border-radius: 9px;
+  padding: 10px 14px;
+  background: #fff;
+  color: #1b1d28;
+  font: inherit;
+  font-size: 15px;
+}
+
+.interest-groups-search input::placeholder,
+.interest-group-dialog input::placeholder {
+  color: #748296;
+}
+
+.interest-groups-notice {
+  margin-bottom: 18px;
+  border: 1px solid #b9d9cb;
+  border-radius: 9px;
+  padding: 12px 16px;
+  background: #edf7f1;
+  color: #22553c;
+  font-size: 14px;
+}
+
+.interest-groups-count {
+  margin-bottom: 20px;
+  color: #5e6d81;
+  font-size: 14px;
+}
+
+.interest-groups-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 22px;
+}
+
+.interest-group-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: 24px;
+}
+
+.interest-group-card-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.interest-group-card h2 {
+  overflow-wrap: anywhere;
+  color: #1b1d28;
+  font-size: 21px;
+  line-height: 1.25;
+  letter-spacing: -0.45px;
+}
+
+.interest-group-card-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.interest-group-card-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.interest-group-card-link:focus-visible {
+  border-radius: 3px;
+  outline: 3px solid #53799b;
+  outline-offset: 4px;
+}
+
+.interest-group-match {
+  border-radius: 7px;
+  padding: 6px 9px;
+  background: #e8f4f2;
+  color: #28595d;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.interest-group-card-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 15px;
+  margin: 20px 0;
+  color: #5e6d81;
+  font-size: 14px;
+}
+
+.interest-group-topic {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  border-radius: 20px;
+  padding: 7px 13px;
+  background: #e8f4f2;
+  color: #35666a;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.interest-group-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.interest-group-joined {
+  color: #22553c;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.interest-group-action-error,
+.interest-group-form-error {
+  margin-top: 14px;
+  color: #a32318;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.interest-groups-message {
+  padding: 28px;
+  color: #37485b;
+  line-height: 1.5;
+}
+
+.interest-groups-message button,
+.interest-groups-message a {
+  display: inline-block;
+  margin-top: 16px;
+}
+
+.interest-groups-clear {
+  margin-top: 22px;
+  border: 0;
+  padding: 8px 0;
+  background: none;
+  color: #243d55;
+  font: inherit;
+  font-weight: 650;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.interest-group-dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  overflow-y: auto;
+  padding: 20px;
+  background: rgb(15 23 42 / 55%);
+}
+
+.interest-group-dialog {
+  width: min(100%, 480px);
+  max-height: calc(100dvh - 40px);
+  overflow-y: auto;
+  border-radius: 14px;
+  padding: 28px;
+  background: #fff;
+  box-shadow: 0 20px 60px rgb(15 23 42 / 25%);
+  color: #1b1d28;
+}
+
+.interest-group-dialog h2 {
+  margin: 0;
+  font-size: 25px;
+}
+
+.interest-group-dialog > p:nth-child(2) {
+  margin: 9px 0 24px;
+  color: #5e6d81;
+  line-height: 1.5;
+}
+
+.interest-group-dialog label {
+  display: block;
+  margin: 16px 0 8px;
+  color: #37485b;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.interest-group-dialog-hint {
+  margin-top: 18px;
+  color: #5e6d81;
+  font-size: 14px;
+}
+
+.interest-group-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.interest-group-detail-page {
+  max-width: 1440px;
+  min-width: 0;
+  margin: 0 auto;
+  padding: 102px 6.25% 96px;
+}
+
+.interest-group-back {
+  display: inline-block;
+  margin-bottom: 28px;
+  color: #243d55;
+  font-weight: 650;
+  text-underline-offset: 3px;
+}
+
+.interest-group-back:focus-visible,
+.interest-group-detail-page button:focus-visible,
+.interest-group-detail-page input:focus-visible,
+.interest-group-detail-page select:focus-visible,
+.interest-group-detail-page summary:focus-visible,
+.interest-group-detail-page textarea:focus-visible,
+.interest-group-detail-page [role="tabpanel"]:focus-visible {
+  outline: 3px solid #53799b;
+  outline-offset: 3px;
+}
+
+.interest-group-detail-hero {
+  min-width: 0;
+  padding: 32px;
+  margin-bottom: 24px;
+}
+
+.interest-group-detail-hero h1 {
+  overflow-wrap: anywhere;
+  color: #1b1d28;
+}
+
+.interest-group-detail-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-top: 24px;
+  color: #5e6d81;
+  font-size: 14px;
+}
+
+.interest-group-detail-join {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 28px;
+  border-top: 1px solid #e0e7ef;
+  padding-top: 24px;
+  color: #37485b;
+}
+
+.interest-group-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 26px;
+  border-bottom: 1px solid #d9e3ed;
+}
+
+.interest-group-tabs button {
+  min-width: 112px;
+  min-height: 48px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  padding: 10px 18px;
+  background: transparent;
+  color: #52647a;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.interest-group-tabs button[aria-selected="true"] {
+  border-bottom-color: #243d55;
+  color: #1b1d28;
+}
+
+.interest-group-tabs button:hover:not(:disabled) {
+  color: #1b1d28;
+}
+
+.interest-group-tabs button:disabled {
+  color: #7a8795;
+  cursor: not-allowed;
+}
+
+.interest-group-detail-layout[hidden],
+.interest-group-members-panel[hidden] {
+  display: none;
+}
+
+.interest-group-members-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-bottom: 18px;
+}
+
+.interest-group-members-heading h2 {
+  color: #1b1d28;
+  font-size: 23px;
+}
+
+.interest-group-members-heading p {
+  color: #52647a;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.interest-group-member-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.interest-group-member {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+  padding: 20px 24px;
+}
+
+.interest-group-member-avatar {
+  display: grid;
+  flex: 0 0 44px;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #e6edf4;
+  color: #243d55;
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.interest-group-member-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: #1b1d28;
+  font-weight: 650;
+}
+
+.interest-group-member-badge {
+  flex: 0 0 auto;
+  border: 1px solid #c7d6e4;
+  border-radius: 999px;
+  padding: 5px 10px;
+  background: #eef3f8;
+  color: #243d55;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.interest-group-member-badge-admin {
+  border-color: #cdbce5;
+  background: #f0eaf8;
+  color: #4c2c74;
+}
+
+.interest-group-member-actions {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: flex-end;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.interest-group-role-button {
+  min-height: 36px;
+  padding: 7px 10px;
+  white-space: nowrap;
+}
+
+.interest-group-role-error {
+  margin: 0 0 18px;
+}
+
+.interest-group-detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(280px, 0.8fr);
+  align-items: start;
+  gap: 24px;
+}
+
+.interest-group-posts,
+.interest-group-composer {
+  min-width: 0;
+}
+
+.interest-group-posts > h2,
+.interest-group-composer h2 {
+  margin-bottom: 18px;
+  color: #1b1d28;
+  font-size: 23px;
+}
+
+.interest-group-post-list {
+  display: grid;
+  gap: 16px;
+}
+
+.interest-group-post {
+  min-width: 0;
+  padding: 24px;
+}
+
+.interest-group-post-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  color: #243d55;
+}
+
+.interest-group-post-heading strong,
+.interest-group-post-heading time {
+  overflow-wrap: anywhere;
+}
+
+.interest-group-post-heading time {
+  color: #5e6d81;
+  font-size: 13px;
+}
+
+.interest-group-post-body {
+  margin-top: 18px;
+  color: #1b1d28;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.interest-group-composer {
+  padding: 24px;
+}
+
+.interest-group-composer > p {
+  color: #5e6d81;
+  line-height: 1.5;
+}
+
+.interest-group-composer label {
+  display: block;
+  margin-bottom: 10px;
+  color: #37485b;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.interest-group-composer textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 150px;
+  border: 1px solid #c9d6e3;
+  border-radius: 9px;
+  padding: 12px 14px;
+  color: #1b1d28;
+  background: #fff;
+  font: inherit;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.interest-group-composer textarea::placeholder {
+  color: #748296;
+}
+
+.interest-group-post-count {
+  margin: 10px 0 18px;
+  color: #5e6d81;
+  font-size: 13px;
+  text-align: right;
+}
+
+.interest-group-composer button {
+  width: 100%;
+}
+
+.interest-group-events-panel {
+  min-width: 0;
+}
+
+.interest-group-events-heading {
+  margin-bottom: 22px;
+}
+
+.interest-group-events-heading h2,
+.interest-group-events-section h3,
+.interest-group-event-propose h3 {
+  color: #1b1d28;
+  font-size: 23px;
+}
+
+.interest-group-events-heading p,
+.interest-group-event-propose > p,
+.interest-group-events-empty,
+.interest-group-events-hint {
+  margin-top: 8px;
+  color: #5e6d81;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.interest-group-events-section {
+  margin-bottom: 30px;
+}
+
+.interest-group-events-section h3 {
+  margin-bottom: 16px;
+}
+
+.interest-group-events-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.interest-group-event-card,
+.interest-group-event-propose {
+  min-width: 0;
+  padding: 24px;
+}
+
+.interest-group-event-card h4 {
+  overflow-wrap: anywhere;
+  color: #1b1d28;
+  font-size: 18px;
+  line-height: 1.35;
+}
+
+.interest-group-event-card > p {
+  margin-top: 12px;
+  overflow-wrap: anywhere;
+  color: #37485b;
+  line-height: 1.5;
+}
+
+.interest-group-event-card time {
+  color: #243d55;
+}
+
+.interest-group-event-availability,
+.interest-group-event-publish,
+.interest-group-event-propose form {
+  display: grid;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.interest-group-event-availability label,
+.interest-group-event-publish label,
+.interest-group-event-propose label {
+  color: #37485b;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.interest-group-event-availability select,
+.interest-group-event-publish input,
+.interest-group-event-propose input {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  border: 1px solid #c9d6e3;
+  border-radius: 9px;
+  padding: 9px 12px;
+  background: #fff;
+  color: #1b1d28;
+  font: inherit;
+}
+
+.interest-group-event-availability button,
+.interest-group-event-propose form > button {
+  justify-self: start;
+  margin-top: 4px;
+}
+
+.interest-group-event-review {
+  margin-top: 18px;
+  border-top: 1px solid #d9e3ed;
+  padding-top: 16px;
+  color: #37485b;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.interest-group-event-review summary {
+  margin-top: 8px;
+  color: #243d55;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.interest-group-event-review ul {
+  margin: 8px 0 0;
+  padding-left: 20px;
+}
+
+.interest-group-event-publish-button {
+  margin-top: 18px;
+}
+
+.interest-group-event-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+@media (max-width: 760px) {
+  .interest-groups-page,
+  .interest-group-detail-page {
+    padding: 68px 8% 100px;
+  }
+
+  .interest-group-detail-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .interest-group-member-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .interest-group-events-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .interest-groups-intro,
+  .interest-groups-controls {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .interest-groups-intro {
+    gap: 22px;
+    margin-bottom: 32px;
+  }
+
+  .interest-groups-intro > div > p:last-child {
+    font-size: 17px;
+  }
+
+  .interest-group-create,
+  .interest-groups-views,
+  .interest-groups-search {
+    width: 100%;
+  }
+
+  .interest-groups-views button {
+    flex: 1;
+  }
+
+  .interest-groups-search {
+    flex: none;
+    min-width: 0;
+  }
+
+  .interest-groups-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .interest-group-card-actions button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 380px) {
+  .interest-groups-page,
+  .interest-group-detail-page {
+    padding-inline: 7%;
+  }
+
+  .interest-group-card,
+  .interest-group-dialog,
+  .interest-group-detail-hero,
+  .interest-group-post,
+  .interest-group-member,
+  .interest-group-composer {
+    padding: 20px;
+  }
+
+  .interest-group-event-card,
+  .interest-group-event-propose {
+    padding: 20px;
+  }
+
+  .interest-group-tabs button {
+    padding-inline: 7px;
+  }
+
+  .interest-group-tabs button {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .interest-group-dialog-actions {
+    flex-direction: column-reverse;
+  }
+
+  .interest-group-dialog-actions button {
+    width: 100%;
+  }
+
+  .interest-group-member {
+    flex-wrap: wrap;
+  }
+
+  .interest-group-member-actions {
+    flex: 1 0 100%;
+    align-items: flex-start;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+.interest-group-post-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.interest-group-post-editor label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.interest-group-post-editor textarea {
+  box-sizing: border-box;
+  width: 100%;
+  resize: vertical;
+  padding: 0.75rem;
+  border: 1px solid #c9d6e3;
+  border-radius: 0.5rem;
+  font: inherit;
+  color: inherit;
+  background: #fff;
+}
+
+.interest-group-post-editor textarea:focus-visible {
+  outline: 3px solid #53799b;
+  outline-offset: 2px;
+}
+
+.post-interactions {
+  margin-top: 20px;
+  padding-top: 12px;
+  border-top: 1px solid #dce5ee;
+}
+
+.post-comments form label {
+  display: block;
+  margin-bottom: 8px;
+  color: #37485b;
+  font-weight: 650;
+}
+
+.post-comments textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #c9d6e3;
+  border-radius: 9px;
+  background: #fff;
+  color: #1b1d28;
+  font: inherit;
+  resize: vertical;
+}
+
+.post-comments textarea:focus-visible {
+  outline: 3px solid #53799b;
+  outline-offset: 3px;
+}
+
+.post-comment-list {
+  display: grid;
+  gap: 16px;
+  padding-left: 0;
+  list-style: none;
+}
+
+.interest-group-dialog select,
+.group-details-editor select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #c9d6e3;
+  border-radius: 9px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+
+.interest-group-visibility {
+  font-weight: 700;
+}
+
+.post-comment-retry {
+  margin: 12px 0;
+  padding: 12px;
+  border: 1px solid #c9d6e3;
+  border-radius: 9px;
+}
+
+.post-comment-retry blockquote {
+  margin: 8px 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.post-comment-retry button {
+  margin: 4px;
+}
+
+.post-comments h3 {
+  margin: 18px 0 12px;
+}
+
+.post-comments form > p {
+  margin: 8px 0;
+  color: #5e6d81;
+  font-size: 13px;
+}
+
+.post-comments form {
+  margin-top: 16px;
+}
+
+.post-comments form .interest-group-form-error {
+  margin: 12px 0;
+}
+
+/* Events layout: compact cards with a single readable schedule column. */
+.interest-group-events-panel {
+  margin-top: 16px;
+}
+.interest-group-events-heading {
+  margin-bottom: 16px;
+}
+.interest-group-events-section {
+  margin-top: 20px;
+}
+.interest-group-events-list {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+.interest-group-event-card,
+.interest-group-event-propose {
+  padding: 18px;
+}
+.interest-group-event-card > p {
+  margin-top: 8px;
+}
+.interest-group-event-availability,
+.interest-group-event-publish,
+.interest-group-event-propose form {
+  margin-top: 12px;
+  gap: 8px;
+}
+.interest-group-event-card time {
+  display: inline-block;
+  line-height: 1.6;
+  overflow-wrap: normal;
+}
+.event-time-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.event-time-fields > div {
+  min-width: 0;
+  display: grid;
+  gap: 6px;
+}
+.meetup-editor {
+  display: grid;
+  gap: 8px;
+}
+.meetup-editor label {
+  color: #37485b;
+  font-weight: 650;
+  font-size: 14px;
+}
+.meetup-editor input {
+  min-width: 0;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+  color: #1b1d28;
+  background: #fff;
+  border: 1px solid #c9d6e3;
+  border-radius: 9px;
+}
+.meetup-editor input:focus-visible {
+  outline: 3px solid #53799b;
+  outline-offset: 3px;
+}
+.meetup-latest {
+  padding: 10px;
+  background: #eef3f8;
+  border-radius: 9px;
+  overflow-wrap: anywhere;
+}
+.events-success {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.interest-group-events-panel .interest-group-form-error {
+  margin: 12px 0;
+}
+@media (max-width: 600px) {
+  .event-time-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .interest-group-event-card,
+  .interest-group-event-propose {
+    padding: 14px;
+  }
+}
+.interest-group-event-card h4 {
+  margin: 0;
+}
+.meetup-editor h4 {
+  margin-bottom: 4px;
+}
+.interest-group-event-card .event-schedule {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 12px;
+  row-gap: 2px;
+}
+.event-schedule > span {
+  white-space: nowrap;
+}
+.interest-group-events-panel .interest-group-dialog {
+  overflow-wrap: anywhere;
+}
+
+.group-management {
+  margin-top: 1rem;
+}
+.group-management-actions,
+.group-management-recovery {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 0.75rem;
+}
+.group-details-editor {
+  display: grid;
+  gap: 0.65rem;
+  max-width: 42rem;
+}
+.group-details-editor label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+.group-details-editor input {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 0.6rem;
+  border: 1px solid #9ca3af;
+  border-radius: 0.45rem;
+  font: inherit;
+}
+.group-management-latest {
+  flex-basis: 100%;
+  overflow-wrap: anywhere;
+}
+.group-management .interest-group-dialog {
+  max-height: 85vh;
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+}
+.interest-group-detail-hero h1,
+.interest-group-topic {
+  overflow-wrap: anywhere;
+}
+
+/* Compact, keyboard-accessible group actions. */
+.group-icon-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.5rem;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: #334b62;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.group-icon-action svg {
+  flex-shrink: 0;
+  pointer-events: none;
+}
+.group-icon-action:hover:not(:disabled) {
+  background: #edf2f7;
+}
+.group-icon-action:focus-visible {
+  outline: 3px solid #476e9e;
+  outline-offset: 2px;
+}
+.group-icon-action:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+.group-like-action[aria-pressed="true"] {
+  color: #bc3658;
+}
+.group-icon-action[aria-expanded="true"] {
+  background: #edf2f7;
+}
+
+/* Keep management icons in the card header; dates stay with post content. */
+.group-card-management-actions {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+  gap: 0.25rem;
+  margin-left: auto;
+}
+.interest-group-post > .interest-group-post-heading,
+.group-meetup-card-heading {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.interest-group-post > .interest-group-post-heading > strong,
+.group-meetup-card-heading > h4 {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.group-meetup-card-heading > h4 {
+  margin: 0;
+}
+.interest-group-post-date {
+  display: block;
+  margin-top: 1rem;
+  color: #64748b;
+  font-size: 0.875rem;
+}
+
+.post-comment-replies {
+  margin: 16px 0 0 20px;
+  padding-left: 16px;
+  border-left: 2px solid #c9d6e3;
+}
+.post-comment-list button {
+  margin: 4px 8px 4px 0;
+}
+
+.interest-group-requests {
+  margin-top: 24px;
+  padding: 24px;
+}
+.interest-group-requests h2 {
+  margin: 0 0 16px;
+  color: #1b1d28;
+  font-size: 23px;
+}
+.interest-group-requests p {
+  margin: 12px 0;
+}
+.interest-group-request-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 16px;
+}
+.interest-group-request-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #dce5ed;
+}
+.interest-group-request-row span {
+  overflow-wrap: anywhere;
+  min-width: 0;
+  font-weight: 650;
+}
+.interest-group-request-row button {
+  flex-shrink: 0;
+}
+@media (max-width: 600px) {
+  .interest-group-requests {
+    padding: 20px;
+  }
+  .interest-group-request-row {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+.post-selected-attachments,
+.post-attachments {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+.post-selected-attachments li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #d5e0eb;
+  border-radius: 12px;
+  min-width: 0;
+}
+.post-selected-attachments li > span {
+  flex: 1;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.post-selected-attachments small,
+.post-attachment small {
+  display: block;
+  color: #526c86;
+}
+.post-file-preview {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.post-composer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.post-attachment {
+  padding: 12px;
+  border: 1px solid #d5e0eb;
+  border-radius: 12px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.post-attachment img {
+  display: block;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  max-height: 320px;
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+.post-attachment a {
+  color: #1f4e79;
+  text-decoration: underline;
+}
+.post-attachment a:focus-visible,
+.post-selected-attachments button:focus-visible {
+  outline: 3px solid #7aa7d1;
+  outline-offset: 3px;
+}
+#post-attachment-files {
+  max-width: 100%;
+  margin: 8px 0;
+}
+#post-attachment-help {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #526c86;
+}
+@media (max-width: 480px) {
+  .post-selected-attachments li {
+    flex-wrap: wrap;
+  }
+  .post-selected-attachments button {
+    width: 100%;
+  }
+}
+
+.interest-group-announcement-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.interest-group-announcement-heading h3 {
+  margin: 0;
+  color: #263e56;
+  font-size: 1rem;
+}
+.interest-group-announcement-state {
+  padding: 6px 12px;
+  border-radius: 16px;
+  background: #e9f2fa;
+  color: #263e56;
+  font-weight: 600;
+}
+.interest-group-announcement-state.cancelled {
+  background: #fff1e5;
+  color: #753c14;
+}
+.interest-group-post:focus-visible,
+.interest-group-post-target {
+  outline: 3px solid #476e9e;
+  outline-offset: 4px;
+}
+.interest-group-post {
+  scroll-margin-block: 120px;
+}
+
+/* Event controls share existing group action sizing and focus styles. */
+.comment-action-icons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  margin: 8px 0 16px;
+}
+.comment-action-icons span.group-icon-action {
+  cursor: default;
+}
+.interest-group-announcement-heading h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-wrap: anywhere;
+}
+.interest-group-announcement-heading h3 svg {
+  flex: 0 0 auto;
+}
+.interest-group-event-details {
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.event-date-time-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.event-date-time-pair > div {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+.event-date-time-pair input,
+.event-date-time-pair select {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  font: inherit;
+  padding: 10px;
+  border: 1px solid #c8d6e5;
+  border-radius: 10px;
+  background: white;
+  color: #1b1d28;
+}
+.event-date-time-pair input:focus-visible,
+.event-date-time-pair select:focus-visible {
+  outline: 3px solid #476e9e;
+  outline-offset: 2px;
+}
+.meetup-rsvp {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-width: 0;
+  margin-left: auto;
+}
+.meetup-rsvp > .interest-group-secondary {
+  width: auto;
+  padding: 8px 12px;
+  min-height: 44px;
+}
+.meetup-rsvp-error {
+  flex-basis: 100%;
+  font-size: 0.9rem;
+}
+.interest-group-attendees {
+  width: min(34rem, calc(100% - 32px));
+  max-height: calc(100dvh - 32px);
+  box-sizing: border-box;
+  padding: 24px;
+  border: 1px solid #c8d6e5;
+  border-radius: 16px;
+  color: #1b1d28;
+  overflow: auto;
+}
+.interest-group-attendees::backdrop {
+  background: rgba(21, 35, 50, 0.45);
+}
+.interest-group-attendees h2 {
+  margin: 0 0 16px;
+}
+.interest-group-attendees li {
+  padding: 8px 0;
+  overflow-wrap: anywhere;
+}
+.interest-group-request-row > span {
+  margin-right: auto;
+}
+@media (max-width: 600px) {
+  .event-date-time-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .meetup-rsvp {
+    flex-basis: 100%;
+  }
+  .interest-group-attendees {
+    padding: 18px;
+  }
+}
