@@ -1,0 +1,1463 @@
+{
+  "buffalo-state": {
+    "catalogYear": 2026,
+    "program": "Mathematics BA",
+    "sourceEdition": "2024–25 archived catalog",
+    "courses": [
+      {
+        "courseCode": "MAT 161",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Required math"
+        ]
+      },
+      {
+        "courseCode": "MAT 162",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Required math"
+        ]
+      },
+      {
+        "courseCode": "MAT 202",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Required math"
+        ]
+      },
+      {
+        "courseCode": "MAT 263",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Required math"
+        ]
+      },
+      {
+        "courseCode": "MAT 300",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Required math"
+        ]
+      },
+      {
+        "courseCode": "MAT 301",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Required math"
+        ]
+      },
+      {
+        "courseCode": "MAT 325",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Required math"
+        ]
+      },
+      {
+        "courseCode": "MAT 417",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Required math"
+        ]
+      },
+      {
+        "courseCode": "MAT 491",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Required math"
+        ]
+      },
+      {
+        "courseCode": "CIS 151",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Programming choice"
+        ]
+      },
+      {
+        "courseCode": "MAT 241",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Programming choice"
+        ]
+      },
+      {
+        "courseCode": "MAT 302",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Major elective"
+        ]
+      },
+      {
+        "courseCode": "MAT 309",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Major elective"
+        ]
+      },
+      {
+        "courseCode": "MAT 315",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Major elective"
+        ]
+      },
+      {
+        "courseCode": "MAT 316",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Major elective"
+        ]
+      },
+      {
+        "courseCode": "MAT 319",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Major elective"
+        ]
+      },
+      {
+        "courseCode": "MAT 322",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Major elective"
+        ]
+      },
+      {
+        "courseCode": "MAT 351",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Major elective"
+        ]
+      },
+      {
+        "courseCode": "MAT 370",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Major elective"
+        ]
+      },
+      {
+        "courseCode": "MAT 383",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Major elective"
+        ]
+      },
+      {
+        "courseCode": "MAT 404",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Major elective"
+        ]
+      },
+      {
+        "courseCode": "MAT 411",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Major elective"
+        ]
+      },
+      {
+        "courseCode": "MAT 461",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Major elective"
+        ]
+      },
+      {
+        "courseCode": "MAT 490",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Major elective"
+        ]
+      },
+      {
+        "courseCode": "MAT 495",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Major elective"
+        ]
+      },
+      {
+        "courseCode": "MAT 499",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://ecatalog.buffalostate.edu/undergraduate/major-minor-programs/mathematics-ba/",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Major elective"
+        ]
+      }
+    ]
+  },
+  "stony-brook": {
+    "catalogYear": 2026,
+    "program": "Civil Engineering BE",
+    "sourceEdition": "Fall 2024 archived bulletin",
+    "courses": [
+      {
+        "courseCode": "AMS 151",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Calculus and statistics"
+        ]
+      },
+      {
+        "courseCode": "AMS 161",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Calculus and statistics"
+        ]
+      },
+      {
+        "courseCode": "AMS 261",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Calculus and statistics"
+        ]
+      },
+      {
+        "courseCode": "AMS 361",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Calculus and statistics"
+        ]
+      },
+      {
+        "courseCode": "AMS 310",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Calculus and statistics"
+        ]
+      },
+      {
+        "courseCode": "MAT 125",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Calculus and statistics"
+        ]
+      },
+      {
+        "courseCode": "MAT 126",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Calculus and statistics"
+        ]
+      },
+      {
+        "courseCode": "MAT 127",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Calculus and statistics"
+        ]
+      },
+      {
+        "courseCode": "MAT 131",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Calculus and statistics"
+        ]
+      },
+      {
+        "courseCode": "MAT 132",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Calculus and statistics"
+        ]
+      },
+      {
+        "courseCode": "MAT 203",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Calculus and statistics"
+        ]
+      },
+      {
+        "courseCode": "MAT 307",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Calculus and statistics"
+        ]
+      },
+      {
+        "courseCode": "MAT 303",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Calculus and statistics"
+        ]
+      },
+      {
+        "courseCode": "PHY 125",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Physics and labs"
+        ]
+      },
+      {
+        "courseCode": "PHY 126",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Physics and labs"
+        ]
+      },
+      {
+        "courseCode": "PHY 127",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Physics and labs"
+        ]
+      },
+      {
+        "courseCode": "PHY 131",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Physics and labs"
+        ]
+      },
+      {
+        "courseCode": "PHY 132",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Physics and labs"
+        ]
+      },
+      {
+        "courseCode": "PHY 133",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Physics and labs"
+        ]
+      },
+      {
+        "courseCode": "PHY 134",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Physics and labs"
+        ]
+      },
+      {
+        "courseCode": "PHY 141",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Physics and labs"
+        ]
+      },
+      {
+        "courseCode": "PHY 142",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Physics and labs"
+        ]
+      },
+      {
+        "courseCode": "CHE 131",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Chemistry and labs"
+        ]
+      },
+      {
+        "courseCode": "CHE 132",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Chemistry and labs"
+        ]
+      },
+      {
+        "courseCode": "CHE 133",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Chemistry and labs"
+        ]
+      },
+      {
+        "courseCode": "CHE 134",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Chemistry and labs"
+        ]
+      },
+      {
+        "courseCode": "CHE 152",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Chemistry and labs"
+        ]
+      },
+      {
+        "courseCode": "CHE 154",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Chemistry and labs"
+        ]
+      },
+      {
+        "courseCode": "GEO 102",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Basic science choice"
+        ]
+      },
+      {
+        "courseCode": "MAR 104",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Basic science choice"
+        ]
+      },
+      {
+        "courseCode": "BIO 201",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Basic science choice"
+        ]
+      },
+      {
+        "courseCode": "ATM 201",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Basic science choice"
+        ]
+      },
+      {
+        "courseCode": "CIV 101",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "CIV 203",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "CIV 210",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "CIV 305",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "CIV 310",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "CIV 320",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "CIV 330",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "CIV 350",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "CIV 364",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "CIV 393",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "CIV 420",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "CIV 340",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "CIV 341",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "CIV 342",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "CIV 312",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "CIV 440",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "CIV 441",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "MEC 102",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "MEC 260",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "MEC 262",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "MEC 363",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "CIV 300",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "EST 392",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Engineering core and labs"
+        ]
+      },
+      {
+        "courseCode": "ESE 301",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Ethics choice"
+        ]
+      },
+      {
+        "courseCode": "CME 233",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Ethics choice"
+        ]
+      },
+      {
+        "courseCode": "CIV 306",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "CIV 355",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "CIV 394",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "CIV 407",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "CIV 410",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "CIV 411",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "CIV 412",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "CIV 414",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "CIV 423",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "CIV 424",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "CIV 426",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "CIV 432",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "CIV 436",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "CIV 476",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "CIV 488",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "CIV 491",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "CIV 499",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "AMS 315",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "ESG 332",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "GEO 315",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "GEO 347",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "MEC 393",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      },
+      {
+        "courseCode": "MEC 455",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.stonybrook.edu/sb/bulletin/current-fall24/academicprograms/civ/degreesandrequirements.php",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Technical elective"
+        ]
+      }
+    ]
+  },
+  "binghamton": {
+    "catalogYear": 2026,
+    "program": "Biology BS",
+    "sourceEdition": "Department requirements; catalog-year comparison pending",
+    "courses": [
+      {
+        "courseCode": "BIOL 113",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Intro biology"
+        ]
+      },
+      {
+        "courseCode": "BIOL 114",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Intro biology"
+        ]
+      },
+      {
+        "courseCode": "BIOL 115",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Intro biology"
+        ]
+      },
+      {
+        "courseCode": "CHEM 104",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "General chemistry pathways"
+        ]
+      },
+      {
+        "courseCode": "CHEM 105",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "General chemistry pathways"
+        ]
+      },
+      {
+        "courseCode": "CHEM 106",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "General chemistry pathways"
+        ]
+      },
+      {
+        "courseCode": "CHEM 107",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "General chemistry pathways"
+        ]
+      },
+      {
+        "courseCode": "CHEM 108",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "General chemistry pathways"
+        ]
+      },
+      {
+        "courseCode": "CHEM 111",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "General chemistry pathways"
+        ]
+      },
+      {
+        "courseCode": "CHEM 231",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Organic chemistry"
+        ]
+      },
+      {
+        "courseCode": "CHEM 332",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Organic chemistry"
+        ]
+      },
+      {
+        "courseCode": "MATH 147",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Statistics options"
+        ]
+      },
+      {
+        "courseCode": "MATH 148",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Statistics options"
+        ]
+      },
+      {
+        "courseCode": "BIOL 437",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Statistics options"
+        ]
+      },
+      {
+        "courseCode": "BIOL 447",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Statistics options"
+        ]
+      },
+      {
+        "courseCode": "ANTH 200",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Statistics options"
+        ]
+      },
+      {
+        "courseCode": "PSYC 243",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Statistics options"
+        ]
+      },
+      {
+        "courseCode": "CHEM 221",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Supporting science options"
+        ]
+      },
+      {
+        "courseCode": "CHEM 335",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Supporting science options"
+        ]
+      },
+      {
+        "courseCode": "CHEM 341",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Supporting science options"
+        ]
+      },
+      {
+        "courseCode": "CHEM 351",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Supporting science options"
+        ]
+      },
+      {
+        "courseCode": "CS 110",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Supporting science options"
+        ]
+      },
+      {
+        "courseCode": "CS 140",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Supporting science options"
+        ]
+      },
+      {
+        "courseCode": "ENVI 201",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Supporting science options"
+        ]
+      },
+      {
+        "courseCode": "ENVI 328",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "Conflicting published references; retain for review, not eligible in the audit.",
+        "candidateGroups": [
+          "Supporting science options"
+        ]
+      },
+      {
+        "courseCode": "ENVI 382",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "Conflicting published references; retain for review, not eligible in the audit.",
+        "candidateGroups": [
+          "Supporting science options"
+        ]
+      },
+      {
+        "courseCode": "MATH 224",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Supporting science options"
+        ]
+      },
+      {
+        "courseCode": "MATH 225",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Supporting science options"
+        ]
+      },
+      {
+        "courseCode": "MATH 226",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Supporting science options"
+        ]
+      },
+      {
+        "courseCode": "MATH 227",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Supporting science options"
+        ]
+      },
+      {
+        "courseCode": "MATH 304",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Supporting science options"
+        ]
+      },
+      {
+        "courseCode": "MATH 314",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Supporting science options"
+        ]
+      },
+      {
+        "courseCode": "PHYS 121",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Supporting science options"
+        ]
+      },
+      {
+        "courseCode": "PHYS 122",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Supporting science options"
+        ]
+      },
+      {
+        "courseCode": "PHYS 131",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Supporting science options"
+        ]
+      },
+      {
+        "courseCode": "PHYS 132",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Supporting science options"
+        ]
+      },
+      {
+        "courseCode": "BIOL 311",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Cell and molecular core"
+        ]
+      },
+      {
+        "courseCode": "BIOL 332",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Cell and molecular core"
+        ]
+      },
+      {
+        "courseCode": "BIOL 401",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Cell and molecular core"
+        ]
+      },
+      {
+        "courseCode": "BIOL 351",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Ecology and evolution core"
+        ]
+      },
+      {
+        "courseCode": "BIOL 355",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Ecology and evolution core"
+        ]
+      },
+      {
+        "courseCode": "BIOL 373",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Ecology and evolution core"
+        ]
+      },
+      {
+        "courseCode": "MATH 107",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Conditional courses"
+        ]
+      },
+      {
+        "courseCode": "BIOL 100",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Conditional courses"
+        ]
+      },
+      {
+        "courseCode": "MATH 223",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Conditional courses"
+        ]
+      },
+      {
+        "courseCode": "MATH 108",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Conditional courses"
+        ]
+      },
+      {
+        "courseCode": "BIOL 251",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Conditional courses"
+        ]
+      },
+      {
+        "courseCode": "BIOL 347",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Conditional courses"
+        ]
+      },
+      {
+        "courseCode": "BIOL 494",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Research candidates subject to caps"
+        ]
+      },
+      {
+        "courseCode": "BIOL 495",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Research candidates subject to caps"
+        ]
+      },
+      {
+        "courseCode": "BIOL 496",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Research candidates subject to caps"
+        ]
+      },
+      {
+        "courseCode": "BIOL 497",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Research candidates subject to caps"
+        ]
+      },
+      {
+        "courseCode": "BIOL 498",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Research candidates subject to caps"
+        ]
+      },
+      {
+        "courseCode": "BIOL 499",
+        "verificationStatus": "unverified",
+        "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+        "note": "2026–27 eligibility and course details still need verification.",
+        "candidateGroups": [
+          "Research candidates subject to caps"
+        ]
+      }
+    ]
+  }
+}

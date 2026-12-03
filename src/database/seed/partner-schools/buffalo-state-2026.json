@@ -1,0 +1,866 @@
+{
+  "school": "buffalo-state",
+  "catalogYear": 2026,
+  "programName": "Mathematics",
+  "degreeType": "Bachelor of Arts",
+  "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/programs/BA-AS-MAT",
+  "sourceEdition": "2026-2027 Undergraduate Catalog",
+  "verified": false,
+  "auditStatus": "advisor_review_required",
+  "courses": [
+    {
+      "courseCode": "MAT 161",
+      "title": "Calculus I",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisite: MAT 124 with a minimum grade of C. Graphic, symbolic, and numeric representation and analysis of functions…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT161",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 124.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT161",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT161",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 162",
+      "title": "Calculus II",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisite: MAT 161 with a minimum grade of C. Corequisite: MAT 164. A continuation of MAT 161. Area…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT162",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 161, MAT 164.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT162",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT162",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 202",
+      "title": "Introduction to Linear Algebra",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisite: MAT 161 or MAT 126. Linear systems of equations, vector spaces, and linear transformations, solving linear equations…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT202",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 161, MAT 126.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT202",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT202",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 263",
+      "title": "Calculus III",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisite: MAT 162 with a minimum grade of C, or equivalent. Multivariable spaces and functions, multivariable derivatives, multivariable…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT263",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 162.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT263",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT263",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 300",
+      "title": "Techniques of Proof",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisite: MAT 162 or MAT 127. A gateway to upper-division mathematics with an emphasis on mathematical structures, techniques…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT300",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 162, MAT 127.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT300",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT300",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 301",
+      "title": "Introduction to Group Theory",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisite: MAT 202 and MAT 300. Definition of a group; examples of groups; commutative and noncommutative groups; subgroups…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT301",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 202, MAT 300.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT301",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT301",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 325",
+      "title": "Probability and Statistics",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisites: MAT 127 or MAT 162. Probability (graphic representations, descriptions of probabilistic events, combinatorics and combinatorial probability); discrete…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT325",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 127, MAT 162.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT325",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT325",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 417",
+      "title": "Introduction to Real Analysis I",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisite: MAT 263 and MAT 300. Elementary real analysis, including properties and axioms of the real number system…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT417",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 263, MAT 300.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT417",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT417",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 491",
+      "title": "Capstone Research in Mathematics",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisites: MAT 301 or MAT 417 and senior status; or permission of instructor. Independent research under the direction…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT491",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 301, MAT 417.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT491",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT491",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIS 151",
+      "title": "Computer Programming I",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Overview of computers and programming languages. Introduction to basic programming concepts, skills, tools, and principles of good practice…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/CIS151",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/CIS151",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/CIS151",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 241",
+      "title": "Computational Tools for Applied Mathematicians I",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisite: MAT 161. Fundamental concepts of problem solving by computer as applied to mathematics. Computer organization, operations and…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT241",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 161.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT241",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT241",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 302",
+      "title": "Abstract Algebra II",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisite: MAT 301. Quotient fields of integral domains, polynomials, rings; Euclidean domains, ideals, and factorization; finite fields, extension…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT302",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 301.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT302",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT302",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 309",
+      "title": "Combinatorics",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisite: MAT 162 or MAT 127. Basic counting principles including permutations, combinations, the multiplication and addition rules, and…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT309",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 162, MAT 127.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT309",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT309",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 315",
+      "title": "Differential Equations",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisites: MAT 162 or MAT 127. Preliminary ideas of order, degree, linear/nonlinear, direction fields, and solutions; formation of…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT315",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 162, MAT 127.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT315",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT315",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 316",
+      "title": "Intermediate Differential Equations",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisite: MAT 315. Laplace transform; inverse Laplace transform and applications; partial differential equations; Fourier series; boundary value problems…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT316",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 315.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT316",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT316",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 319",
+      "title": "Mathematical Biology",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisites: MAT 161 or instructor permission. A project-oriented, introductory mathematical modeling course with an emphasis on the construction…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT319",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 161.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT319",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT319",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 322",
+      "title": "Modern Geometry",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisite: MAT 126 or MAT 161. Axiomatic systems; Euclidean geometry; constructions; transformational geometry; symmetry; computational geometry. Offered occasionally…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT322",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 126, MAT 161.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT322",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT322",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 351",
+      "title": "Elementary Theory of Numbers",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisite: MAT 162 or MAT 127. Divisibility; Euclid's algorithm; numbers; prime factorization theorem; Euler's phi-function; Diophantine analysis; congruence…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT351",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 162, MAT 127.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT351",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT351",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 370",
+      "title": "Applied Networks",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisites: MAT 202. Introduction to network and graph theoretic concepts. Properties with application in computational mathematics, social science…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT370",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 202.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT370",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT370",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 383",
+      "title": "Applied Statistics I",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisites: MAT 382 or MAT 325. Categorical data analysis; simple linear regression and correlation; multiple linear regression; experimental…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT383",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 382, MAT 325.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT383",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT383",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 404",
+      "title": "Applications of Linear Algebra",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisites: MAT 202 and MAT 263. Eigenvalue problems; diagonalizing matrices; linear programming; simplex method; applications to areas such…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT404",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 202, MAT 263.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT404",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT404",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 411",
+      "title": "Complex Variables",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisite: MAT 263. Complex numbers; analytic functions; elementary functions; contour integration; integral theorems; Taylor series; Laurent series; uniform…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT411",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 263.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT411",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT411",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 461",
+      "title": "Numerical Analysis",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisites: MAT 162 or MAT 127. Numerical solutions (and error analysis) to linear and nonlinear equations; interpolation; curve…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT461",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 162, MAT 127.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT461",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT461",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 490",
+      "title": "Seminar",
+      "credits": "1",
+      "creditMinimum": 1.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": true,
+      "description": "Catalog excerpt: “Prerequisite: Senior mathematics major or permission of instructor. Investigation of topics of current interest to mathematicians, such as…”.\nVariable credits: 1-3. Advisor approval of selected credits is required.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT490",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT490",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT490",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 495",
+      "title": "Special Project",
+      "credits": "1",
+      "creditMinimum": 1.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": true,
+      "description": "Catalog excerpt: “Offered occasionally…”.\nVariable credits: 1-3. Advisor approval of selected credits is required.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT495",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT495",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT495",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 499",
+      "title": "Independent Study",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 12.0,
+      "requiresCreditSelection": true,
+      "description": "Catalog excerpt: “Offered every semester…”.\nVariable credits: 3-12. Advisor approval of selected credits is required.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT499",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT499",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT499",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 124",
+      "title": "Functions And Modeling II",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisite: MAT 114 with a minimum grade of C, or equivalent. A precalculus course designed for students who…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT124",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 114, MAT 126, MAT 161.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT124",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT124",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified",
+      "degreeRole": "prerequisite_support"
+    },
+    {
+      "courseCode": "MAT 126",
+      "title": "Applied Calculus I",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisite: MAT 124 with a minimum grade of C, or four years of Regents high school mathematics. Intuitive…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT126",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 124, MAT 161.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT126",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT126",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified",
+      "degreeRole": "prerequisite_support"
+    },
+    {
+      "courseCode": "MAT 127",
+      "title": "Applied Calculus II",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisite: MAT 126 with a minimum grade of C, or equivalent. Continuation of MAT 126. Techniques of integration…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT127",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 126, MAT 162.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT127",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT127",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified",
+      "degreeRole": "prerequisite_support"
+    },
+    {
+      "courseCode": "MAT 164",
+      "title": "Using Technology To Explore Calculus II",
+      "credits": "1",
+      "creditMinimum": 1.0,
+      "creditMaximum": 1.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Corequisite: MAT 162 or equivalent. Exploration of Calculus II, using a computer algebra system. Offered every semester…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT164",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 162.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT164",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT164",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified",
+      "degreeRole": "prerequisite_support"
+    },
+    {
+      "courseCode": "MAT 382",
+      "title": "Topics In Mathematical Statistics",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Prerequisite: MAT 381. Calculus-based introduction to the theory of statistical inference and its applications; functions of random variables…”.\nFull description and enrollment conditions: https://undergraduate.catalog.buffalostate.edu/courses/MAT382",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 381.",
+        "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT382",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://undergraduate.catalog.buffalostate.edu/courses/MAT382",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified",
+      "degreeRole": "prerequisite_support"
+    }
+  ],
+  "requirements": [
+    {
+      "key": "programming",
+      "name": "Programming / computational tools",
+      "description": "Complete CIS 151 OR MAT 241. This is one choice, not two additional required courses.\n\nAdditional degree obligations (these are not additional copies of a course-choice slot):\nGeneral Education 23: Complete the university General Education 23 requirements (33 credits). Review approved courses and overlap with the major; these are not 33 extra credits in every individual plan. https://undergraduate.catalog.buffalostate.edu/gened\nAll-college electives and degree total: The program lists 48 all-college elective credits and a 120-credit degree total. Gen-ed/major overlap must be checked individually; do not sum all category labels as disjoint credits.",
+      "includedCourseCodes": [
+        "CIS 151",
+        "MAT 241"
+      ],
+      "excludedCourseCodes": [],
+      "creditMinimum": 3,
+      "creditMaximum": 3
+    },
+    {
+      "key": "math-elective-1",
+      "name": "Mathematics elective 1",
+      "description": "Choose three distinct approved elective courses totaling at least 9 credits across the three elective slots. Variable-credit selections need advisor approval.",
+      "includedCourseCodes": [
+        "MAT 302",
+        "MAT 309",
+        "MAT 315",
+        "MAT 316",
+        "MAT 319",
+        "MAT 322",
+        "MAT 351",
+        "MAT 370",
+        "MAT 383",
+        "MAT 404",
+        "MAT 411",
+        "MAT 461",
+        "MAT 490",
+        "MAT 495",
+        "MAT 499"
+      ],
+      "excludedCourseCodes": [],
+      "creditMinimum": 3,
+      "creditMaximum": 12.0
+    },
+    {
+      "key": "math-elective-2",
+      "name": "Mathematics elective 2",
+      "description": "Choose three distinct approved elective courses totaling at least 9 credits across the three elective slots. Variable-credit selections need advisor approval.",
+      "includedCourseCodes": [
+        "MAT 302",
+        "MAT 309",
+        "MAT 315",
+        "MAT 316",
+        "MAT 319",
+        "MAT 322",
+        "MAT 351",
+        "MAT 370",
+        "MAT 383",
+        "MAT 404",
+        "MAT 411",
+        "MAT 461",
+        "MAT 490",
+        "MAT 495",
+        "MAT 499"
+      ],
+      "excludedCourseCodes": [],
+      "creditMinimum": 3,
+      "creditMaximum": 12.0
+    },
+    {
+      "key": "math-elective-3",
+      "name": "Mathematics elective 3",
+      "description": "Choose three distinct approved elective courses totaling at least 9 credits across the three elective slots. Variable-credit selections need advisor approval.",
+      "includedCourseCodes": [
+        "MAT 302",
+        "MAT 309",
+        "MAT 315",
+        "MAT 316",
+        "MAT 319",
+        "MAT 322",
+        "MAT 351",
+        "MAT 370",
+        "MAT 383",
+        "MAT 404",
+        "MAT 411",
+        "MAT 461",
+        "MAT 490",
+        "MAT 495",
+        "MAT 499"
+      ],
+      "excludedCourseCodes": [],
+      "creditMinimum": 3,
+      "creditMaximum": 12.0
+    }
+  ],
+  "placements": [
+    {
+      "courseCode": "MAT 161",
+      "yearNumber": 1,
+      "semester": "Fall",
+      "source": "suggested"
+    },
+    {
+      "courseCode": "MAT 162",
+      "yearNumber": 1,
+      "semester": "Spring",
+      "source": "suggested"
+    },
+    {
+      "courseCode": "MAT 202",
+      "yearNumber": 2,
+      "semester": "Fall",
+      "source": "suggested"
+    },
+    {
+      "courseCode": "MAT 263",
+      "yearNumber": 2,
+      "semester": "Fall",
+      "source": "suggested"
+    },
+    {
+      "courseCode": "MAT 300",
+      "yearNumber": 2,
+      "semester": "Spring",
+      "source": "suggested"
+    },
+    {
+      "courseCode": "MAT 301",
+      "yearNumber": 3,
+      "semester": "Fall",
+      "source": "suggested"
+    },
+    {
+      "courseCode": "MAT 325",
+      "yearNumber": 3,
+      "semester": "Spring",
+      "source": "suggested"
+    },
+    {
+      "courseCode": "MAT 417",
+      "yearNumber": 4,
+      "semester": "Fall",
+      "source": "suggested"
+    },
+    {
+      "courseCode": "MAT 491",
+      "yearNumber": 4,
+      "semester": "Spring",
+      "source": "suggested"
+    },
+    {
+      "requirementKey": "programming",
+      "yearNumber": 1,
+      "semester": "Fall",
+      "source": "suggested"
+    },
+    {
+      "requirementKey": "math-elective-1",
+      "yearNumber": 3,
+      "semester": "Spring",
+      "source": "suggested"
+    },
+    {
+      "requirementKey": "math-elective-2",
+      "yearNumber": 4,
+      "semester": "Fall",
+      "source": "suggested"
+    },
+    {
+      "requirementKey": "math-elective-3",
+      "yearNumber": 4,
+      "semester": "Spring",
+      "source": "suggested"
+    }
+  ],
+  "unresolvedCourses": [],
+  "notes": [
+    "Course catalog data is sourced; prerequisite logic and individual degree eligibility are not certified by this import.",
+    "Suggested placements are editable planning choices, not guaranteed offerings or enrollment approval.",
+    "Policy-only obligations are preserved with the first editable requirement and in the source bundle; the existing course-choice builder does not automatically certify aggregate degree, residency, lab, grading or cross-slot rules.",
+    "The catalog additionally includes five prerequisite-support courses (MAT 124/126/127/164/382). They are not automatically added as required degree courses; placement, equivalents and waiver rules still apply."
+  ],
+  "degreeCreditMinimum": 120,
+  "majorCreditMinimum": 42,
+  "policies": [
+    {
+      "key": "general-education",
+      "name": "General Education 23",
+      "description": "Complete the university General Education 23 requirements (33 credits). Review approved courses and overlap with the major; these are not 33 extra credits in every individual plan. https://undergraduate.catalog.buffalostate.edu/gened",
+      "includedCourseCodes": [],
+      "excludedCourseCodes": [],
+      "creditMinimum": null,
+      "creditMaximum": null
+    },
+    {
+      "key": "college-electives",
+      "name": "All-college electives and degree total",
+      "description": "The program lists 48 all-college elective credits and a 120-credit degree total. Gen-ed/major overlap must be checked individually; do not sum all category labels as disjoint credits.",
+      "includedCourseCodes": [],
+      "excludedCourseCodes": [],
+      "creditMinimum": null,
+      "creditMaximum": null
+    }
+  ]
+}

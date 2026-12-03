@@ -1,0 +1,3 @@
+<?php
+// Keep disabled until the shared database migration and end-to-end tests pass.
+return false;

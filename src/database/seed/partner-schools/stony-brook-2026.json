@@ -1,0 +1,2436 @@
+{
+  "school": "stony-brook",
+  "catalogYear": 2026,
+  "programName": "Civil Engineering",
+  "degreeType": "Bachelor of Engineering",
+  "sourceUrl": "https://catalog.stonybrook.edu/preview_program.php?catoid=14&poid=1974",
+  "sourceEdition": "Spring 2027 Undergraduate Catalog (2026-2027 academic year)",
+  "verified": false,
+  "auditStatus": "advisor_review_required",
+  "courses": [
+    {
+      "courseCode": "EST 392",
+      "title": "Engineering Economics",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “This course has a systems analysis approach to problems of planning and design in manufacturing and technical sectors…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=34494&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 127, MAT 132, AMS 161.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=34494&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=34494&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "ESE 301",
+      "title": "Engineering Ethics and Societal Impact",
+      "credits": "2",
+      "creditMinimum": 2.0,
+      "creditMaximum": 2.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “The study of ethical issues facing engineers and engineering related organizations and the societal impact of technology. Decisions…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=34377&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: EEO 302.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=34377&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=34377&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CME 233",
+      "title": "Ethics and Business Practices for Engineers",
+      "credits": "2",
+      "creditMinimum": 2.0,
+      "creditMaximum": 2.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “The study of ethical issues facing engineers and engineering related organizations and the societal impact of technology. Decisions…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33932&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33932&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33932&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "AMS 151",
+      "title": "Applied Calculus I",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “A review of functions and their applications; analytic methods of differentiation; interpretations and applications of differentiation; introduction to…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33274&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 125, MAT 131, MAT 123.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33274&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33274&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "AMS 161",
+      "title": "Applied Calculus II",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Analytic and numerical methods of integration; interpretations and applications of integration; differential equations models and elementary solution techniques…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33275&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 127, MAT 132, MAT 142, MAT 171, AMS 151, MAT 131.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33275&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33275&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 125",
+      "title": "Calculus A",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Differential calculus, emphasizing conceptual understanding, computations and applications, for students who have the necessary background from 12th-year high…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35454&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 131, AMS 151, MAT 123, MAT 130.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35454&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35454&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 126",
+      "title": "Calculus B",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “A continuation of MAT 125 , covering integral calculus: Riemann sums, the fundamental theorem, symbolic and numeric methods…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35455&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 125, MAT 131, AMS 151.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35455&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35455&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 127",
+      "title": "Calculus C",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “A continuation of MAT 126 , covering: sequences, series, Taylor series, differential equations and modeling. May not be…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35456&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 126, MAT 132, MAT 142, MAT 171, AMS 161.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35456&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35456&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 131",
+      "title": "Calculus I",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “The differential calculus and integral calculus, emphasizing conceptual understanding, computations and applications, for students who have the necessary…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35458&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 125, AMS 151, MAT 123.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35458&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35458&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 132",
+      "title": "Calculus II",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “A continuation of MAT 131 , covering symbolic and numeric methods of integration; area under a curve; volume…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35459&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 131, MAT 127, MAT 142, MAT 171, AMS 161, AMS 151.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35459&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35459&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "AMS 261",
+      "title": "Applied Calculus III",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Vector algebra and analytic geometry in two and three dimensions; multivariable differential calculus and tangent planes; multivariable integral…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33277&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 203, AMS 161, MAT 127, MAT 132.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33277&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33277&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 203",
+      "title": "Calculus III with Applications",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Vector algebra in two and three dimensions, multivariate differential and integral calculus, optimization, vector calculus including the theorems…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35461&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: AMS 261, MAT 127, MAT 132, AMS 161.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35461&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35461&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 307",
+      "title": "Multivariable Calculus with Linear Algebra",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Introduction to linear algebra: vectors, matrices, systems of linear equations, bases and dimension, dot product, determinants. Multivariate differential…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35466&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 203, MAT 308, MAT 211, MAT 303, AMS 261, MAT 127, MAT 132.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35466&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35466&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "AMS 361",
+      "title": "Applied Calculus IV: Differential Equations",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Homogeneous and inhomogeneous linear differential equations; systems of linear differential equations; solution with power series and Laplace transforms…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33297&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 303, AMS 161, MAT 127, MAT 132.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33297&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33297&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAT 303",
+      "title": "Calculus IV with Applications",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Homogeneous and inhomogeneous linear differential equations; systems of linear differential equations; series solutions; Laplace transforms; Fourier series. Applications…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35465&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: AMS 361, MAT 308, MAT 127, MAT 132, AMS 161.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35465&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35465&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "PHY 131",
+      "title": "Classical Physics I",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “First part of a two-semester physics sequence for physical-sciences or engineering majors who have a strong mathematics background…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35763&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 131, PHY 133, PHY 121, PHY 125, PHY 141, MAT 125, MAT 141, AMS 151.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35763&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35763&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "PHY 133",
+      "title": "Classical Physics Laboratory I",
+      "credits": "1",
+      "creditMinimum": 1.0,
+      "creditMaximum": 1.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Two and one half hours of laboratory per week that corresponds to the content of PHY 131 or…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35765&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: PHY 131, PHY 125, PHY 126, PHY 141.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35765&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35765&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "PHY 132",
+      "title": "Classical Physics II",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Second part of a two-semester physics sequence for physical-sciences or engineering majors who have a strong mathematics background…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35764&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 132, PHY 134, PHY 122, PHY 127, PHY 142, PHY 131, PHY 141, MAT 142, MAT 126, MAT 171, AMS 161.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35764&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35764&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "PHY 134",
+      "title": "Classical Physics Laboratory II",
+      "credits": "1",
+      "creditMinimum": 1.0,
+      "creditMaximum": 1.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Two and one half hours of laboratory per week that corresponds to the content of PHY 132 or…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35766&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: PHY 132, PHY 126, PHY 127, PHY 133, PHY 142.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35766&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35766&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CHE 131",
+      "title": "General Chemistry IB",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “This is the initial course in the four-semester General-Chemistry/Organic-Chemistry sequence CHE 131/ CHE 132 / CHE 321 /…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33791&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CHE 132, CHE 321, CHE 322, CHE 152, CHE 129, MAT 123, MAT 125.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33791&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33791&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CHE 133",
+      "title": "General Chemistry Laboratory I",
+      "credits": "1",
+      "creditMinimum": 1.0,
+      "creditMaximum": 1.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Designed to familiarize students with (1) some chemical and physical properties of substances, (2) techniques of quantitative chemistry…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33793&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CHE 134, CHE 154, CHE 129, CHE 131.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33793&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33793&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CHE 132",
+      "title": "General Chemistry II",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “A continuation of either CHE 129 or CHE 131 , introducing the fundamental principles of chemistry, including substantial…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33792&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CHE 129, CHE 131, CHE 152, MAT 125.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33792&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33792&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CHE 134",
+      "title": "General Chemistry Laboratory II",
+      "credits": "1",
+      "creditMinimum": 1.0,
+      "creditMaximum": 1.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Designed to familiarize students with (1) some chemical and physical properties of substances, (2) techniques of quantitative chemistry…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33794&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CHE 133, CHE 154, CHE 132.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33794&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33794&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CHE 152",
+      "title": "Molecular Science I",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “This is the initial course of the three-semester Molecular Science sequence CHE 152/ CHE 331 / CHE 332…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33795&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CHE 331, CHE 332, CHE 129, CHE 130, CHE 131, CHE 132, MAT 131, MAT 125, AMS 151.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33795&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33795&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CHE 154",
+      "title": "Molecular Science Laboratory I",
+      "credits": "2",
+      "creditMinimum": 2.0,
+      "creditMaximum": 2.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Designed to familiarize students with chemical and physical properties of substances, techniques of quantitative chemistry, and aspects of…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33796&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CHE 134, CHE 152.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33796&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33796&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "GEO 102",
+      "title": "The Earth",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “A summary of the processes that have shaped the earth and the other terrestrial planets as inferred from…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=34573&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: GEO 122.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=34573&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=34573&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MAR 104",
+      "title": "Oceanography",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “An examination of the World Ocean and the chemical, geological, biological, and physical processes that control its major…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35398&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35398&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35398&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIO 201",
+      "title": "Fundamentals of Biology: Organisms to Ecosystems",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “An introduction to the major concepts in evolution, ecology, and biodiversity at the genetic, organismal, community, and ecosystem…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33585&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33585&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33585&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "ATM 201",
+      "title": "Introduction to Climate and Climate Change",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “An introduction to the earth's climate system as it exists today, how the climate system has changed in…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33548&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33548&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33548&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "PHY 125",
+      "title": "Classical Physics A",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “First of a three-part sequence intended for physical-sciences or engineering majors. It focuses on the mechanics of point…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35760&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 125, PHY 121, PHY 131, PHY 141, MAT 131, MAT 141, AMS 151.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35760&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35760&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "PHY 126",
+      "title": "Classical Physics B",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Second or third of a three-part sequence for physical-sciences or engineering majors. It focuses on the mechanics of…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35761&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: PHY 133, PHY 134, PHY 132, PHY 142, PHY 125, PHY 131, PHY 141, MAT 126, MAT 132, AMS 161.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35761&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35761&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "PHY 127",
+      "title": "Classical Physics C",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Second or third of a three-part sequence for physical-sciences or engineering majors. It focuses on electromagnetism using the…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35762&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 126, PHY 133, PHY 134, PHY 122, PHY 132, PHY 142, PHY 125, PHY 131, PHY 141, MAT 132, AMS 161.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35762&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35762&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "PHY 141",
+      "title": "Classical Physics I: Honors",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “MAT 131 First part of a demanding two-semester sequence for students with the strongest background, interests, and abilities…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35767&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MAT 131, PHY 131, PHY 121, PHY 125, AMS 151, MAT 125, MAT 126, PHY 133.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35767&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35767&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "PHY 142",
+      "title": "Classical Physics II: Honors",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Second part of a demanding two-semester sequence for students with the strongest background, interests and abilities in science…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35768&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: PHY 132, PHY 122, PHY 127, PHY 141, MAT 132, MAT 127, AMS 161, PHY 134.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35768&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35768&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MEC 102",
+      "title": "Engineering Computing and Problem Solving",
+      "credits": "2",
+      "creditMinimum": 2.0,
+      "creditMaximum": 2.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Introduction to programming with MATLAB. Control structures, arrays and matrix operations, functions, object-oriented programming, interfacing MATLAB with other…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35502&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35502&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35502&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 301",
+      "title": "Probability and Statistics for Civil and Environmental Engineering",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “This course introduces probability and statistics with emphasis on applications in civil and environmental engineering. Topics include probability…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36517&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: AMS 310, ECO 320, AMS 161, MAT 127, MAT 132.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36517&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36517&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 350",
+      "title": "Numerical Analysis for Civil Engineers",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Introduction to the formulation and techniques for numerically solving a wide range of engineering problems. Basic principles of…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33870&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: AMS 326, MEC 320, MEC 102, MEC 260, AMS 361, MAT 303, MAT 305.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33870&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33870&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MEC 262",
+      "title": "Engineering Dynamics",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Vectorial kinematics of particles in space, orthogonal coordinate systems. Relative and constrained motions of particles. Dynamics of particles…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35510&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 260, MEC 260.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35510&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35510&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MEC 363",
+      "title": "Mechanics of Solids",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Stress and deformation of engineering structures and the influence of the mechanical behavior of materials. Concepts of stress…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35520&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MEC 260, BME 260, CIV 260.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35520&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35520&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 364",
+      "title": "Fluid Mechanics for Civil Engineers",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Fluid statics and dynamics, including pressurized flow in pipe systems and open channel flows. Partial differential equation formulations…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33872&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MEC 364, MEC 262, CIV 101.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33872&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33872&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 340",
+      "title": "Civil Engineering Materials Laboratory",
+      "credits": "2",
+      "creditMinimum": 2.0,
+      "creditMaximum": 2.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Laboratory experiments that illustrate the basic analysis and behavior of civil engineering materials and structures. Mechanical loading and…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33867&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MEC 363, CIV 310.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33867&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33867&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 341",
+      "title": "Geotechnical Engineering Laboratory",
+      "credits": "2",
+      "creditMinimum": 2.0,
+      "creditMaximum": 2.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Laboratory experiments that illustrate the basic analysis and behavior of soils, including liquid and plastic limits, grain size…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33868&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MEC 363, CIV 330.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33868&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33868&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 342",
+      "title": "Civil Engineering Hydraulics Laboratory",
+      "credits": "1",
+      "creditMinimum": 1.0,
+      "creditMaximum": 1.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Laboratory experiments are conducted that illustrate the fundamentals of hydraulics including pipes under pressure (water mains and networks)…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33869&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 364, CIV 420, CIV 320.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33869&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33869&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 101",
+      "title": "Introduction to Civil Engineering",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “This course explores the science and engineering of the built environment and the important role of infrastructure in…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33857&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 100, AMS 151, MAT 125, MAT 131, PHY 125, PHY 131, PHY 141.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33857&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33857&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 203",
+      "title": "Autocad Basics",
+      "credits": "1",
+      "creditMinimum": 1.0,
+      "creditMaximum": 1.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “An introduction to Autocad with applications in Civil Engineering and related fields. 1 credit Prerequisite(s): CIV major…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33858&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33858&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33858&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 210",
+      "title": "Land Surveying",
+      "credits": "1",
+      "creditMinimum": 1.0,
+      "creditMaximum": 1.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Introduces the general mathematical and physical concepts related to engineering surveying. Covers plane surveying, geodesy, geodetics, measurement techniques…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33859&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: PHY 127, PHY 132, MAT 127, MAT 132, AMS 161.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33859&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33859&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 220",
+      "title": "Civil and Environmental Infrastructure Systems",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “This course introduces systems thinking and sustainability concepts in civil and environmental engineering. Students examine how natural and…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36514&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 101, MAT 127, MAT 132, AMS 161.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36514&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36514&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 305",
+      "title": "Transportation Systems Analysis I",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Focused on highway transportation planning and traffic analysis. Topics include transportation planning, performance analysis of highway and road…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33861&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: AMS 361, MAT 303, CIV 101.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33861&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33861&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 310",
+      "title": "Structural Analysis",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “The role and ethical responsibilities of a structural engineer. Structures and their structural systems. Loads and load paths…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33863&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MEC 363, CIV 101.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33863&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33863&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 330",
+      "title": "Introduction to Geotechnical Engineering",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “This course will introduce students to the origin of soils and weight-volume relationships; Soil classification for engineering applications…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33866&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MEC 363, CIV 341.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33866&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33866&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 393",
+      "title": "Construction Engineering, Management, and Technology",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Introductory course in construction engineering and management with an emphasis on construction methods, equipment, estimating, scheduling, project delivery…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33873&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: AMS 361, MAT 303, MAT 308.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33873&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33873&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 420",
+      "title": "Hydraulics",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Fundamentals of hydraulics. Open channel hydraulics, sediment transportation in open channels. Coastal engineering hydraulics. Simulation in hydraulics. Water…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33880&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 364.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33880&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33880&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 312",
+      "title": "Steel and Reinforced Concrete Design I",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Strength limit states, behavior, and proportioning of steel and reinforced concrete members. Design principles also address serviceability and…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33864&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 310, CIV 340.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33864&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33864&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 320",
+      "title": "Water Supply and Wastewater Treatment Design",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “This course will cover the planning, design, and operation of water and wastewater infrastructure. Specific topics include: water…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33865&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 364.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33865&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33865&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 440",
+      "title": "Senior Design I",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Students will participate in structured engineering projects under supervision. They will be assigned to carry out significant professional…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33887&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 305, CIV 312, CIV 320, CIV 330, CIV 340.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33887&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33887&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 441",
+      "title": "Senior Design II",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Students will participate in structured engineering projects under supervision. They will be assigned to carry out significant professional…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33888&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 440.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33888&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33888&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 300",
+      "title": "Technical Communication",
+      "credits": "1",
+      "creditMinimum": 1.0,
+      "creditMaximum": 1.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Aims to ensure proficiency in the types of communication necessary for success in the engineering professions. Provides students…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33860&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: WRT 102.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33860&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33860&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 476",
+      "title": "Instructional Laboratory Development Practicum",
+      "credits": "0",
+      "creditMinimum": 0.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": true,
+      "description": "Catalog excerpt: “Students work closely with a faculty advisor and staff in developing new laboratory experiments and/or improving the existing…”.\nVariable credits: 0-3. Advisor approval of selected credits is required.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33890&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33890&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33890&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 488",
+      "title": "Civil Engineering Internship",
+      "credits": "0",
+      "creditMinimum": 0.0,
+      "creditMaximum": 6.0,
+      "requiresCreditSelection": true,
+      "description": "Catalog excerpt: “Participation in off-campus engineering practice. Students are required to submit a proposal to the department at the time…”.\nVariable credits: 0-6. Advisor approval of selected credits is required.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33891&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33891&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33891&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 499",
+      "title": "Independent Research",
+      "credits": "0",
+      "creditMinimum": 0.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": true,
+      "description": "Catalog excerpt: “This course is designed to allow undergraduates an opportunity to do independent research with a faculty member in…”.\nVariable credits: 0-3. Advisor approval of selected credits is required.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33893&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33893&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33893&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "VIP 395",
+      "title": "Intermediate Multidisciplinary Project",
+      "credits": "1",
+      "creditMinimum": 1.0,
+      "creditMaximum": 1.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Students participate in a multi-term, multidisciplinary project, working with team members ranging from first-year students through seniors and…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36242&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: VIP 295.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36242&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36242&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "VIP 396",
+      "title": "Intermediate Multidisciplinary Project Practicum",
+      "credits": "1",
+      "creditMinimum": 1.0,
+      "creditMaximum": 1.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “This course is a supplement to VIP 395 for team members wishing to commit more effort towards their…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36243&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: VIP 395.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36243&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36243&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "VIP 495",
+      "title": "Advanced Multidisciplinary Project",
+      "credits": "1",
+      "creditMinimum": 1.0,
+      "creditMaximum": 1.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Students participate in a multi-term, multidisciplinary project, working with team members ranging from first-year students through seniors and…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36245&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: VIP 395.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36245&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36245&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "VIP 496",
+      "title": "Advanced Multidisciplinary Project Practicum",
+      "credits": "1",
+      "creditMinimum": 1.0,
+      "creditMaximum": 2.0,
+      "requiresCreditSelection": true,
+      "description": "Catalog excerpt: “This course is a supplement to VIP 495 for team members wishing to commit more effort towards their…”.\nVariable credits: 1-2. Advisor approval of selected credits is required.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36246&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: VIP 495.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36246&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36246&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 491",
+      "title": "Topics in Civil Engineering",
+      "credits": "1",
+      "creditMinimum": 1.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": true,
+      "description": "Catalog excerpt: “Treatment of an area of civil engineering that expands upon the undergraduate curriculum. Topics may include advanced material…”.\nVariable credits: 1-4. Advisor approval of selected credits is required.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33892&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33892&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33892&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 306",
+      "title": "Transportation Systems Analysis II",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “This course covers the fundamental principles of transportation systems planning, analysis,and operations. Topics include: Metropolitan Planning Organization (MPO)…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33862&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 305.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33862&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33862&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 355",
+      "title": "Introduction to Data Science and AI for Civil Engineering",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “This course introduces the fundamentals of data science and artificial intelligence (AI) for solving civil engineering problems. Through…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33871&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: AMS 310.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33871&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33871&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 394",
+      "title": "Sustainability of Building and Infrastructure Systems",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “The course introduces the different challenges associated with making building and infrastructure systems sustainable. Students will learn tools…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33874&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: AMS 361, MAT 303, MAT 308, PHY 132, PHY 134.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33874&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33874&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 402",
+      "title": "Introduction to Transportation Planning",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Focused on transportation planning as an aspect of civil engineering. Covered topics include fundamentals of transportation planning, geography…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36442&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 305.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36442&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36442&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 407",
+      "title": "Transportation Economics",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Microeconomics principles applied in the transportation field. Transportation demand and supply. Transportation costs (fixed costs, variable costs) and…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33875&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 305, EST 392.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33875&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33875&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 410",
+      "title": "Principles of Foundation Engineering",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Strength, deformation and stress distributions in soils. Drained and undrained soil strength, soil exploration and sampling, in-situ subsurface…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33876&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 312, CIV 330.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33876&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33876&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 411",
+      "title": "Advanced Structural Analysis",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Development of matrix methods of structural analysis from first principles. Application of the direct stiffness method to calculate…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33877&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 310.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33877&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33877&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 412",
+      "title": "Steel and Reinforced Concrete Design II",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Behavior and design of steel and reinforced concrete elements addressing safety and serviceability limit states. Steel analysis and…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33878&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 312.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33878&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33878&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 414",
+      "title": "Advanced Construction Materials",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “This course is targeted at senior undergraduate or graduate students in civil engineering specializing in structural materials. Students…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33879&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 340, MEC 317, ESM 335.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33879&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33879&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 418",
+      "title": "Subsurface Infrastructure",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “This course explores the fundamental principles of subsurface space utilization, aiming to equip students with the knowledge and…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36443&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 330.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36443&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36443&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 423",
+      "title": "Coastal Engineering Planning and Design",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Planning and design of various types and function of coastal structures and shore protective measures. Considerations of site…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33882&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 364, CIV 422.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33882&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33882&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 424",
+      "title": "Stormwater Management & Design",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “The main focus of this course is on the design of stormwater management practices to reduce runoff pollutants…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33883&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 420.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33883&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33883&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 426",
+      "title": "Introduction to Environmental Biotechnology",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “This undergraduate course covers the fundamental concepts of biological processes that are important in natural and engineered environmental…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33884&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 320.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33884&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33884&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 432",
+      "title": "Vibration Mechanics",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Free and forced dynamic response of structures and structural components; single-degree-of-freedom and multi-degree-of-freedom systems; matrix formulation for discrete…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33885&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: AMS 361, MAT 303, CIV 310.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33885&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33885&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 436",
+      "title": "Prestressed Concrete Design",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Introduction to the behavior, analysis, and design of prestressed concrete structural members and structural systems. Limit states addressed…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33886&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 312.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33886&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33886&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 445",
+      "title": "Environmental Fluid Mechanics",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Fundamentals of fluid mechanics applied to environmental flows in fluvial, oceanic, urban, and aeolian systems. Topics include turbulent…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=47453&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 364.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=47453&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=47453&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 446",
+      "title": "Environmental Aquatic Chemistry",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Application of physical chemistry to natural and engineered water systems, including thermodynamics, reaction kinetics, chemical speciation and equilibrium…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=47454&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 320.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=47454&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=47454&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 455",
+      "title": "Renewable Energy Systems",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Engineering principles and methods for the analysis and evaluation of renewable energy systems. Topics include energy conversion and…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=47455&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CIV 364, CIV 342, CIV 420.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=47455&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=47455&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "AMS 315",
+      "title": "Data Analysis",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “A continuation of AMS 310 that covers two sample t-tests, contingency table methods, the one-way analysis of variance…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33283&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: AMS 310.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33283&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=33283&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "ESG 332",
+      "title": "Materials Science I: Structure and Properties of Materials",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “A study of the relationship between the structure and properties of engineering materials and the principles by which…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36360&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: CHE 131, CHE 133, MEC 301.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36360&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36360&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "GEO 315",
+      "title": "Groundwater Hydrology",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Physical and chemical principles of geohydrology. Concepts of groundwater geology. Introduction to quantitative models of regional fluid flow…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=34594&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: GEO 102, GEO 122, MAT 127, MAT 132, MAT 142, MAT 171, AMS 161.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=34594&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=34594&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "GEO 347",
+      "title": "Remote Sensing",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “An introduction to the fundamental principles of remote sensing, with emphasis on geological and environmental applications. Discussion of…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=34599&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: GEO 102, GEO 106, GEO 122.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=34599&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=34599&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MEC 393",
+      "title": "Engineering Fluid Mechanics",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “The application of the principles of fluid mechanics to important areas of engineering practice such as turbomachinery, hydraulics…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35522&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MEC 364.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35522&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35522&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MEC 455",
+      "title": "Applied Stress Analysis",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “A study of linear elastic solids with emphasis on internal stress analysis. Simple boundary value problems at plane…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35533&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MEC 363.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35533&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35533&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CIV 260",
+      "title": "Engineering Mechanics",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “Fundamental principles of engineering mechanics applied to particles and rigid bodies, including statics and introductory dynamics of particles…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36515&print",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: MEC 262, PHY 125, PHY 131, PHY 141, AMS 261, MAT 203, MAT 307.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36515&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=36515&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "MEC 260",
+      "title": "Engineering Statics",
+      "credits": "3",
+      "creditMinimum": 3.0,
+      "creditMaximum": 3.0,
+      "requiresCreditSelection": false,
+      "description": "Catalog excerpt: “A review of vector algebra. Concept of force. Equilibrium of particles. Moments about points and lines, couples and…”.\nFull description and enrollment conditions: https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35509&print",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Catalog source captured; prerequisite logic, standing, grade and permission restrictions need advisor review. Course references are not automatically interpreted as prerequisites. Source references: PHY 131, PHY 141, PHY 125, AMS 261, MAT 203.",
+        "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35509&print",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://catalog.stonybrook.edu/preview_course.php?catoid=14&coid=35509&print",
+      "detailsStatus": "source_captured",
+      "prerequisiteStatus": "unverified"
+    }
+  ],
+  "requirements": [
+    {
+      "key": "calculus-sequence",
+      "name": "Calculus I–II sequence",
+      "description": "Complete one entire sequence: AMS 151 + AMS 161; OR MAT 131 + MAT 132; OR MAT 125 + MAT 126 + MAT 127. Mixing arbitrary courses does not establish equivalency.\n\nAdditional degree obligations (these are not additional copies of a course-choice slot):\nStony Brook Curriculum / first-year requirements: Complete applicable SBC and first-year requirements. CEAS is exempt from LANG. Use cohort-specific requirements; first-year seminars and WRT 102 appear in the official sample sequence. Major courses may overlap SBC objectives.\nGrades, residency and degree total: BE requires at least 128 credits. The current major lists approximately 112. Major courses require letter grades; designated CIV/core/elective GPA must be at least 2.00. Specified calculus, physics, mechanics and senior design courses require C or better. Review the official grading and residency rules.",
+      "includedCourseCodes": [
+        "AMS 151",
+        "AMS 161",
+        "MAT 131",
+        "MAT 132",
+        "MAT 125",
+        "MAT 126",
+        "MAT 127"
+      ],
+      "excludedCourseCodes": [],
+      "creditMinimum": 6,
+      "creditMaximum": 9
+    },
+    {
+      "key": "calculus-three",
+      "name": "Calculus III choice",
+      "description": "Choose AMS 261 OR MAT 203 OR MAT 307.",
+      "includedCourseCodes": [
+        "AMS 261",
+        "MAT 203",
+        "MAT 307"
+      ],
+      "excludedCourseCodes": [],
+      "creditMinimum": 4,
+      "creditMaximum": 4
+    },
+    {
+      "key": "differential-equations",
+      "name": "Differential equations choice",
+      "description": "Choose AMS 361 OR MAT 303.",
+      "includedCourseCodes": [
+        "AMS 361",
+        "MAT 303"
+      ],
+      "excludedCourseCodes": [],
+      "creditMinimum": 4,
+      "creditMaximum": 4
+    },
+    {
+      "key": "physics-sequence",
+      "name": "Physics and laboratory sequence",
+      "description": "Complete PHY 131 + PHY 132 + PHY 133 + PHY 134; OR PHY 125 + PHY 126 + PHY 127 + PHY 133 + PHY 134; OR PHY 141 + PHY 142 + PHY 133 + PHY 134.",
+      "includedCourseCodes": [
+        "PHY 131",
+        "PHY 132",
+        "PHY 133",
+        "PHY 134",
+        "PHY 125",
+        "PHY 126",
+        "PHY 127",
+        "PHY 141",
+        "PHY 142"
+      ],
+      "excludedCourseCodes": [],
+      "creditMinimum": 8,
+      "creditMaximum": 11
+    },
+    {
+      "key": "chemistry-sequence",
+      "name": "Chemistry and laboratory sequence",
+      "description": "Complete CHE 131 + CHE 132 + CHE 133 + CHE 134 OR CHE 152 + CHE 154. Treat each route as a complete alternative.",
+      "includedCourseCodes": [
+        "CHE 131",
+        "CHE 132",
+        "CHE 133",
+        "CHE 134",
+        "CHE 152",
+        "CHE 154"
+      ],
+      "excludedCourseCodes": [],
+      "creditMinimum": 6,
+      "creditMaximum": 10
+    },
+    {
+      "key": "basic-science",
+      "name": "Basic science elective",
+      "description": "Choose GEO 102 OR MAR 104 OR BIO 201 OR ATM 201.",
+      "includedCourseCodes": [
+        "GEO 102",
+        "MAR 104",
+        "BIO 201",
+        "ATM 201"
+      ],
+      "excludedCourseCodes": [],
+      "creditMinimum": 3,
+      "creditMaximum": 3
+    },
+    {
+      "key": "ethics",
+      "name": "Engineering ethics",
+      "description": "Choose ESE 301 OR CME 233.",
+      "includedCourseCodes": [
+        "ESE 301",
+        "CME 233"
+      ],
+      "excludedCourseCodes": [],
+      "creditMinimum": 2,
+      "creditMaximum": 2
+    },
+    {
+      "key": "technical-1",
+      "name": "Technical elective 1",
+      "description": "Complete 12 approved technical elective credits in total; at least 9 must be CIV credits. CIV 476/488/499 and VIP project credits count at most 3 combined; CIV 491 counts at most 6. Advisor review is needed to enforce these cross-slot caps.",
+      "includedCourseCodes": [
+        "CIV 306",
+        "CIV 355",
+        "CIV 394",
+        "CIV 402",
+        "CIV 407",
+        "CIV 410",
+        "CIV 411",
+        "CIV 412",
+        "CIV 414",
+        "CIV 418",
+        "CIV 423",
+        "CIV 424",
+        "CIV 426",
+        "CIV 432",
+        "CIV 436",
+        "CIV 445",
+        "CIV 446",
+        "CIV 455",
+        "CIV 476",
+        "CIV 488",
+        "CIV 491",
+        "CIV 499",
+        "AMS 315",
+        "ESG 332",
+        "GEO 315",
+        "GEO 347",
+        "MEC 393",
+        "MEC 455",
+        "VIP 395",
+        "VIP 396",
+        "VIP 495",
+        "VIP 496"
+      ],
+      "excludedCourseCodes": [],
+      "creditMinimum": 3,
+      "creditMaximum": 6.0
+    },
+    {
+      "key": "technical-2",
+      "name": "Technical elective 2",
+      "description": "Complete 12 approved technical elective credits in total; at least 9 must be CIV credits. CIV 476/488/499 and VIP project credits count at most 3 combined; CIV 491 counts at most 6. Advisor review is needed to enforce these cross-slot caps.",
+      "includedCourseCodes": [
+        "CIV 306",
+        "CIV 355",
+        "CIV 394",
+        "CIV 402",
+        "CIV 407",
+        "CIV 410",
+        "CIV 411",
+        "CIV 412",
+        "CIV 414",
+        "CIV 418",
+        "CIV 423",
+        "CIV 424",
+        "CIV 426",
+        "CIV 432",
+        "CIV 436",
+        "CIV 445",
+        "CIV 446",
+        "CIV 455",
+        "CIV 476",
+        "CIV 488",
+        "CIV 491",
+        "CIV 499",
+        "AMS 315",
+        "ESG 332",
+        "GEO 315",
+        "GEO 347",
+        "MEC 393",
+        "MEC 455",
+        "VIP 395",
+        "VIP 396",
+        "VIP 495",
+        "VIP 496"
+      ],
+      "excludedCourseCodes": [],
+      "creditMinimum": 3,
+      "creditMaximum": 6.0
+    },
+    {
+      "key": "technical-3",
+      "name": "Technical elective 3",
+      "description": "Complete 12 approved technical elective credits in total; at least 9 must be CIV credits. CIV 476/488/499 and VIP project credits count at most 3 combined; CIV 491 counts at most 6. Advisor review is needed to enforce these cross-slot caps.",
+      "includedCourseCodes": [
+        "CIV 306",
+        "CIV 355",
+        "CIV 394",
+        "CIV 402",
+        "CIV 407",
+        "CIV 410",
+        "CIV 411",
+        "CIV 412",
+        "CIV 414",
+        "CIV 418",
+        "CIV 423",
+        "CIV 424",
+        "CIV 426",
+        "CIV 432",
+        "CIV 436",
+        "CIV 445",
+        "CIV 446",
+        "CIV 455",
+        "CIV 476",
+        "CIV 488",
+        "CIV 491",
+        "CIV 499",
+        "AMS 315",
+        "ESG 332",
+        "GEO 315",
+        "GEO 347",
+        "MEC 393",
+        "MEC 455",
+        "VIP 395",
+        "VIP 396",
+        "VIP 495",
+        "VIP 496"
+      ],
+      "excludedCourseCodes": [],
+      "creditMinimum": 3,
+      "creditMaximum": 6.0
+    },
+    {
+      "key": "technical-4",
+      "name": "Technical elective 4",
+      "description": "Complete 12 approved technical elective credits in total; at least 9 must be CIV credits. CIV 476/488/499 and VIP project credits count at most 3 combined; CIV 491 counts at most 6. Advisor review is needed to enforce these cross-slot caps.",
+      "includedCourseCodes": [
+        "CIV 306",
+        "CIV 355",
+        "CIV 394",
+        "CIV 402",
+        "CIV 407",
+        "CIV 410",
+        "CIV 411",
+        "CIV 412",
+        "CIV 414",
+        "CIV 418",
+        "CIV 423",
+        "CIV 424",
+        "CIV 426",
+        "CIV 432",
+        "CIV 436",
+        "CIV 445",
+        "CIV 446",
+        "CIV 455",
+        "CIV 476",
+        "CIV 488",
+        "CIV 491",
+        "CIV 499",
+        "AMS 315",
+        "ESG 332",
+        "GEO 315",
+        "GEO 347",
+        "MEC 393",
+        "MEC 455",
+        "VIP 395",
+        "VIP 396",
+        "VIP 495",
+        "VIP 496"
+      ],
+      "excludedCourseCodes": [],
+      "creditMinimum": 3,
+      "creditMaximum": 6.0
+    }
+  ],
+  "placements": [
+    {
+      "courseCode": "CIV 101",
+      "yearNumber": 1,
+      "semester": "Fall",
+      "source": "official"
+    },
+    {
+      "courseCode": "MEC 102",
+      "yearNumber": 1,
+      "semester": "Spring",
+      "source": "official"
+    },
+    {
+      "courseCode": "CIV 260",
+      "yearNumber": 2,
+      "semester": "Fall",
+      "source": "official"
+    },
+    {
+      "courseCode": "CIV 301",
+      "yearNumber": 2,
+      "semester": "Fall",
+      "source": "official"
+    },
+    {
+      "courseCode": "CIV 203",
+      "yearNumber": 2,
+      "semester": "Fall",
+      "source": "official"
+    },
+    {
+      "courseCode": "CIV 220",
+      "yearNumber": 2,
+      "semester": "Spring",
+      "source": "official"
+    },
+    {
+      "courseCode": "MEC 363",
+      "yearNumber": 2,
+      "semester": "Spring",
+      "source": "official"
+    },
+    {
+      "courseCode": "EST 392",
+      "yearNumber": 2,
+      "semester": "Spring",
+      "source": "official"
+    },
+    {
+      "courseCode": "CIV 364",
+      "yearNumber": 3,
+      "semester": "Fall",
+      "source": "official"
+    },
+    {
+      "courseCode": "CIV 210",
+      "yearNumber": 3,
+      "semester": "Fall",
+      "source": "official"
+    },
+    {
+      "courseCode": "CIV 305",
+      "yearNumber": 3,
+      "semester": "Fall",
+      "source": "official"
+    },
+    {
+      "courseCode": "CIV 310",
+      "yearNumber": 3,
+      "semester": "Fall",
+      "source": "official"
+    },
+    {
+      "courseCode": "CIV 340",
+      "yearNumber": 3,
+      "semester": "Fall",
+      "source": "official"
+    },
+    {
+      "courseCode": "CIV 300",
+      "yearNumber": 3,
+      "semester": "Spring",
+      "source": "official"
+    },
+    {
+      "courseCode": "CIV 312",
+      "yearNumber": 3,
+      "semester": "Spring",
+      "source": "official"
+    },
+    {
+      "courseCode": "CIV 320",
+      "yearNumber": 3,
+      "semester": "Spring",
+      "source": "official"
+    },
+    {
+      "courseCode": "CIV 330",
+      "yearNumber": 3,
+      "semester": "Spring",
+      "source": "official"
+    },
+    {
+      "courseCode": "CIV 341",
+      "yearNumber": 3,
+      "semester": "Spring",
+      "source": "official"
+    },
+    {
+      "courseCode": "CIV 350",
+      "yearNumber": 3,
+      "semester": "Spring",
+      "source": "official"
+    },
+    {
+      "courseCode": "CIV 440",
+      "yearNumber": 4,
+      "semester": "Fall",
+      "source": "official"
+    },
+    {
+      "courseCode": "CIV 420",
+      "yearNumber": 4,
+      "semester": "Fall",
+      "source": "official"
+    },
+    {
+      "courseCode": "CIV 342",
+      "yearNumber": 4,
+      "semester": "Fall",
+      "source": "official"
+    },
+    {
+      "courseCode": "CIV 441",
+      "yearNumber": 4,
+      "semester": "Spring",
+      "source": "official"
+    },
+    {
+      "courseCode": "CIV 393",
+      "yearNumber": 4,
+      "semester": "Spring",
+      "source": "official"
+    },
+    {
+      "requirementKey": "calculus-sequence",
+      "yearNumber": 1,
+      "semester": "Fall",
+      "source": "suggested"
+    },
+    {
+      "requirementKey": "calculus-three",
+      "yearNumber": 1,
+      "semester": "Spring",
+      "source": "suggested"
+    },
+    {
+      "requirementKey": "differential-equations",
+      "yearNumber": 1,
+      "semester": "Fall",
+      "source": "suggested"
+    },
+    {
+      "requirementKey": "physics-sequence",
+      "yearNumber": 1,
+      "semester": "Spring",
+      "source": "suggested"
+    },
+    {
+      "requirementKey": "chemistry-sequence",
+      "yearNumber": 1,
+      "semester": "Fall",
+      "source": "suggested"
+    },
+    {
+      "requirementKey": "basic-science",
+      "yearNumber": 1,
+      "semester": "Spring",
+      "source": "suggested"
+    },
+    {
+      "requirementKey": "ethics",
+      "yearNumber": 1,
+      "semester": "Fall",
+      "source": "suggested"
+    },
+    {
+      "requirementKey": "technical-1",
+      "yearNumber": 4,
+      "semester": "Spring",
+      "source": "suggested"
+    },
+    {
+      "requirementKey": "technical-2",
+      "yearNumber": 4,
+      "semester": "Fall",
+      "source": "suggested"
+    },
+    {
+      "requirementKey": "technical-3",
+      "yearNumber": 4,
+      "semester": "Spring",
+      "source": "suggested"
+    },
+    {
+      "requirementKey": "technical-4",
+      "yearNumber": 4,
+      "semester": "Fall",
+      "source": "suggested"
+    }
+  ],
+  "unresolvedCourses": [],
+  "notes": [
+    "Course catalog data is sourced; prerequisite logic and individual degree eligibility are not certified by this import.",
+    "Suggested placements are editable planning choices, not guaranteed offerings or enrollment approval.",
+    "Policy-only obligations are preserved with the first editable requirement and in the source bundle; the existing course-choice builder does not automatically certify aggregate degree, residency, lab, grading or cross-slot rules."
+  ],
+  "degreeCreditMinimum": 128,
+  "majorCreditsApproximate": 112,
+  "policies": [
+    {
+      "key": "sbc",
+      "name": "Stony Brook Curriculum / first-year requirements",
+      "description": "Complete applicable SBC and first-year requirements. CEAS is exempt from LANG. Use cohort-specific requirements; first-year seminars and WRT 102 appear in the official sample sequence. Major courses may overlap SBC objectives.",
+      "includedCourseCodes": [],
+      "excludedCourseCodes": [],
+      "creditMinimum": null,
+      "creditMaximum": null
+    },
+    {
+      "key": "degree-policy",
+      "name": "Grades, residency and degree total",
+      "description": "BE requires at least 128 credits. The current major lists approximately 112. Major courses require letter grades; designated CIV/core/elective GPA must be at least 2.00. Specified calculus, physics, mechanics and senior design courses require C or better. Review the official grading and residency rules.",
+      "includedCourseCodes": [],
+      "excludedCourseCodes": [],
+      "creditMinimum": null,
+      "creditMaximum": null
+    }
+  ]
+}

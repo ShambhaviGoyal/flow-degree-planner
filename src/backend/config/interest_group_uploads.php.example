@@ -1,0 +1,6 @@
+<?php
+// LEGACY FILES ONLY: new uploads store bytes in MySQL (migration 054).
+// Copy only when retaining migration-051 filesystem attachments; never commit the real file.
+// The legacy directory must already exist, be private/writable by PHP, and survive releases.
+return ['directory' => '/absolute/private/persistent/flow-post-uploads'];
+// Alternatively set FLOW_GROUP_UPLOAD_DIR in the PHP server environment.

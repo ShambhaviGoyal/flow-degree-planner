@@ -1,0 +1,127 @@
+{
+  "timezone": "America/New_York",
+  "schools": {
+    "ub": {
+      "sources": [
+        "https://www.buffalo.edu/registrar/calendars/current-academic-calendar.html",
+        "https://www.buffalo.edu/registrar/faculty-staff-resources/degrees/program-plan.html"
+      ],
+      "terms": [
+        {
+          "term": "Fall",
+          "year": 2026,
+          "startsOn": "2026-08-24"
+        },
+        {
+          "term": "Winter",
+          "year": 2027,
+          "startsOn": "2026-12-24"
+        },
+        {
+          "term": "Spring",
+          "year": 2027,
+          "startsOn": "2027-01-20"
+        },
+        {
+          "term": "Summer",
+          "year": 2027,
+          "startsOn": "2027-05-24",
+          "source": "https://www.buffalo.edu/registrar/faculty-staff-resources/degrees/program-plan.html"
+        }
+      ]
+    },
+    "buffalo-state": {
+      "sources": [
+        "https://registrar.buffalostate.edu/fall-courses",
+        "https://registrar.buffalostate.edu/j-term-courses",
+        "https://newsandevents.buffalostate.edu/admissions/enrollment-deadlines",
+        "https://dailybulletin.buffalostate.edu/todays-messages/registrars-office-summer-2026-semester-deadlines-sessions-es-and-vs-begin-may-26"
+      ],
+      "terms": [
+        {
+          "term": "Summer",
+          "year": 2026,
+          "startsOn": "2026-05-26",
+          "source": "https://dailybulletin.buffalostate.edu/todays-messages/registrars-office-summer-2026-semester-deadlines-sessions-es-and-vs-begin-may-26"
+        },
+        {
+          "term": "Fall",
+          "year": 2026,
+          "startsOn": "2026-08-31"
+        },
+        {
+          "term": "Winter",
+          "year": 2027,
+          "startsOn": "2027-01-04"
+        },
+        {
+          "term": "Spring",
+          "year": 2027,
+          "startsOn": "2027-01-25"
+        }
+      ]
+    },
+    "stony-brook": {
+      "sources": [
+        "https://www.stonybrook.edu/provost/about/2026.08-start-of-term-series.html",
+        "https://www.stonybrook.edu/winter/calendar.html",
+        "https://www.stonybrook.edu/res/housing/spring-new-student-application.html",
+        "https://www.stonybrook.edu/registrar/academic-calendar/university-calendars/fall2026-summer2027.html"
+      ],
+      "terms": [
+        {
+          "term": "Fall",
+          "year": 2026,
+          "startsOn": "2026-08-24"
+        },
+        {
+          "term": "Winter",
+          "year": 2027,
+          "startsOn": "2027-01-05"
+        },
+        {
+          "term": "Spring",
+          "year": 2027,
+          "startsOn": "2027-01-25"
+        },
+        {
+          "term": "Summer",
+          "year": 2027,
+          "startsOn": "2027-05-22",
+          "source": "https://www.stonybrook.edu/registrar/academic-calendar/university-calendars/fall2026-summer2027.html"
+        }
+      ]
+    },
+    "binghamton": {
+      "sources": [
+        "https://www.binghamton.edu/academics/academic-calendar.html",
+        "https://www.binghamton.edu/academics/summer/"
+      ],
+      "terms": [
+        {
+          "term": "Fall",
+          "year": 2026,
+          "startsOn": "2026-08-18"
+        },
+        {
+          "term": "Winter",
+          "year": 2027,
+          "startsOn": "2026-12-17"
+        },
+        {
+          "term": "Spring",
+          "year": 2027,
+          "startsOn": "2027-01-19"
+        },
+        {
+          "term": "Summer",
+          "year": 2027,
+          "startsOn": "2027-05-24",
+          "source": "https://www.binghamton.edu/academics/summer/"
+        }
+      ]
+    }
+  },
+  "estimatePolicy": "repeat-latest-verified-month-day",
+  "reviewedOn": "2026-11-23"
+}

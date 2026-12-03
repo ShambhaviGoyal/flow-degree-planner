@@ -1,0 +1,1853 @@
+{
+  "school": "binghamton",
+  "catalogYear": 2026,
+  "programName": "Biological Sciences",
+  "degreeType": "Bachelor of Science",
+  "sourceUrl": "https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+  "sourceEdition": "2026-2027 Academic Guide; supplemental departmental listings captured 2026-11-13",
+  "verified": false,
+  "auditStatus": "advisor_review_required",
+  "courses": [
+    {
+      "courseCode": "BIOL 105",
+      "title": "Evolution For Everyone",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Evolution For Everyone.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-105\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-105",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-105",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 113",
+      "title": "Intro to Cell & Molecular Biol",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Cells, molecular processes, heredity and biological regulation.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-113\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-113",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-113",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 114",
+      "title": "Intro to Organisms & Pops Biol",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Organisms, populations, evolution and ecological relationships.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-114\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-114",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-114",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 115",
+      "title": "Intro Biology Lab",
+      "credits": "2",
+      "creditMinimum": 2.0,
+      "creditMaximum": 2.0,
+      "requiresCreditSelection": false,
+      "description": "Research design, laboratory methods, data analysis and reporting.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-115\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": true,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-115",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-115",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 225",
+      "title": "Research in Microbial Biofilms",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Research in Microbial Biofilms.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-225\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-225",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-225",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 241",
+      "title": "FRI Ecological Genetics I",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: FRI Ecological Genetics I.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-241\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-241",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-241",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 251",
+      "title": "Human Anatomy And Physiology I",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Human Anatomy And Physiology I.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-251\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-251",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-251",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 297",
+      "title": "Research Experience In Biology",
+      "credits": "2",
+      "creditMinimum": 2.0,
+      "creditMaximum": 2.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Research Experience In Biology.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-297\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-297",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-297",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 304",
+      "title": "Pre-Health Biochemistry",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Pre-Health Biochemistry.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-304\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-304",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-304",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 311",
+      "title": "Principles Of Cell Biology",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Cell structure, cellular function and research techniques.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-311\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-311",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-311",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 313",
+      "title": "Cellular Neurobiology",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Cellular Neurobiology.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-313\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-313",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-313",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 314",
+      "title": "General Microbiology",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: General Microbiology.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-314\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-314",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-314",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 318",
+      "title": "Developmental Biology",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Developmental Biology.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-318\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-318",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-318",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 319",
+      "title": "Pre-Health Microbiology",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Pre-Health Microbiology.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-319\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-319",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-319",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 323",
+      "title": "Biofilm Research Stream II",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Biofilm Research Stream II.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-323\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-323",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-323",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 324",
+      "title": "Tissue Biology",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Tissue Biology.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-324\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-324",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-324",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 329",
+      "title": "Pre-Health Microbiology Lab",
+      "credits": "2",
+      "creditMinimum": 2.0,
+      "creditMaximum": 2.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Pre-Health Microbiology Lab.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-329\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-329",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-329",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 332",
+      "title": "Genetics",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Inheritance, genetic regulation, variation and genetics research.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-332\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-332",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-332",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 340",
+      "title": "Genetics Lab",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Genetics Lab.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-340\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-340",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-340",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 341",
+      "title": "FRI Ecological Genetics II",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: FRI Ecological Genetics II.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-341\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-341",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-341",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 347",
+      "title": "Human Anat. & Physiology II",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Human Anat. & Physiology II.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-347\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-347",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-347",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 351",
+      "title": "Mechanisms Of Evolution",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Evolutionary mechanisms, variation, populations and speciation.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-351\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-351",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-351",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 352",
+      "title": "Marine Biology",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Marine Biology.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-352\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-352",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-352",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 355",
+      "title": "Ecology",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Ecological processes, populations and environmental problems.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-355\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-355",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-355",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 366",
+      "title": "Paleobiology",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Paleobiology.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-366\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-366",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-366",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 370",
+      "title": "Botany",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Botany.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-370\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-370",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-370",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 371",
+      "title": "Zoology",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Zoology.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-371\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-371",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-371",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 373",
+      "title": "Ecol. Principles & Application",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Organisms, environmental relationships and ecological field/laboratory studies.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-373\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-373",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-373",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 375",
+      "title": "Animal Behavior",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Animal Behavior.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-375\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-375",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-375",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 376",
+      "title": "Phycology",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Phycology.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-376\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-376",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-376",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 377",
+      "title": "Plant Systematics",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Plant Systematics.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-377\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-377",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-377",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 379",
+      "title": "Biology&Conservation of Birds",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Biology&Conservation of Birds.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-379\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-379",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-379",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 391",
+      "title": "Teaching Introductory Biology",
+      "credits": "2",
+      "creditMinimum": 2.0,
+      "creditMaximum": 2.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Teaching Introductory Biology.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-391\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-391",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-391",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 401",
+      "title": "Molecular Genetics",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "DNA, gene expression, genomes and molecular genetics.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-401\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-401",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-401",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 402",
+      "title": "Immunology",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Immunology.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-402\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-402",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-402",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 403",
+      "title": "Biochemistry",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Biochemistry.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-403\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-403",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-403",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 405",
+      "title": "Vertebrate Endocrinology",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Vertebrate Endocrinology.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-405\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-405",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-405",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 407",
+      "title": "Biology of AIDS",
+      "credits": "2",
+      "creditMinimum": 2.0,
+      "creditMaximum": 2.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Biology of AIDS.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-407\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-407",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-407",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 421",
+      "title": "Microbiology Laboratory",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Microbiology Laboratory.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-421\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-421",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-421",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 425",
+      "title": "Molecular Biology Laboratory",
+      "credits": "2",
+      "creditMinimum": 2.0,
+      "creditMaximum": 2.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Molecular Biology Laboratory.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-425\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-425",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-425",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 426",
+      "title": "Biochemistry Laboratory",
+      "credits": "2",
+      "creditMinimum": 2.0,
+      "creditMaximum": 2.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Biochemistry Laboratory.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-426\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-426",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-426",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 427",
+      "title": "Cell Biology Laboratory",
+      "credits": "2",
+      "creditMinimum": 2.0,
+      "creditMaximum": 2.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Cell Biology Laboratory.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-427\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-427",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-427",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 428",
+      "title": "Functional Genomics&Proteomics",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Functional Genomics&Proteomics.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-428\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-428",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-428",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 430",
+      "title": "Animal Physiology",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Animal Physiology.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-430\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-430",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-430",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 437",
+      "title": "Biostatistics",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Biostatistics.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-437\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-437",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-437",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 441",
+      "title": "Molecular Ecology Laboratory",
+      "credits": "2",
+      "creditMinimum": 2.0,
+      "creditMaximum": 2.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Molecular Ecology Laboratory.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-441\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-441",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-441",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 442",
+      "title": "Mycology",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Mycology.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-442\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-442",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-442",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 451",
+      "title": "Current Topics in EvoS",
+      "credits": "2",
+      "creditMinimum": 2.0,
+      "creditMaximum": 2.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Current Topics in EvoS.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-451\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-451",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-451",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 455",
+      "title": "Principles Ecosystem Ecology",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Principles Ecosystem Ecology.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-455\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-455",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-455",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 456",
+      "title": "Evolution & Human Behavior",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Evolution & Human Behavior.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-456\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-456",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-456",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 459",
+      "title": "Biogeography",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Biogeography.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-459\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-459",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-459",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 461",
+      "title": "Freshwater Biology",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Freshwater Biology.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-461\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-461",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-461",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 468",
+      "title": "Behavior and Disease",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Behavior and Disease.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-468\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-468",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-468",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 472",
+      "title": "Tropical Ecology&Conservation",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Tropical Ecology&Conservation.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-472\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-472",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-472",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 473",
+      "title": "Ecology Lab",
+      "credits": "2",
+      "creditMinimum": 2.0,
+      "creditMaximum": 2.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Ecology Lab.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-473\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-473",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-473",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 474",
+      "title": "Fungi and Sustainability",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Fungi and Sustainability.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-474\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-474",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-474",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 475",
+      "title": "Entomology",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Entomology.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-475\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-475",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-475",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 476",
+      "title": "Population Ecology",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Population Ecology.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-476\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-476",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-476",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "BIOL 477",
+      "title": "Conservation Biology",
+      "credits": "4",
+      "creditMinimum": 4.0,
+      "creditMaximum": 4.0,
+      "requiresCreditSelection": false,
+      "description": "Biology subject: Conservation Biology.\nOfficial description and enrollment details: https://www.binghamton.edu/biology/courses.html#BIOL-477\nDepartmental listing; current catalog prerequisites require advisor confirmation.",
+      "required": false,
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Current prerequisite logic has not been certified. Check the official course source before enrollment; the import does not imply that prerequisites are absent.",
+        "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-477",
+        "catalogYear": "2026-2027"
+      },
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-477",
+      "detailsStatus": "department_source_captured",
+      "prerequisiteStatus": "unverified"
+    },
+    {
+      "courseCode": "CHEM 104",
+      "title": "General Chemistry I",
+      "credits": "4",
+      "creditMinimum": 4,
+      "creditMaximum": 4,
+      "description": "Atomic structure, chemical reactions, bonding and thermochemistry.\nSource: https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+      "sourceUrl": "https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+      "required": false,
+      "prerequisiteStatus": "unverified",
+      "detailsStatus": "current_guide_captured",
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Source captured from the 2026-2027 guide. An advisor must confirm prerequisites, exclusions and placement before enrollment.",
+        "sourceUrl": "https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+        "catalogYear": "2026-2027"
+      }
+    },
+    {
+      "courseCode": "CHEM 105",
+      "title": "General Chemistry II",
+      "credits": "4",
+      "creditMinimum": 4,
+      "creditMaximum": 4,
+      "description": "Equilibrium, reaction rates, thermodynamics and electrochemistry.\nSource: https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+      "sourceUrl": "https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+      "required": false,
+      "prerequisiteStatus": "unverified",
+      "detailsStatus": "current_guide_captured",
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Source captured from the 2026-2027 guide. An advisor must confirm prerequisites, exclusions and placement before enrollment.",
+        "sourceUrl": "https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+        "catalogYear": "2026-2027"
+      }
+    },
+    {
+      "courseCode": "CHEM 106",
+      "title": "General Chemistry Laboratory",
+      "credits": "2",
+      "creditMinimum": 2,
+      "creditMaximum": 2,
+      "description": "Chemistry laboratory skills, research and scientific communication.\nSource: https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+      "sourceUrl": "https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+      "required": false,
+      "prerequisiteStatus": "unverified",
+      "detailsStatus": "current_guide_captured",
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Source captured from the 2026-2027 guide. An advisor must confirm prerequisites, exclusions and placement before enrollment.",
+        "sourceUrl": "https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+        "catalogYear": "2026-2027"
+      }
+    },
+    {
+      "courseCode": "CHEM 107",
+      "title": "General Chemistry I for Chemistry/Biochemistry Majors",
+      "credits": "4",
+      "creditMinimum": 4,
+      "creditMaximum": 4,
+      "description": "Introductory chemistry with laboratory for chemistry-related majors.\nSource: https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+      "sourceUrl": "https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+      "required": false,
+      "prerequisiteStatus": "unverified",
+      "detailsStatus": "current_guide_captured",
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Source captured from the 2026-2027 guide. An advisor must confirm prerequisites, exclusions and placement before enrollment.",
+        "sourceUrl": "https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+        "catalogYear": "2026-2027"
+      }
+    },
+    {
+      "courseCode": "CHEM 108",
+      "title": "General Chemistry II for Chemistry/Biochemistry Majors",
+      "credits": "4",
+      "creditMinimum": 4,
+      "creditMaximum": 4,
+      "description": "Continuation of introductory chemistry with laboratory.\nSource: https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+      "sourceUrl": "https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+      "required": false,
+      "prerequisiteStatus": "unverified",
+      "detailsStatus": "current_guide_captured",
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Source captured from the 2026-2027 guide. An advisor must confirm prerequisites, exclusions and placement before enrollment.",
+        "sourceUrl": "https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+        "catalogYear": "2026-2027"
+      }
+    },
+    {
+      "courseCode": "CHEM 111",
+      "title": "Chemical Principles",
+      "credits": "4",
+      "creditMinimum": 4,
+      "creditMaximum": 4,
+      "description": "Integrated introductory chemistry with laboratory.\nSource: https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+      "sourceUrl": "https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+      "required": false,
+      "prerequisiteStatus": "unverified",
+      "detailsStatus": "current_guide_captured",
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Source captured from the 2026-2027 guide. An advisor must confirm prerequisites, exclusions and placement before enrollment.",
+        "sourceUrl": "https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+        "catalogYear": "2026-2027"
+      }
+    },
+    {
+      "courseCode": "CHEM 231",
+      "title": "Organic Chemistry I",
+      "credits": "4",
+      "creditMinimum": 4,
+      "creditMaximum": 4,
+      "description": "Organic structure, stereochemistry and reactivity.\nSource: https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+      "sourceUrl": "https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+      "required": true,
+      "prerequisiteStatus": "unverified",
+      "detailsStatus": "current_guide_captured",
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Source captured from the 2026-2027 guide. An advisor must confirm prerequisites, exclusions and placement before enrollment.",
+        "sourceUrl": "https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+        "catalogYear": "2026-2027"
+      }
+    },
+    {
+      "courseCode": "CHEM 332",
+      "title": "Organic Chemistry II",
+      "credits": "4",
+      "creditMinimum": 4,
+      "creditMaximum": 4,
+      "description": "Further organic reactions and biologically relevant compounds.\nSource: https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+      "sourceUrl": "https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+      "required": true,
+      "prerequisiteStatus": "unverified",
+      "detailsStatus": "current_guide_captured",
+      "rule": {
+        "allOf": [],
+        "minimumCredits": 0,
+        "minimumGrade": "",
+        "reviewNotes": "Source captured from the 2026-2027 guide. An advisor must confirm prerequisites, exclusions and placement before enrollment.",
+        "sourceUrl": "https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+        "catalogYear": "2026-2027"
+      }
+    }
+  ],
+  "requirements": [
+    {
+      "key": "general-chemistry",
+      "name": "General chemistry pathway",
+      "description": "Choose one whole route: CHEM 104 + CHEM 105 + CHEM 106; OR CHEM 107 + CHEM 108; OR CHEM 111. Do not require every alternative.\n\nAdditional degree obligations (these are not additional copies of a course-choice slot):\nApproved math / science electives: Complete 8 approved credits. Confirm current approved course details before adding choices. The department lists chemistry, mathematics, physics, computing, environmental science and limited introductory geology options; approval is required for other courses.\nBiology residency and grading: At least 28 upper-level BIOL credits, including both selected cores, must be taken in Harpur College. BIOL 494-498 count at most 8 credits in the current guide; only one lab may come from BIOL 495/497/498. Review grading exceptions, placement conditions and double-major exclusions in the official guide.\nHarpur College degree requirements: For current BS cohorts: at least 126 total credits, 2.0 GPA, 46 upper-level credits, 44 Harpur residency credits and 63 liberal-arts credits. Complete the Harpur writing combination and university General Education requirements. Verify cohort rules and approved overlaps. https://www.binghamton.edu/harpur/advising/requirements-policies/degree-requirements.html",
+      "includedCourseCodes": [
+        "CHEM 104",
+        "CHEM 105",
+        "CHEM 106",
+        "CHEM 107",
+        "CHEM 108",
+        "CHEM 111"
+      ],
+      "excludedCourseCodes": [],
+      "creditMinimum": 4,
+      "creditMaximum": 10
+    },
+    {
+      "key": "statistics",
+      "name": "Approved statistics course",
+      "description": "Complete one approved full statistics course. AP Statistics does not satisfy this requirement. BIOL 437 is in the captured catalog; other departmental options require current course verification and advisor approval.",
+      "includedCourseCodes": [
+        "BIOL 437"
+      ],
+      "excludedCourseCodes": [],
+      "creditMinimum": 4,
+      "creditMaximum": 4
+    },
+    {
+      "key": "cmb",
+      "name": "Cell and molecular biology core",
+      "description": "Choose BIOL 311 OR BIOL 332 OR BIOL 401.",
+      "includedCourseCodes": [
+        "BIOL 311",
+        "BIOL 332",
+        "BIOL 401"
+      ],
+      "excludedCourseCodes": [],
+      "creditMinimum": 4,
+      "creditMaximum": 4
+    },
+    {
+      "key": "ee",
+      "name": "Ecology and evolution core",
+      "description": "Choose BIOL 351 OR BIOL 355 OR BIOL 373. BIOL 355 and BIOL 373 are not both creditable.",
+      "includedCourseCodes": [
+        "BIOL 351",
+        "BIOL 355",
+        "BIOL 373"
+      ],
+      "excludedCourseCodes": [],
+      "creditMinimum": 4,
+      "creditMaximum": 4
+    },
+    {
+      "key": "upper-biology",
+      "name": "Upper-level biology electives",
+      "description": "Complete 20 additional BIOL credits at 300+ level, including two qualifying labs of at least 2 credits each. Do not double-count the chosen CMB/EE cores. BIOL 490-493 are excluded. The research/internship restrictions and lab eligibility must be reviewed individually.",
+      "includedCourseCodes": [
+        "BIOL 304",
+        "BIOL 311",
+        "BIOL 313",
+        "BIOL 314",
+        "BIOL 318",
+        "BIOL 319",
+        "BIOL 323",
+        "BIOL 324",
+        "BIOL 329",
+        "BIOL 332",
+        "BIOL 340",
+        "BIOL 341",
+        "BIOL 347",
+        "BIOL 351",
+        "BIOL 352",
+        "BIOL 355",
+        "BIOL 366",
+        "BIOL 370",
+        "BIOL 371",
+        "BIOL 373",
+        "BIOL 375",
+        "BIOL 376",
+        "BIOL 377",
+        "BIOL 379",
+        "BIOL 391",
+        "BIOL 401",
+        "BIOL 402",
+        "BIOL 403",
+        "BIOL 405",
+        "BIOL 407",
+        "BIOL 421",
+        "BIOL 425",
+        "BIOL 426",
+        "BIOL 427",
+        "BIOL 428",
+        "BIOL 430",
+        "BIOL 437",
+        "BIOL 441",
+        "BIOL 442",
+        "BIOL 451",
+        "BIOL 455",
+        "BIOL 456",
+        "BIOL 459",
+        "BIOL 461",
+        "BIOL 468",
+        "BIOL 472",
+        "BIOL 473",
+        "BIOL 474",
+        "BIOL 475",
+        "BIOL 476",
+        "BIOL 477"
+      ],
+      "excludedCourseCodes": [],
+      "creditMinimum": 20,
+      "creditMaximum": 20
+    }
+  ],
+  "placements": [
+    {
+      "courseCode": "BIOL 113",
+      "yearNumber": 1,
+      "semester": "Fall",
+      "source": "suggested"
+    },
+    {
+      "courseCode": "BIOL 114",
+      "yearNumber": 1,
+      "semester": "Spring",
+      "source": "suggested"
+    },
+    {
+      "courseCode": "BIOL 115",
+      "yearNumber": 1,
+      "semester": "Spring",
+      "source": "suggested"
+    },
+    {
+      "courseCode": "CHEM 231",
+      "yearNumber": 2,
+      "semester": "Fall",
+      "source": "suggested"
+    },
+    {
+      "courseCode": "CHEM 332",
+      "yearNumber": 2,
+      "semester": "Spring",
+      "source": "suggested"
+    },
+    {
+      "requirementKey": "general-chemistry",
+      "yearNumber": 1,
+      "semester": "Fall",
+      "source": "suggested"
+    },
+    {
+      "requirementKey": "statistics",
+      "yearNumber": 2,
+      "semester": "Spring",
+      "source": "suggested"
+    },
+    {
+      "requirementKey": "cmb",
+      "yearNumber": 3,
+      "semester": "Fall",
+      "source": "suggested"
+    },
+    {
+      "requirementKey": "ee",
+      "yearNumber": 3,
+      "semester": "Spring",
+      "source": "suggested"
+    },
+    {
+      "requirementKey": "upper-biology",
+      "yearNumber": 4,
+      "semester": "Fall",
+      "source": "suggested"
+    }
+  ],
+  "unresolvedCourses": [
+    {
+      "courseCode": "BIOL 470",
+      "title": "Plant Ecology",
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-470",
+      "reason": "Department lists variable credits or omits a numeric credit value; current catalog verification is pending. No credit value has been invented."
+    },
+    {
+      "courseCode": "BIOL 491",
+      "title": "Practicum In College Teaching",
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-491",
+      "reason": "Department lists variable credits or omits a numeric credit value; current catalog verification is pending. No credit value has been invented."
+    },
+    {
+      "courseCode": "BIOL 494",
+      "title": "Internship",
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-494",
+      "reason": "Department lists variable credits or omits a numeric credit value; current catalog verification is pending. No credit value has been invented."
+    },
+    {
+      "courseCode": "BIOL 495",
+      "title": "Laboratory Or Field Internship",
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-495",
+      "reason": "Department lists variable credits or omits a numeric credit value; current catalog verification is pending. No credit value has been invented."
+    },
+    {
+      "courseCode": "BIOL 496",
+      "title": "Independent Study",
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-496",
+      "reason": "Department lists variable credits or omits a numeric credit value; current catalog verification is pending. No credit value has been invented."
+    },
+    {
+      "courseCode": "BIOL 497",
+      "title": "Independent Study",
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-497",
+      "reason": "Department lists variable credits or omits a numeric credit value; current catalog verification is pending. No credit value has been invented."
+    },
+    {
+      "courseCode": "BIOL 498",
+      "title": "Continuing Independent Study",
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-498",
+      "reason": "Department lists variable credits or omits a numeric credit value; current catalog verification is pending. No credit value has been invented."
+    },
+    {
+      "courseCode": "BIOL 499",
+      "title": "Honors Thesis",
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/courses.html#BIOL-499",
+      "reason": "Department lists variable credits or omits a numeric credit value; current catalog verification is pending. No credit value has been invented."
+    },
+    {
+      "courseCode": "MATH 147",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "MATH 148",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "ANTH 200",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "PSYC 243",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "BIOL 447",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "CHEM 221",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "CHEM 335",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "CHEM 341",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "CHEM 351",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "CS 110",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "CS 140",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "ENVI 201",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "ENVI 328",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "ENVI 382",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "MATH 224",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "MATH 225",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "MATH 226",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "MATH 227",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "MATH 304",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "MATH 314",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "PHYS 121",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "PHYS 122",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "PHYS 131",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    },
+    {
+      "courseCode": "PHYS 132",
+      "title": null,
+      "credits": null,
+      "sourceUrl": "https://www.binghamton.edu/biology/undergraduate/major-requirements.html",
+      "reason": "Listed as an approved or potentially approved option; numeric course details need current catalog confirmation. ENVI 328 versus ENVI 382 and BIOL 447 need explicit advisor resolution."
+    }
+  ],
+  "notes": [
+    "Course catalog data is sourced; prerequisite logic and individual degree eligibility are not certified by this import.",
+    "Suggested placements are editable planning choices, not guaranteed offerings or enrollment approval.",
+    "The live academic guide returned an AWS access challenge during this capture. Earlier current-guide evidence and accessible official department sources are retained; unresolved records are explicitly separate from importable courses.",
+    "Policy-only obligations are preserved with the first editable requirement and in the source bundle; the existing course-choice builder does not automatically certify aggregate degree, residency, lab, grading or cross-slot rules."
+  ],
+  "degreeCreditMinimum": 126,
+  "majorCreditMinimum": 62,
+  "majorCreditMaximum": 68,
+  "policies": [
+    {
+      "key": "math-science",
+      "name": "Approved math / science electives",
+      "description": "Complete 8 approved credits. Confirm current approved course details before adding choices. The department lists chemistry, mathematics, physics, computing, environmental science and limited introductory geology options; approval is required for other courses.",
+      "includedCourseCodes": [],
+      "excludedCourseCodes": [],
+      "creditMinimum": 8,
+      "creditMaximum": null
+    },
+    {
+      "key": "biology-policy",
+      "name": "Biology residency and grading",
+      "description": "At least 28 upper-level BIOL credits, including both selected cores, must be taken in Harpur College. BIOL 494-498 count at most 8 credits in the current guide; only one lab may come from BIOL 495/497/498. Review grading exceptions, placement conditions and double-major exclusions in the official guide.",
+      "includedCourseCodes": [],
+      "excludedCourseCodes": [],
+      "creditMinimum": null,
+      "creditMaximum": null
+    },
+    {
+      "key": "harpur",
+      "name": "Harpur College degree requirements",
+      "description": "For current BS cohorts: at least 126 total credits, 2.0 GPA, 46 upper-level credits, 44 Harpur residency credits and 63 liberal-arts credits. Complete the Harpur writing combination and university General Education requirements. Verify cohort rules and approved overlaps. https://www.binghamton.edu/harpur/advising/requirements-policies/degree-requirements.html",
+      "includedCourseCodes": [],
+      "excludedCourseCodes": [],
+      "creditMinimum": null,
+      "creditMaximum": null
+    }
+  ]
+}

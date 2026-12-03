@@ -1,0 +1,6584 @@
+[
+  {
+    "description": "Cultural understanding and global connection are critical to life in the 21st century. This pathway explores the diversity of human cultures, attitudes, beliefs and behaviors and the interconnectivity of world markets and political systems. Courses w... Show more",
+    "id": "143",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "APY 106LEC",
+            "title": "Introduction to Cultural Anthropology"
+          },
+          {
+            "code": "APY 104LEC",
+            "title": "Great Sites in Archaeology and the Romantic Imagination"
+          },
+          {
+            "code": "APY 105LEC",
+            "title": "Introduction to Anthropology"
+          },
+          {
+            "code": "AS 221LEC",
+            "title": "Survey of Asian Literature"
+          },
+          {
+            "code": "AS 338LEC",
+            "title": "Islam and Literature"
+          },
+          {
+            "code": "AS 345LEC",
+            "title": "Contemporary Korean Popular Culture and the Korean Wave"
+          },
+          {
+            "code": "AS 347LEC",
+            "title": "The Fantastical World of Japanese Anime"
+          },
+          {
+            "code": "ASL 306LEC",
+            "title": "Third-Year American Sign Language 2nd Semester"
+          },
+          {
+            "code": "CHI 204DIS",
+            "title": "Second-Year Chinese for Heritage Learners"
+          },
+          {
+            "code": "CL 105LEC",
+            "title": "Greek & Roman Archaeology"
+          },
+          {
+            "code": "CL 110LEC",
+            "title": "The Latest News from the Ancient World"
+          },
+          {
+            "code": "CL 112LEC",
+            "title": "Stone Axe to Tank:  Warfare in World History"
+          },
+          {
+            "code": "CL 228LEC",
+            "title": "Warfare in the Ancient World"
+          },
+          {
+            "code": "COL 112LEC",
+            "title": "Cross-Cultural Explorations:  Encounters with Western, East Asian, and African Cultures"
+          },
+          {
+            "code": "DMS 235LEC",
+            "title": "Korean Cinema"
+          },
+          {
+            "code": "END 331SEM",
+            "title": "Urban China in Transition"
+          },
+          {
+            "code": "END 363LEC",
+            "title": "Cities and Globalization"
+          },
+          {
+            "code": "ENG 110LEC",
+            "title": "Great Books"
+          },
+          {
+            "code": "ENG 232LEC",
+            "title": "British Writers II"
+          },
+          {
+            "code": "ENG 290LEC",
+            "title": "Literature & War"
+          },
+          {
+            "code": "ENG 374LEC",
+            "title": "Bible As Literature"
+          },
+          {
+            "code": "FR 151LEC",
+            "title": "Intermediate French 1st Semester"
+          },
+          {
+            "code": "GEO 100LEC",
+            "title": "World Regions & Issues"
+          },
+          {
+            "code": "GEO 102LEC",
+            "title": "Introduction to Human Geography"
+          },
+          {
+            "code": "GEO 103LEC",
+            "title": "Global Economic Geographies"
+          },
+          {
+            "code": "GEO 330LEC",
+            "title": "Dynamics of International Business"
+          },
+          {
+            "code": "GEO 334LEC",
+            "title": "International Business Cultures"
+          },
+          {
+            "code": "GGS 347SEM",
+            "title": "Gender and Sexuality in Latin America"
+          },
+          {
+            "code": "GR 101LEC",
+            "title": "Ancient Greek Language and Culture I"
+          },
+          {
+            "code": "HEB 101LEC",
+            "title": "Elementary Hebrew"
+          },
+          {
+            "code": "HIS 141LR",
+            "title": "World History to 1500"
+          },
+          {
+            "code": "HIS 142LR",
+            "title": "World History since 1500"
+          },
+          {
+            "code": "HIS 143LR",
+            "title": "Global Inequality and Power"
+          },
+          {
+            "code": "HIS 181LR",
+            "title": "Asian Civilization 1"
+          },
+          {
+            "code": "HIS 182LR",
+            "title": "Asian Civilization II"
+          },
+          {
+            "code": "HIS 205LEC",
+            "title": "History of the Middle East"
+          },
+          {
+            "code": "HIS 293LEC",
+            "title": "The Second World War"
+          },
+          {
+            "code": "HIS 312LEC",
+            "title": "Politics of Film and Literature in Contemporary Iran"
+          },
+          {
+            "code": "HIS 314LEC",
+            "title": "Modern Africa: Globalization and Imperialism Since 1800"
+          },
+          {
+            "code": "HIS 391LEC",
+            "title": "China and the World"
+          },
+          {
+            "code": "ITA 151LEC",
+            "title": "Intermediate Italian 1st Semester"
+          },
+          {
+            "code": "ITA 392SEM",
+            "title": "Italian Food: Culture, Health, Sustainability, Marketing"
+          },
+          {
+            "code": "JDS 103LEC",
+            "title": "Introduction to Judaism"
+          },
+          {
+            "code": "JDS 240LEC",
+            "title": "Scripture and Interpretation"
+          },
+          {
+            "code": "JDS 275LEC",
+            "title": "History of Antisemitism: From Antiquity to the Present"
+          },
+          {
+            "code": "JDS 284LEC",
+            "title": "Justice in Bibles, Law, and Philosophy"
+          },
+          {
+            "code": "JDS 302LEC",
+            "title": "Biblical Hebrew II"
+          },
+          {
+            "code": "JPN 321LEC",
+            "title": "Food Culture in Japan"
+          },
+          {
+            "code": "LAT 101LEC",
+            "title": "Latin Language and Culture I"
+          },
+          {
+            "code": "MGG 205SEM",
+            "title": "Social Innovation & Entrepreneurial Leadership in Africa"
+          },
+          {
+            "code": "MGG 301LEC",
+            "title": "International Business in Europe"
+          },
+          {
+            "code": "MGG 302LEC",
+            "title": "Social Innovation and Entrepreneurial Leadership in Latin America and Caribbean"
+          },
+          {
+            "code": "MGG 306SEM",
+            "title": "Ghana:  Social & Intercultural Leadership in Africa"
+          },
+          {
+            "code": "MGG 380LEC",
+            "title": "International Business in Asia"
+          },
+          {
+            "code": "MOH 101SEM",
+            "title": "Introduction to Mohawk Language"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          },
+          {
+            "code": "PHI 376LEC",
+            "title": "Buddhist Philosophy"
+          },
+          {
+            "code": "POL 111DIS",
+            "title": "Elementary Polish 1st Semester"
+          },
+          {
+            "code": "PSC 102LEC",
+            "title": "Introduction to International Politics"
+          },
+          {
+            "code": "PSC 103LEC",
+            "title": "Introduction to Comparative Politics"
+          },
+          {
+            "code": "PSC 326LEC",
+            "title": "War and International Security"
+          },
+          {
+            "code": "PSC 328LEC",
+            "title": "International Political Economy"
+          },
+          {
+            "code": "PSC 330LEC",
+            "title": "International Relations Problems"
+          },
+          {
+            "code": "PSC 338LEC",
+            "title": "Comparative Foreign Policy"
+          },
+          {
+            "code": "PSC 347LEC",
+            "title": "The Logic of Political Violence"
+          },
+          {
+            "code": "PSC 385LEC",
+            "title": "Domination to Democracy: Czechia"
+          },
+          {
+            "code": "RLL 175LEC",
+            "title": "Indigenous Cultures of Latin America Through the Lens of Theatre"
+          },
+          {
+            "code": "RLL 201LEC",
+            "title": "Creoles, Pidgins and Mixed Languages and Cultures"
+          },
+          {
+            "code": "RSP 313LEC",
+            "title": "World Religions"
+          },
+          {
+            "code": "SCN 101SEM",
+            "title": "Introduction to Seneca Language"
+          },
+          {
+            "code": "SPA 151LEC",
+            "title": "Intermediate Spanish 1st Semester"
+          },
+          {
+            "code": "TUS 101SEM",
+            "title": "Introduction to Tuscarora Language"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "MUS 301LEC",
+            "title": "Sound Recording and Production 1"
+          },
+          {
+            "code": "AAS 253LEC",
+            "title": "Blacks in Films"
+          },
+          {
+            "code": "AAS 254LEC",
+            "title": "Race in Films"
+          },
+          {
+            "code": "AAS 280LEC",
+            "title": "Survey of African Studies"
+          },
+          {
+            "code": "AAS 358SEM",
+            "title": "African Diaspora"
+          },
+          {
+            "code": "AHI 101LEC",
+            "title": "Survey of Art History: Egypt to Northern Renaissance"
+          },
+          {
+            "code": "AHI 102LEC",
+            "title": "Survey of Art History: Italian Renaissance to Present"
+          },
+          {
+            "code": "AHI 105LEC",
+            "title": "Mythology in the Ancient World"
+          },
+          {
+            "code": "AHI 111LEC",
+            "title": "World Civilizations through Art and Material Culture"
+          },
+          {
+            "code": "AHI 204LEC",
+            "title": "Mythology in Art"
+          },
+          {
+            "code": "AHI 258LEC",
+            "title": "Impressionism & Post Impressionism"
+          },
+          {
+            "code": "AHI 309LEC",
+            "title": "Arts of the Islamic World"
+          },
+          {
+            "code": "AHI 395LEC",
+            "title": "Contemporary Art"
+          },
+          {
+            "code": "AMS 325SEM",
+            "title": "Contemporary Afro-Caribbean Religion"
+          },
+          {
+            "code": "ARC 121LEC",
+            "title": "Introduction to Architecture"
+          },
+          {
+            "code": "ARC 231LR",
+            "title": "Architecture History: Ancient - 1450"
+          },
+          {
+            "code": "AS 333LEC",
+            "title": "South Asian Cinema:  Bollywood and Beyond"
+          },
+          {
+            "code": "AS 364LEC",
+            "title": "Chinese Film and Visual Culture"
+          },
+          {
+            "code": "CHI 280LEC",
+            "title": "Survey of Chinese Culture"
+          },
+          {
+            "code": "CL 100LEC",
+            "title": "Archaeology and Rediscovery in the Classical World"
+          },
+          {
+            "code": "CL 113LEC",
+            "title": "Myth and Religion in the Ancient World"
+          },
+          {
+            "code": "CL 222LEC",
+            "title": "Greek Civilization"
+          },
+          {
+            "code": "CL 223LEC",
+            "title": "Roman Civilization"
+          },
+          {
+            "code": "COL 233LEC",
+            "title": "Literature and Happiness"
+          },
+          {
+            "code": "DMS 213LEC",
+            "title": "Immigration and Film"
+          },
+          {
+            "code": "DMS 333LEC",
+            "title": "World Cinema"
+          },
+          {
+            "code": "END 330DIS",
+            "title": "Global Issues in Design Practice"
+          },
+          {
+            "code": "ENG 221LEC",
+            "title": "World Literature"
+          },
+          {
+            "code": "ENG 375LEC",
+            "title": "Heaven, Hell, and Judgement"
+          },
+          {
+            "code": "ENG 377LEC",
+            "title": "Mythology"
+          },
+          {
+            "code": "ENG 381LEC",
+            "title": "Film Directors"
+          },
+          {
+            "code": "GGS 205LEC",
+            "title": "Gender and Global Change"
+          },
+          {
+            "code": "GGS 241SEM",
+            "title": "Gender, Race, and Class in the Global South"
+          },
+          {
+            "code": "GGS 306SEM",
+            "title": "Gender and the Plague Microworld: Women and Science"
+          },
+          {
+            "code": "GGS 308LEC",
+            "title": "Image and Gender"
+          },
+          {
+            "code": "GGS 325SEM",
+            "title": "Violence in a Gendered World"
+          },
+          {
+            "code": "GGS 330SEM",
+            "title": "Global Women's Voices"
+          },
+          {
+            "code": "GGS 334LEC",
+            "title": "Gender and Sexuality in the Middles East and North Africa"
+          },
+          {
+            "code": "GGS 360SEM",
+            "title": "Women's Health: Problems and Practices"
+          },
+          {
+            "code": "HIS 235LEC",
+            "title": "Latinx History, 1500 to Present"
+          },
+          {
+            "code": "HIS 273LEC",
+            "title": "The Art and Practice of Fashion"
+          },
+          {
+            "code": "HIS 307LEC",
+            "title": "History of Paris"
+          },
+          {
+            "code": "HIS 328LEC",
+            "title": "History of Brazil"
+          },
+          {
+            "code": "IDS 101LEC",
+            "title": "Introduction to Indigenous Studies"
+          },
+          {
+            "code": "IDS 103LEC",
+            "title": "Introduction to Haudenosaunee Languages and Culture"
+          },
+          {
+            "code": "IDS 104SEM",
+            "title": "Introduction to Land-Based Learning"
+          },
+          {
+            "code": "IDS 204LEC",
+            "title": "Indigenous Environmental Justice"
+          },
+          {
+            "code": "IDS 206SEM",
+            "title": "Indigenous Women: History and Theory"
+          },
+          {
+            "code": "IDS 207SEM",
+            "title": "Indigenous Resistance and Resurgence"
+          },
+          {
+            "code": "IDS 231SEM",
+            "title": "Early Indigenous History of 1871"
+          },
+          {
+            "code": "IDS 270LEC",
+            "title": "Indigenous Film Studies"
+          },
+          {
+            "code": "IDS 272LEC",
+            "title": "Indigenous Literature"
+          },
+          {
+            "code": "IDS 301LEC",
+            "title": "Introduction to Contemporary and Critical Indigenous Studies"
+          },
+          {
+            "code": "IDS 312SEM",
+            "title": "Haudenosaunee Peoples in Contemporary Times"
+          },
+          {
+            "code": "ITA 125LEC",
+            "title": "The Italian Tradition: Introduction to Italian Culture, or What Does It Mean to Be Italian"
+          },
+          {
+            "code": "ITA 221SEM",
+            "title": "Italian Americans: Culture and Identity"
+          },
+          {
+            "code": "ITA 223LEC",
+            "title": "Goal! Soccer in Italian and Global Culture and Society"
+          },
+          {
+            "code": "ITA 225LEC",
+            "title": "Italy and Italian Cinema: Global Contexts, Past and Present"
+          },
+          {
+            "code": "ITA 323SEM",
+            "title": "Italian Fashion: Culture, Tradition, and Global Challenges"
+          },
+          {
+            "code": "JDS 250LEC",
+            "title": "Introduction to Biblical Hebrew"
+          },
+          {
+            "code": "JDS 267LEC",
+            "title": "Ancient Western Wisdom"
+          },
+          {
+            "code": "MUS 113LEC",
+            "title": "Music in Society: Music and Gender"
+          },
+          {
+            "code": "MUS 115LEC",
+            "title": "Understanding Music: A Global Opportunity"
+          },
+          {
+            "code": "MUS 118LEC",
+            "title": "The Beatles, Race, and Gender in 1960's Popular Music"
+          },
+          {
+            "code": "MUS 204LEC",
+            "title": "Music and Money"
+          },
+          {
+            "code": "MUS 302LEC",
+            "title": "Sound Recording and Production 2"
+          },
+          {
+            "code": "MUS 364LEC",
+            "title": "World Music"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "PHI 101LEC",
+            "title": "Introduction to Philosophy"
+          },
+          {
+            "code": "PHI 343LEC",
+            "title": "Global Justice"
+          },
+          {
+            "code": "PHI 345LEC",
+            "title": "Aesthetics and the Philosophy of Art"
+          },
+          {
+            "code": "PHI 353LEC",
+            "title": "Negotiation & Conflict Resolution"
+          },
+          {
+            "code": "PHI 370LEC",
+            "title": "Early Modern Philosophy"
+          },
+          {
+            "code": "RUS 250LEC",
+            "title": "Soviet Cinema through a Sensory Approach"
+          },
+          {
+            "code": "TH 301LEC",
+            "title": "World Theatre Before 1700"
+          },
+          {
+            "code": "TH 325SEM",
+            "title": "Performance and the Critic"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "GEO 120LEC",
+            "title": "Maps: Earth From Above"
+          },
+          {
+            "code": "APY 108LEC",
+            "title": "Introduction to Archaeology"
+          },
+          {
+            "code": "APY 312LEC",
+            "title": "Culture and Reproduction"
+          },
+          {
+            "code": "APY 326LEC",
+            "title": "Near East and Mid East Prehistory"
+          },
+          {
+            "code": "APY 330LEC",
+            "title": "Prehistory of Europe"
+          },
+          {
+            "code": "APY 347LEC",
+            "title": "Understanding Human Variation"
+          },
+          {
+            "code": "APY 351SEM",
+            "title": "Global Migrations: Mapping Human Mobilities"
+          },
+          {
+            "code": "APY 389LEC",
+            "title": "World Museums, World Views"
+          },
+          {
+            "code": "APY 394LEC",
+            "title": "Shamans and Healers in South America"
+          },
+          {
+            "code": "BCH 403LEC",
+            "title": "Biochemical Principles"
+          },
+          {
+            "code": "BE 493SEM",
+            "title": "Research and Design in Biomedical Engineering"
+          },
+          {
+            "code": "BIO 305LEC",
+            "title": "Fundamentals of Biological Chemistry"
+          },
+          {
+            "code": "BMI 401LEC",
+            "title": "Introduction to Biomedical Informatics"
+          },
+          {
+            "code": "CE 408LR",
+            "title": "Chemical Engineering Plant Design"
+          },
+          {
+            "code": "CIE 340LR",
+            "title": "Environmental Engineering"
+          },
+          {
+            "code": "CIE 344LEC",
+            "title": "Sustainability"
+          },
+          {
+            "code": "CIE 359LEC",
+            "title": "Sustainability in Latin America: A Case Study in Costa Rica"
+          },
+          {
+            "code": "COM 202SEM",
+            "title": "Intercultural Communication"
+          },
+          {
+            "code": "CSE 450LEC",
+            "title": "Hardware/Software Integrated Systems Design I"
+          },
+          {
+            "code": "DAC 430LEC",
+            "title": "Dance History"
+          },
+          {
+            "code": "DAC 432LEC",
+            "title": "Applied Kinesiology and Anatomy for Dancers"
+          },
+          {
+            "code": "EAS 494SEM",
+            "title": "Interdisciplinary Capstone Design"
+          },
+          {
+            "code": "EE 383LR",
+            "title": "Communications Systems I"
+          },
+          {
+            "code": "EE 494SEM",
+            "title": "Senior Capstone Design Project"
+          },
+          {
+            "code": "ENS 494SEM",
+            "title": "Capstone Design 2"
+          },
+          {
+            "code": "ES 200LEC",
+            "title": "Introduction to Exercise Science"
+          },
+          {
+            "code": "GEO 333LEC",
+            "title": "International Trade"
+          },
+          {
+            "code": "IDS 330SEM",
+            "title": "Afro-Indigeneity: Black Natives, Anti-Blackness, and Decolonization"
+          },
+          {
+            "code": "IDS 332SEM",
+            "title": "Indigenous Perspectives on U.S. History"
+          },
+          {
+            "code": "IE 494LEC",
+            "title": "Capstone Industry Project"
+          },
+          {
+            "code": "JDS 202LEC",
+            "title": "Religion, Race, and Nation"
+          },
+          {
+            "code": "LIN 106LEC",
+            "title": "Languages of the World"
+          },
+          {
+            "code": "LIN 108LEC",
+            "title": "Roots of English"
+          },
+          {
+            "code": "LIN 205LEC",
+            "title": "Introduction to Linguistic Analysis"
+          },
+          {
+            "code": "LIN 207LEC",
+            "title": "Language, Society, and the Individual"
+          },
+          {
+            "code": "MAE 434LEC",
+            "title": "Aircraft Design"
+          },
+          {
+            "code": "MAE 494LEC",
+            "title": "Design Project"
+          },
+          {
+            "code": "MDI 450LEC",
+            "title": "Machine Learning in Materials Design"
+          },
+          {
+            "code": "MGG 105SEM",
+            "title": "First-Year Global Experience: UN Sustainable Development Goals"
+          },
+          {
+            "code": "MIC 301LLB",
+            "title": "Microbiology for Allied Health Professionals"
+          },
+          {
+            "code": "MIC 401LLB",
+            "title": "Biomedical Microbiology"
+          },
+          {
+            "code": "MT 401LR",
+            "title": "Clinical Biochemistry"
+          },
+          {
+            "code": "MTR 302LEC",
+            "title": "Music Theatre History"
+          },
+          {
+            "code": "NBC 410LLB",
+            "title": "Public Health Nursing for Population Health"
+          },
+          {
+            "code": "NMD 340LEC",
+            "title": "Patient Care and Management in NMT"
+          },
+          {
+            "code": "NSG 314LEC",
+            "title": "Application of Healthcare Informatics to Promote Health, Quality and Safety"
+          },
+          {
+            "code": "NSG 393SEM",
+            "title": "Informatics and the Health Care Environment"
+          },
+          {
+            "code": "NTR 402LEC",
+            "title": "Nutrition in the Life Cycle"
+          },
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          },
+          {
+            "code": "PGY 300LEC",
+            "title": "Human Physiology"
+          },
+          {
+            "code": "PGY 451LEC",
+            "title": "Human Physiology I"
+          },
+          {
+            "code": "PSC 332LEC",
+            "title": "International Organizations"
+          },
+          {
+            "code": "PSC 337LEC",
+            "title": "Human Trafficking"
+          },
+          {
+            "code": "PSC 343LEC",
+            "title": "The Politics of Civil War"
+          },
+          {
+            "code": "PSC 348LEC",
+            "title": "Trade Wars and International Trade Law"
+          },
+          {
+            "code": "PSC 349SEM",
+            "title": "Revolution and Culture in Paris"
+          },
+          {
+            "code": "PSC 350LEC",
+            "title": "Human Rights"
+          },
+          {
+            "code": "PSC 354LEC",
+            "title": "Capitalism and Democracy"
+          },
+          {
+            "code": "PSC 359LEC",
+            "title": "Comparative Public Policy"
+          },
+          {
+            "code": "SOC 309LEC",
+            "title": "Social Change"
+          },
+          {
+            "code": "SOC 358LEC",
+            "title": "Sociology of Food"
+          },
+          {
+            "code": "SW 111LEC",
+            "title": "Media Advocacy and the UN Sustainable Development Goals: Living and Leading in a Global World"
+          },
+          {
+            "code": "SW 112SEM",
+            "title": "Children's Rights Are Human Rights: Centering Children In the UN Sustainable Development Goals"
+          },
+          {
+            "code": "SW 345LEC",
+            "title": "Global Child Advocacy Issues"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "- Global Reflections",
+    "track": "Global Reflections",
+    "type": "global"
+  },
+  {
+    "description": "This is an opportunity to complete coursework anywhere in the world as part of your UB degree. A study abroad experience (short-term or semester) can be combined with Global Reflections and/or Language and Culture classes at UB to complete the Global... Show more",
+    "id": "144",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "MGG 306SEM",
+            "title": "Ghana:  Social & Intercultural Leadership in Africa"
+          },
+          {
+            "code": "MGG 380LEC",
+            "title": "International Business in Asia"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          },
+          {
+            "code": "UBC 402TUT",
+            "title": "Global Pathway Course - Languages"
+          },
+          {
+            "code": "UBC 403TUT",
+            "title": "Global Pathway Course - Civilization and History"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "CL 287LEC",
+            "title": "The Art & Archaeology of Greece"
+          },
+          {
+            "code": "CL 391LEC",
+            "title": "Art & Archaeology of Rome"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "TH 325SEM",
+            "title": "Performance and the Critic"
+          },
+          {
+            "code": "TH 481SEM",
+            "title": "Irish Dramatists"
+          },
+          {
+            "code": "UBC 401TUT",
+            "title": "Global Pathway Course - Arts"
+          },
+          {
+            "code": "UBC 404TUT",
+            "title": "Global Pathway Course - Humanities"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "MGG 105SEM",
+            "title": "First-Year Global Experience: UN Sustainable Development Goals"
+          },
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          },
+          {
+            "code": "SOC 358LEC",
+            "title": "Sociology of Food"
+          },
+          {
+            "code": "SOC 467LEC",
+            "title": "Sociology and Social Policy"
+          },
+          {
+            "code": "SOC 477SEM",
+            "title": "Sociology of Health Care"
+          },
+          {
+            "code": "UBC 400TUT",
+            "title": "Global Pathway Course - No UB Area"
+          },
+          {
+            "code": "UBC 405TUT",
+            "title": "Global Pathway Course - Social Sciences"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "-International Experience",
+    "track": "International Experience",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for true beginners only. Students with no prior instruction in Arabic should select this topic. Students with articulated credit for ARI 111 should also select this topic.\n\nStudents who are unsure which topic is most appropr... Show more",
+    "id": "150",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "ARI 111DIS",
+            "title": "First-Year Arabic 1st Semester"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "ARI 112DIS",
+            "title": "First-Year Arabic 2nd Semester"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "ARI 201LEC",
+            "title": "Arabic Second Year-First Semester"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "ARI 111: Introductory Arabic",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for true beginners only. Students with no prior instruction in American Sign Language should select this topic. Students with articulated credit for ASL 111 should also select this topic. \n\nStudents who are unsure which Topi... Show more",
+    "id": "148",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "ASL 111DIS",
+            "title": "First-Year American Sign Language 1st Semester"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "ASL 112DIS",
+            "title": "First-Year American Sign Language 2nd Semester"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "ASL 203LEC",
+            "title": "Second-Year American Sign Language 1st Semester"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "ASL 111: Introductory American Sign Language",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for true beginners only. Students with no prior instruction in Chinese should select this topic. Since these are 5 credit hour courses, only two courses are required to complete this topic. Students with articulated credit f... Show more",
+    "id": "97",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "CHI 101LEC",
+            "title": "First-Year Chinese"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "CHI 102LEC",
+            "title": "First-Year Chinese"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [],
+        "name": "List 3"
+      }
+    ],
+    "name": "CHI 101: Introductory Chinese",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This Topic is appropriate for students who speak but cannot read or write Chinese. The only prerequisite is oral fluency in Chinese. Students taking this course are not permitted to enroll in CHI101, CHI102, and vice versa\n\nStudents who are unsure wh... Show more",
+    "id": "195",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "CHI 104LEC",
+            "title": "First-Year Chinese for Heritage Learners"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "CHI 204DIS",
+            "title": "Second-Year Chinese for Heritage Learners"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [],
+        "name": "List 3"
+      }
+    ],
+    "name": "CHI 104: Chinese for Heritage Learners",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for students with a background in Chinese roughly equivalent to 3 or more years in high school. Students with articulated credit for just CHI 201 or CHI 201 and CHI 202 should also select this topic.\n\nStudents who are unsure... Show more",
+    "id": "99",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "CHI 201LEC",
+            "title": "Second-Year Chinese"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "CHI 202LEC",
+            "title": "Second-Year Chinese"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "CHI 301LEC",
+            "title": "Third-Year Chinese"
+          },
+          {
+            "code": "CHI 341LEC",
+            "title": "Classical Chinese I"
+          },
+          {
+            "code": "CHI 342LEC",
+            "title": "Classical Chinese II"
+          },
+          {
+            "code": "CHI 401LEC",
+            "title": "Fourth-Year Chinese I"
+          },
+          {
+            "code": "CHI 402LEC",
+            "title": "Fourth-Year Chinese II"
+          },
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "CHI: 201: Low Intermediate Chinese",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic should be selected by students with articulated credit for CHI 202.\n\nStudents who are unsure which topic is most appropriate to select based on their prior Chinese language experience should contact lin-info@buffalo.edu. The information th... Show more",
+    "id": "100",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "CHI 202LEC",
+            "title": "Second-Year Chinese"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "CHI 301LEC",
+            "title": "Third-Year Chinese"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "CHI 302LEC",
+            "title": "Third-Year Chinese"
+          },
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "CHI: 202: Mid Intermediate Chinese",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic should be selected by students with articulated credit for CHI 301.\n\nStudents who are unsure which topic is most appropriate to select based on their prior Chinese language experience should contact lin-info@buffalo.edu. The information th... Show more",
+    "id": "101",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "CHI 301LEC",
+            "title": "Third-Year Chinese"
+          },
+          {
+            "code": "CHI 302LEC",
+            "title": "Third-Year Chinese"
+          },
+          {
+            "code": "CHI 401LEC",
+            "title": "Fourth-Year Chinese I"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "CHI 302LEC",
+            "title": "Third-Year Chinese"
+          },
+          {
+            "code": "CHI 401LEC",
+            "title": "Fourth-Year Chinese I"
+          },
+          {
+            "code": "CHI 402LEC",
+            "title": "Fourth-Year Chinese II"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "CHI 341LEC",
+            "title": "Classical Chinese I"
+          },
+          {
+            "code": "CHI 342LEC",
+            "title": "Classical Chinese II"
+          },
+          {
+            "code": "CHI 401LEC",
+            "title": "Fourth-Year Chinese I"
+          },
+          {
+            "code": "CHI 402LEC",
+            "title": "Fourth-Year Chinese II"
+          },
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "CHI: 300-level: High Intermediate CHI",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for true beginners only.  Students with no prior instruction in French should select this topic. Students with articulated credit for FR 111 should also select this topic. \n\nStudents who are unsure which topic is most approp... Show more",
+    "id": "166",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "FR 111DIS",
+            "title": "Elementary French I"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "FR 112DIS",
+            "title": "Elementary French II"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "FR 201DIS",
+            "title": "Intermediate French I"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "FR 111: Introductory French",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is only available to transfer students whose introductory French courses at their prior institution articulate to FR 112 (without any articulation for FR 111).",
+    "id": "176",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "FR 112DIS",
+            "title": "Elementary French II"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "FR 201DIS",
+            "title": "Intermediate French I"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "FR 202DIS",
+            "title": "Intermediate French II"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "FR 112: Elementary French",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for students who took 3 or more years of French in a high school program wherein French was spoken most of the time or students who obtained scores of 3 in IB French tests. Students with official UB articulated credit for ju... Show more",
+    "id": "178",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "FR 201DIS",
+            "title": "Intermediate French I"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "FR 202DIS",
+            "title": "Intermediate French II"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "FR 211LEC",
+            "title": "Languages, Texts, and Contexts of the French-Speaking World I"
+          },
+          {
+            "code": "FR 212LEC",
+            "title": "Languages, Texts, and Contexts of the French-Speaking World II"
+          },
+          {
+            "code": "FR 213LEC",
+            "title": "Languages, Texts, and Contexts of the French-Speaking World III"
+          },
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "FR 201: Low Intermediate French",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic should be selected by students with official UB articulated credit for just FR 202.\n\nStudents who are unsure which topic is most appropriate to select based on their prior French language experience should contact rll-info@buffalo.edu.  Th... Show more",
+    "id": "190",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "FR 202DIS",
+            "title": "Intermediate French II"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "FR 211LEC",
+            "title": "Languages, Texts, and Contexts of the French-Speaking World I"
+          },
+          {
+            "code": "FR 212LEC",
+            "title": "Languages, Texts, and Contexts of the French-Speaking World II"
+          },
+          {
+            "code": "FR 213LEC",
+            "title": "Languages, Texts, and Contexts of the French-Speaking World III"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "FR 211LEC",
+            "title": "Languages, Texts, and Contexts of the French-Speaking World I"
+          },
+          {
+            "code": "FR 212LEC",
+            "title": "Languages, Texts, and Contexts of the French-Speaking World II"
+          },
+          {
+            "code": "FR 213LEC",
+            "title": "Languages, Texts, and Contexts of the French-Speaking World III"
+          },
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "FR 202: Mid Intermediate French",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic should be selected by students with official UB articulated credit for any one (1) FR 200-level course. Also, students who completed 4 or 5 years of high school training, especially AP classes (even without AP credit) or students who obtai... Show more",
+    "id": "107",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "FR 211LEC",
+            "title": "Languages, Texts, and Contexts of the French-Speaking World I"
+          },
+          {
+            "code": "FR 212LEC",
+            "title": "Languages, Texts, and Contexts of the French-Speaking World II"
+          },
+          {
+            "code": "FR 213LEC",
+            "title": "Languages, Texts, and Contexts of the French-Speaking World III"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "FR 211LEC",
+            "title": "Languages, Texts, and Contexts of the French-Speaking World I"
+          },
+          {
+            "code": "FR 212LEC",
+            "title": "Languages, Texts, and Contexts of the French-Speaking World II"
+          },
+          {
+            "code": "FR 213LEC",
+            "title": "Languages, Texts, and Contexts of the French-Speaking World III"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "FR 301LEC",
+            "title": "Survey of French Literature I"
+          },
+          {
+            "code": "FR 302LEC",
+            "title": "Survey of French Literature II"
+          },
+          {
+            "code": "FR 305LEC",
+            "title": "Reading French Historians"
+          },
+          {
+            "code": "FR 341LEC",
+            "title": "Topics in French Film"
+          },
+          {
+            "code": "FR 345LEC",
+            "title": "French Phonetics and Phonology"
+          },
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "FR: 200-level: High Intermediate French",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for true beginners only. Students with no prior instruction in German should select this topic. Since these are 5 credit hour courses, only two courses are required to complete this topic. Students with articulated credit fo... Show more",
+    "id": "108",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "GER 101LEC",
+            "title": "Elementary German 1st Semester"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "GER 102LEC",
+            "title": "Elementary German 2nd Semester"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [],
+        "name": "List 3"
+      }
+    ],
+    "name": "GER 101: Introductory German",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for students who took 3 or more years of German in a high school program wherein German was spoken most of the time. Students with articulated credit for just GER 151 or GER 151 and GER 152 should also select this topic. \n\nS... Show more",
+    "id": "109",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "GER 151LEC",
+            "title": "Intermediate German I"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "GER 152LEC",
+            "title": "Intermediate German II"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "GER 301LEC",
+            "title": "Survey of German Cultural History I"
+          },
+          {
+            "code": "GER 302LEC",
+            "title": "Survey of German Cultural History II"
+          },
+          {
+            "code": "GER 337LEC",
+            "title": "Advanced Conversation and Composition"
+          },
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "GER 151: Low Intermediate German",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic should be selected by students with official UB articulated credit for just GER 152.\n\nStudents who are unsure which topic is most appropriate to select based on their prior German language experience should contact lin-info@buffalo.edu. Th... Show more",
+    "id": "110",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "GER 152LEC",
+            "title": "Intermediate German II"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "GER 301LEC",
+            "title": "Survey of German Cultural History I"
+          },
+          {
+            "code": "GER 302LEC",
+            "title": "Survey of German Cultural History II"
+          },
+          {
+            "code": "GER 337LEC",
+            "title": "Advanced Conversation and Composition"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "GER 301LEC",
+            "title": "Survey of German Cultural History I"
+          },
+          {
+            "code": "GER 302LEC",
+            "title": "Survey of German Cultural History II"
+          },
+          {
+            "code": "GER 337LEC",
+            "title": "Advanced Conversation and Composition"
+          },
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "GER 152: Mid Intermediate German",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for true beginners only. Students with no prior instruction in Ancient Greek should select this topic. Since these are 5 credit hour courses, only two courses are required to complete this topic. Students with articulated cr... Show more",
+    "id": "111",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "GR 101LEC",
+            "title": "Ancient Greek Language and Culture I"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "GR 201LEC",
+            "title": "Ancient Greek Language and Culture II"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [],
+        "name": "List 3"
+      }
+    ],
+    "name": "GR 101: Introductory Ancient Greek",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for true beginners only. Students with no prior instruction in Modern Greek should select this topic. Students with articulated credit for GRE 101 should also select this topic. \n\nStudents who are unsure which topic is most ... Show more",
+    "id": "173",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "GRE 111DIS",
+            "title": "Elementary Modern Greek 1st Semester"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "GRE 112DIS",
+            "title": "Elementary Modern Greek 2nd Semester"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "GRE 113DIS",
+            "title": "Elementary Modern Greek 3rd Semester"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "GRE 111: Introductory Modern Greek",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for true beginners only. Students with no prior instruction in Hebrew should select this topic. Since these are 5 credit hour courses, only two courses are required to complete this topic. Students with articulated credit fo... Show more",
+    "id": "197",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "HEB 101LEC",
+            "title": "Elementary Hebrew"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "HEB 102LEC",
+            "title": "Elementary Modern Hebrew 2"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "HEB 201LEC",
+            "title": "Intermediate Hebrew 1"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "HEB 101: Introductory Hebrew",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is only available to transfer students whose introductory Hebrew courses at their prior institution articulate to HEB 102 (without any articulation for HEB 101).",
+    "id": "142",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "HEB 102LEC",
+            "title": "Elementary Modern Hebrew 2"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "HEB 201LEC",
+            "title": "Intermediate Hebrew 1"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "HEB 202LEC",
+            "title": "Intermediate Hebrew 2"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "HEB 102: Elementary Hebrew",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for true beginners only. Students with no prior instruction in Hindi-Urdu should select this topic. Since these are 5 credit hour courses, only two courses are required to complete this topic. Students with articulated credi... Show more",
+    "id": "114",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "HIN 101LEC",
+            "title": "Intensive First Year Hindi-Urdu"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "HIN 102LEC",
+            "title": "Intensive First Year Hindi-Urdu"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [],
+        "name": "List 3"
+      }
+    ],
+    "name": "HIN 101: Introductory Hindi-Urdu",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for true beginners only.  Students with no prior instruction in Italian should select this topic. Students with articulated credit for ITA 111 should also select this topic. \n\nStudents who are unsure which topic is most appr... Show more",
+    "id": "168",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "ITA 111DIS",
+            "title": "Elementary Italian I"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "ITA 112DIS",
+            "title": "Elementary Italian II"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "ITA 201DIS",
+            "title": "Intermediate Italian I"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "ITA 111: Introductory Italian",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is only available to transfer students whose introductory Italian courses at their prior institution articulate to ITA 112 (without any articulation for ITA 111).",
+    "id": "180",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "ITA 112DIS",
+            "title": "Elementary Italian II"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "ITA 201DIS",
+            "title": "Intermediate Italian I"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "ITA 202DIS",
+            "title": "Intermediate Italian II"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "ITA 112: Elementary Italian",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for students who took 3 or more years of Italian in a high school program wherein Italian was spoken most of the time. Students with official UB articulated credit for just ITA 201 or ITA 201 and ITA 202 should also select t... Show more",
+    "id": "182",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "ITA 201DIS",
+            "title": "Intermediate Italian I"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "ITA 202DIS",
+            "title": "Intermediate Italian II"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "ITA 207LEC",
+            "title": "Italian Conversation & Composition"
+          },
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "ITA 201: Low Intermediate Italian",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This Topic should be selected by students with official UB articulated credit for just ITA 202.\n\nStudents who are unsure which topic is most appropriate to select based on their prior Italian language experience should contact rll-info@buffalo.edu. T... Show more",
+    "id": "192",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "ITA 202DIS",
+            "title": "Intermediate Italian II"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "ITA 207LEC",
+            "title": "Italian Conversation & Composition"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "ITA 405LEC",
+            "title": "Twentieth-Century Italian Literature"
+          },
+          {
+            "code": "ITA 413LEC",
+            "title": "Italian Theatre"
+          },
+          {
+            "code": "ITA 415LEC",
+            "title": "Modern Novel From Manzoni to the Present"
+          },
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "ITA 202: Mid Intermediate Italian",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic should be selected by students with articulated credit for any one (1) ITA 200-level course. Also, students who completed four or five years of high school training, especially AP classes (even without AP credit) may be prepared for this t... Show more",
+    "id": "119",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "ITA 207LEC",
+            "title": "Italian Conversation & Composition"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "ITA 405LEC",
+            "title": "Twentieth-Century Italian Literature"
+          },
+          {
+            "code": "ITA 413LEC",
+            "title": "Italian Theatre"
+          },
+          {
+            "code": "ITA 415LEC",
+            "title": "Modern Novel From Manzoni to the Present"
+          },
+          {
+            "code": "ITA 422LEC",
+            "title": "Modern Italian Literature"
+          },
+          {
+            "code": "ITA 425LEC",
+            "title": "Italian Novella"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "ITA 405LEC",
+            "title": "Twentieth-Century Italian Literature"
+          },
+          {
+            "code": "ITA 413LEC",
+            "title": "Italian Theatre"
+          },
+          {
+            "code": "ITA 415LEC",
+            "title": "Modern Novel From Manzoni to the Present"
+          },
+          {
+            "code": "ITA 422LEC",
+            "title": "Modern Italian Literature"
+          },
+          {
+            "code": "ITA 425LEC",
+            "title": "Italian Novella"
+          },
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "ITA: 200-level: High Intermediate Italian",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for true beginners only. Students with no prior instruction in Japanese should select this topic. Since these are 5 credit hour courses, only two courses are required to complete this topic. Students with articulated credit ... Show more",
+    "id": "120",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "JPN 101LEC",
+            "title": "First-Year Japanese"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "JPN 102LEC",
+            "title": "First-Year Japanese"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [],
+        "name": "List 3"
+      }
+    ],
+    "name": "JPN 101: Introductory Japanese",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for students with a background in Japanese roughly equivalent to 3 or more years in high school. Students with articulated credit for just JPN 201 or JPN 201 and JPN 202 should also select this topic. \n\nStudents who are unsu... Show more",
+    "id": "121",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "JPN 201LEC",
+            "title": "Second-Year Japanese"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "JPN 202LEC",
+            "title": "Second-Year Japanese"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "JPN 301LEC",
+            "title": "Third-Year Japanese"
+          },
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "JPN 201: Low Intermediate Japanese",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic should be selected by students with articulated credit for JPN 202.\n\nStudents who are unsure which topic is most appropriate to select based on their prior Japanese language experience should contact lin-info@buffalo.edu. The information t... Show more",
+    "id": "122",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "JPN 202LEC",
+            "title": "Second-Year Japanese"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "JPN 301LEC",
+            "title": "Third-Year Japanese"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "JPN 302LEC",
+            "title": "Third-Year Japanese"
+          },
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "JPN 202: Mid Intermediate Japanese",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for true beginners only. Students with no prior instruction in Korean should select this topic. Since these are 5 credit hour courses, only two courses are required to complete this topic. Students with articulated credit fo... Show more",
+    "id": "123",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "KOR 101LEC",
+            "title": "First-Year Korean"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "KOR 102LEC",
+            "title": "First-Year Korean"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [],
+        "name": "List 3"
+      }
+    ],
+    "name": "KOR 101: Introductory Korean",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for students with a background in Korean roughly equivalent to 3 or more years in high school.  Students with articulated credit for just KOR 201 or KOR 201 and KOR 202 should also select this topic. \n\nStudents who are unsur... Show more",
+    "id": "124",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "KOR 201LEC",
+            "title": "Second-Year Korean"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "KOR 202LEC",
+            "title": "Second-Year Korean"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "KOR 301LEC",
+            "title": "Third-Year Korean"
+          },
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "KOR 201: Low Intermediate Korean",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic should be selected by students with articulated credit for KOR 202.\n\nStudents who are unsure which topic is most appropriate to select based on their prior Korean language experience should contact lin-info@buffalo.edu.  The information th... Show more",
+    "id": "125",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "KOR 202LEC",
+            "title": "Second-Year Korean"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "KOR 301LEC",
+            "title": "Third-Year Korean"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "KOR 302LEC",
+            "title": "Third-Year Korean"
+          },
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "KOR 202: Mid Intermediate Korean",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for true beginners only. Students with no prior instruction in Latin should select this topic. Since these are 5 credit hour courses, only two courses are required to complete this topic. Students with articulated credit for... Show more",
+    "id": "126",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "LAT 101LEC",
+            "title": "Latin Language and Culture I"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "LAT 201LEC",
+            "title": "Latin Language and Culture II"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [],
+        "name": "List 3"
+      }
+    ],
+    "name": "LAT 101: Introductory Latin",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for students with a background in Latin roughly equivalent to 3 or more years in high school. Students with articulated created for just LAT 201 or LAT 201 and LAT 202 should also select this topic. \n\nStudents who are unsure... Show more",
+    "id": "127",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "LAT 301LEC",
+            "title": "Latin Language and Culture III"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "LAT 302LEC",
+            "title": "Latin Language and Culture IV"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "CL 222LEC",
+            "title": "Greek Civilization"
+          },
+          {
+            "code": "CL 223LEC",
+            "title": "Roman Civilization"
+          },
+          {
+            "code": "CL 315LEC",
+            "title": "Epic in Translation"
+          },
+          {
+            "code": "CL 338LEC",
+            "title": "Roman Archaeology I"
+          },
+          {
+            "code": "CL 339LEC",
+            "title": "Roman Archaeology II"
+          },
+          {
+            "code": "CL 340LEC",
+            "title": "The Classical Origins of Western Literature"
+          },
+          {
+            "code": "CL 363LEC",
+            "title": "Roman Religion"
+          },
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "LAT 301: Low Intermediate Latin",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for true beginners only. Students with no prior instruction in Polish should select this topic. Since these are 5 credit hour courses, only two courses are required to complete this topic. Students with articulated credit fo... Show more",
+    "id": "128",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "POL 101LEC",
+            "title": "Elementary Polish 1st Semester"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "POL 102LEC",
+            "title": "Elementary Polish 2nd Semester"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [],
+        "name": "List 3"
+      }
+    ],
+    "name": "POL 101: Introductory Polish",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for true beginners only. Students with no prior instruction in Portuguese should select this topic. Since these are 5 credit hour courses, only two courses are required to complete this topic. Students with articulated credi... Show more",
+    "id": "146",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "POR 101LEC",
+            "title": "Elementary Portuguese 1st Semester"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "POR 102LEC",
+            "title": "Elementary Portuguese 2nd Semester"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [],
+        "name": "List 3"
+      }
+    ],
+    "name": "POR 101: Introductory Portuguese",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for true beginners only. Students with no prior instruction in Russian should select this topic. Students with articulated credit for RUS 111 should also select this topic. \n\nStudents who are unsure which topic is most appro... Show more",
+    "id": "160",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "RUS 111DIS",
+            "title": "First-Year Russian 1st Semester"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "RUS 112DIS",
+            "title": "First-Year Russian 2nd Semester"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "RUS 223LEC",
+            "title": "Intermediate Russian 1st Semester"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "RUS 111: Introductory Russian",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for true beginners only.  Students with no prior instruction in Spanish should select this topic. Students with official articulated credit for SPA 111 should also select this topic. \n\nStudents who are unsure which topic is ... Show more",
+    "id": "170",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "SPA 111DIS",
+            "title": "Elementary Spanish I"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "SPA 112DIS",
+            "title": "Elementary Spanish II"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "SPA 201DIS",
+            "title": "Intermediate Spanish I"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "SPA 111: Introductory Spanish",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is only available to transfer students whose introductory Spanish courses at their prior institution articulate to SPA 112 (without any articulation for SPA 111).",
+    "id": "184",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "SPA 112DIS",
+            "title": "Elementary Spanish II"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "SPA 201DIS",
+            "title": "Intermediate Spanish I"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "SPA 202DIS",
+            "title": "Intermediate Spanish II"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "SPA 112: Elementary Spanish",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic is appropriate for students who took 3 or more years of Spanish in a high school program where Spanish was spoken most of the time or students who obtained scores of 3 in IB Spanish tests. Students with official UB articulated credit for j... Show more",
+    "id": "186",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "SPA 171LEC",
+            "title": "Elementary Spanish for Heritage Speakers I"
+          },
+          {
+            "code": "SPA 201DIS",
+            "title": "Intermediate Spanish I"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "SPA 172LEC",
+            "title": "Elementary Spanish for Heritage Speakers II"
+          },
+          {
+            "code": "SPA 202DIS",
+            "title": "Intermediate Spanish II"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          },
+          {
+            "code": "SPA 207LEC",
+            "title": "Spanish Conversation and Language Workshop"
+          },
+          {
+            "code": "SPA 208LEC",
+            "title": "Spanish Composition and Language Workshop"
+          },
+          {
+            "code": "SPA 210LEC",
+            "title": "How to Read a Spanish Text"
+          },
+          {
+            "code": "SPA 225LEC",
+            "title": "Spanish Language Through Theatre"
+          },
+          {
+            "code": "SPA 241LEC",
+            "title": "Spanish for Bilinguals"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "SPA 201: Low Intermediate Spanish",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This Topic should be selected by students with official UB articulated credit for just SPA 202.\n\nStudents who are unsure which topic is most appropriate to select based on their prior Spanish language experience should contact rll-info@buffalo.edu. T... Show more",
+    "id": "194",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "SPA 172LEC",
+            "title": "Elementary Spanish for Heritage Speakers II"
+          },
+          {
+            "code": "SPA 202DIS",
+            "title": "Intermediate Spanish II"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "SPA 207LEC",
+            "title": "Spanish Conversation and Language Workshop"
+          },
+          {
+            "code": "SPA 208LEC",
+            "title": "Spanish Composition and Language Workshop"
+          },
+          {
+            "code": "SPA 210LEC",
+            "title": "How to Read a Spanish Text"
+          },
+          {
+            "code": "SPA 225LEC",
+            "title": "Spanish Language Through Theatre"
+          },
+          {
+            "code": "SPA 241LEC",
+            "title": "Spanish for Bilinguals"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          },
+          {
+            "code": "SPA 207LEC",
+            "title": "Spanish Conversation and Language Workshop"
+          },
+          {
+            "code": "SPA 208LEC",
+            "title": "Spanish Composition and Language Workshop"
+          },
+          {
+            "code": "SPA 210LEC",
+            "title": "How to Read a Spanish Text"
+          },
+          {
+            "code": "SPA 225LEC",
+            "title": "Spanish Language Through Theatre"
+          },
+          {
+            "code": "SPA 241LEC",
+            "title": "Spanish for Bilinguals"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "SPA 202: Mid Intermediate Spanish",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This topic should be selected by students with official UB articulated credit for any one (1) SPA 200-level course. Also, students who completed 4 or 5 years of high school training, especially AP classes (even without AP credit) or students who obta... Show more",
+    "id": "135",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "SPA 207LEC",
+            "title": "Spanish Conversation and Language Workshop"
+          },
+          {
+            "code": "SPA 208LEC",
+            "title": "Spanish Composition and Language Workshop"
+          },
+          {
+            "code": "SPA 210LEC",
+            "title": "How to Read a Spanish Text"
+          },
+          {
+            "code": "SPA 215LEC",
+            "title": "Intermediate Review of Spanish Grammar"
+          },
+          {
+            "code": "SPA 216LEC",
+            "title": "Hispanic Civilization"
+          },
+          {
+            "code": "SPA 225LEC",
+            "title": "Spanish Language Through Theatre"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "SPA 207LEC",
+            "title": "Spanish Conversation and Language Workshop"
+          },
+          {
+            "code": "SPA 208LEC",
+            "title": "Spanish Composition and Language Workshop"
+          },
+          {
+            "code": "SPA 210LEC",
+            "title": "How to Read a Spanish Text"
+          },
+          {
+            "code": "SPA 215LEC",
+            "title": "Intermediate Review of Spanish Grammar"
+          },
+          {
+            "code": "SPA 216LEC",
+            "title": "Hispanic Civilization"
+          },
+          {
+            "code": "SPA 225LEC",
+            "title": "Spanish Language Through Theatre"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "OPR 400TUT",
+            "title": "Study Abroad - No UB Area"
+          },
+          {
+            "code": "OPR 401TUT",
+            "title": "Study Abroad - Arts"
+          },
+          {
+            "code": "OPR 402TUT",
+            "title": "Study Abroad - Languages"
+          },
+          {
+            "code": "OPR 404TUT",
+            "title": "Study Abroad - Humanities"
+          },
+          {
+            "code": "OPR 405TUT",
+            "title": "Study Abroad - Social Sciences"
+          },
+          {
+            "code": "OPR 406TUT",
+            "title": "Study Abroad - World History and Global Awareness"
+          },
+          {
+            "code": "SPA 301LEC",
+            "title": "Survey of Spanish Literature: Middle Ages to Seventeenth Century"
+          },
+          {
+            "code": "SPA 302LEC",
+            "title": "Survey of Spanish Literature: Eighteenth Century to Present"
+          },
+          {
+            "code": "SPA 304LEC",
+            "title": "Early Spanish American Literature"
+          },
+          {
+            "code": "SPA 311LEC",
+            "title": "Survey of Spanish American Literature"
+          },
+          {
+            "code": "SPA 313LEC",
+            "title": "Advanced Grammar"
+          },
+          {
+            "code": "SPA 327LEC",
+            "title": "Spanish Culture and Civilization"
+          },
+          {
+            "code": "SPA 328LEC",
+            "title": "Spanish American Culture and Civilization"
+          },
+          {
+            "code": "SPA 350LEC",
+            "title": "Topics in Spanish American Short Story"
+          },
+          {
+            "code": "SPA 407LEC",
+            "title": "Contemporary Literature of Spain"
+          },
+          {
+            "code": "SPA 413LEC",
+            "title": "Spanish Translation"
+          },
+          {
+            "code": "SPA 416LEC",
+            "title": "Spanish American Theatre"
+          },
+          {
+            "code": "SPA 421LEC",
+            "title": "Introduction to Spanish Linguistics"
+          },
+          {
+            "code": "SPA 435LEC",
+            "title": "Latin American Film"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "SPA: 200-level: High Intermediate SPA",
+    "track": "Language and Culture",
+    "type": "global"
+  },
+  {
+    "description": "This pathway explores how we create understandings of what is humanity. Courses encompassing the arts, humanities and sciences allow students to explore the study of human nature, including reflection on what it means to be human and our place in the... Show more",
+    "id": "138",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "APY 106LEC",
+            "title": "Introduction to Cultural Anthropology"
+          },
+          {
+            "code": "AAS 100LEC",
+            "title": "Introduction to African American Studies"
+          },
+          {
+            "code": "AAS 261LEC",
+            "title": "African American History"
+          },
+          {
+            "code": "AAS 314SEM",
+            "title": "Black Philosophy"
+          },
+          {
+            "code": "AMS 102LEC",
+            "title": "The Asian American Experience"
+          },
+          {
+            "code": "AMS 107LEC",
+            "title": "Introduction to American Studies"
+          },
+          {
+            "code": "APY 275LEC",
+            "title": "Culture, Health, and Illness"
+          },
+          {
+            "code": "APY 304LEC",
+            "title": "Food and Culture"
+          },
+          {
+            "code": "APY 347LEC",
+            "title": "Understanding Human Variation"
+          },
+          {
+            "code": "ARC 211LEC",
+            "title": "American Diversity and Design"
+          },
+          {
+            "code": "ASL 211LEC",
+            "title": "Introduction to Deaf Studies"
+          },
+          {
+            "code": "COL 111LEC",
+            "title": "AI, Bias Justice"
+          },
+          {
+            "code": "COL 200LEC",
+            "title": "\"We the People\": On Democracy and Justice in America"
+          },
+          {
+            "code": "DMS 213LEC",
+            "title": "Immigration and Film"
+          },
+          {
+            "code": "END 322DIS",
+            "title": "Race and Place in the Built Environment"
+          },
+          {
+            "code": "ENG 211LEC",
+            "title": "American Pluralism in Literature and Culture"
+          },
+          {
+            "code": "ENG 271LEC",
+            "title": "African American Literature"
+          },
+          {
+            "code": "ENG 349LEC",
+            "title": "Literature of Migration"
+          },
+          {
+            "code": "ENG 376LEC",
+            "title": "Prison Literature"
+          },
+          {
+            "code": "GGS 101LEC",
+            "title": "Introduction to Gender and Women's Studies"
+          },
+          {
+            "code": "GGS 109LEC",
+            "title": "Introduction to Sexuality Studies"
+          },
+          {
+            "code": "GGS 228SEM",
+            "title": "Introduction to Feminist Theories"
+          },
+          {
+            "code": "HIS 161LR",
+            "title": "United States History I"
+          },
+          {
+            "code": "HIS 162LR",
+            "title": "United States History II"
+          },
+          {
+            "code": "HIS 205LEC",
+            "title": "History of the Middle East"
+          },
+          {
+            "code": "HIS 345LEC",
+            "title": "US Disability History"
+          },
+          {
+            "code": "IDS 104SEM",
+            "title": "Introduction to Land-Based Learning"
+          },
+          {
+            "code": "IDS 105SEM",
+            "title": "Intro to Land Based Learning II"
+          },
+          {
+            "code": "IDS 204LEC",
+            "title": "Indigenous Environmental Justice"
+          },
+          {
+            "code": "IDS 206SEM",
+            "title": "Indigenous Women: History and Theory"
+          },
+          {
+            "code": "IDS 207SEM",
+            "title": "Indigenous Resistance and Resurgence"
+          },
+          {
+            "code": "IDS 270LEC",
+            "title": "Indigenous Film Studies"
+          },
+          {
+            "code": "IDS 272LEC",
+            "title": "Indigenous Literature"
+          },
+          {
+            "code": "IDS 301LEC",
+            "title": "Introduction to Contemporary and Critical Indigenous Studies"
+          },
+          {
+            "code": "IDS 302LEC",
+            "title": "Indigenous Media"
+          },
+          {
+            "code": "IDS 304SEM",
+            "title": "Indigenous Climate Justice"
+          },
+          {
+            "code": "IDS 312SEM",
+            "title": "Haudenosaunee Peoples in Contemporary Times"
+          },
+          {
+            "code": "IDS 330SEM",
+            "title": "Afro-Indigeneity: Black Natives, Anti-Blackness, and Decolonization"
+          },
+          {
+            "code": "IDS 332SEM",
+            "title": "Indigenous Perspectives on U.S. History"
+          },
+          {
+            "code": "JDS 389LEC",
+            "title": "The American Jewish Experience: History, Social Justice, and the Counter Culture"
+          },
+          {
+            "code": "LIN 200LEC",
+            "title": "Language and Diversity in the United States"
+          },
+          {
+            "code": "MUS 110LEC",
+            "title": "Jazz in American Life"
+          },
+          {
+            "code": "MUS 210LEC",
+            "title": "Hip Hop, Rap, and the Sounds of Identity"
+          },
+          {
+            "code": "PSC 225LEC",
+            "title": "Equality and Justice in the United States"
+          },
+          {
+            "code": "PSY 311LEC",
+            "title": "Psychology of Gender"
+          },
+          {
+            "code": "RLL 201LEC",
+            "title": "Creoles, Pidgins and Mixed Languages and Cultures"
+          },
+          {
+            "code": "SOC 101LEC",
+            "title": "Introduction to Sociology"
+          },
+          {
+            "code": "SOC 206LEC",
+            "title": "Social Problems"
+          },
+          {
+            "code": "SOC 211LEC",
+            "title": "Sociology of Diversity"
+          },
+          {
+            "code": "SOC 229LEC",
+            "title": "Population Problems"
+          },
+          {
+            "code": "SOC 304LEC",
+            "title": "Sociology of Aging"
+          },
+          {
+            "code": "SOC 322LEC",
+            "title": "Medical Sociology"
+          },
+          {
+            "code": "SOC 331LEC",
+            "title": "Wealth and Poverty"
+          },
+          {
+            "code": "SOC 348LEC",
+            "title": "Urban Sociology"
+          },
+          {
+            "code": "SOC 387LEC",
+            "title": "Sociology of Race & Racism"
+          },
+          {
+            "code": "TH 102LEC",
+            "title": "American Popular Entertainments"
+          },
+          {
+            "code": "TH 220LEC",
+            "title": "Performing in America: Race, Gender, Class and American Identities on Stage"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "GEO 120LEC",
+            "title": "Maps: Earth From Above"
+          },
+          {
+            "code": "PSY 101LEC",
+            "title": "Introductory Psychology"
+          },
+          {
+            "code": "APY 104LEC",
+            "title": "Great Sites in Archaeology and the Romantic Imagination"
+          },
+          {
+            "code": "APY 105LEC",
+            "title": "Introduction to Anthropology"
+          },
+          {
+            "code": "APY 108LEC",
+            "title": "Introduction to Archaeology"
+          },
+          {
+            "code": "APY 146LEC",
+            "title": "Introduction to Forensic Anthropology"
+          },
+          {
+            "code": "APY 215LEC",
+            "title": "Pirates, Pilgrims, and Plantations: Historic Archaeology"
+          },
+          {
+            "code": "APY 326LEC",
+            "title": "Near East and Mid East Prehistory"
+          },
+          {
+            "code": "APY 330LEC",
+            "title": "Prehistory of Europe"
+          },
+          {
+            "code": "APY 355SEM",
+            "title": "The Evolution of Human Behavior: Our Stone Age Heritage"
+          },
+          {
+            "code": "APY 389LEC",
+            "title": "World Museums, World Views"
+          },
+          {
+            "code": "APY 394LEC",
+            "title": "Shamans and Healers in South America"
+          },
+          {
+            "code": "ARC 327LEC",
+            "title": "Smart Cities and Urban Intelligence"
+          },
+          {
+            "code": "ARC 340LEC",
+            "title": "Building the city - A global history of urbanism"
+          },
+          {
+            "code": "COM 202SEM",
+            "title": "Intercultural Communication"
+          },
+          {
+            "code": "COM 240LEC",
+            "title": "Introduction to Mass Communication"
+          },
+          {
+            "code": "ECO 182LD",
+            "title": "Introduction to Microeconomics"
+          },
+          {
+            "code": "END 120LEC",
+            "title": "Introduction to Urban Studies"
+          },
+          {
+            "code": "END 212LEC",
+            "title": "Urban Planning and Environmental Design"
+          },
+          {
+            "code": "END 302LEC",
+            "title": "Sustainable Urban Environments"
+          },
+          {
+            "code": "END 308SEM",
+            "title": "Health and Urban Environments"
+          },
+          {
+            "code": "END 331SEM",
+            "title": "Urban China in Transition"
+          },
+          {
+            "code": "END 356SLB",
+            "title": "Computing for Environmental Analysis"
+          },
+          {
+            "code": "END 363LEC",
+            "title": "Cities and Globalization"
+          },
+          {
+            "code": "EVS 220LEC",
+            "title": "Nature Through Time"
+          },
+          {
+            "code": "EVS 330LEC",
+            "title": "Sustainability and Community"
+          },
+          {
+            "code": "GEO 100LEC",
+            "title": "World Regions & Issues"
+          },
+          {
+            "code": "GEO 102LEC",
+            "title": "Introduction to Human Geography"
+          },
+          {
+            "code": "GEO 281LEC",
+            "title": "Web-Based Geographic Information Systems"
+          },
+          {
+            "code": "GEO 334LEC",
+            "title": "International Business Cultures"
+          },
+          {
+            "code": "LIN 106LEC",
+            "title": "Languages of the World"
+          },
+          {
+            "code": "LIN 108LEC",
+            "title": "Roots of English"
+          },
+          {
+            "code": "LIN 205LEC",
+            "title": "Introduction to Linguistic Analysis"
+          },
+          {
+            "code": "LIN 207LEC",
+            "title": "Language, Society, and the Individual"
+          },
+          {
+            "code": "PHI 103LEC",
+            "title": "Introducing Philosophy, Politics & Economics (PPE): Ideas That Shape Your World"
+          },
+          {
+            "code": "PHI 323LEC",
+            "title": "Decision Theory"
+          },
+          {
+            "code": "PHI 324LEC",
+            "title": "Philosophy of Biology"
+          },
+          {
+            "code": "PHI 340LEC",
+            "title": "Local Justice"
+          },
+          {
+            "code": "PHI 353LEC",
+            "title": "Negotiation & Conflict Resolution"
+          },
+          {
+            "code": "PSC 101LEC",
+            "title": "Introduction to American Politics"
+          },
+          {
+            "code": "PSC 102LEC",
+            "title": "Introduction to International Politics"
+          },
+          {
+            "code": "PSC 215LEC",
+            "title": "Law and the Political Process"
+          },
+          {
+            "code": "PSC 319LEC",
+            "title": "Media in American Politics"
+          },
+          {
+            "code": "PSC 324LEC",
+            "title": "Politics and Technology"
+          },
+          {
+            "code": "PSC 343LEC",
+            "title": "The Politics of Civil War"
+          },
+          {
+            "code": "PSC 349SEM",
+            "title": "Revolution and Culture in Paris"
+          },
+          {
+            "code": "PSC 350LEC",
+            "title": "Human Rights"
+          },
+          {
+            "code": "PSY 323LEC",
+            "title": "Community Psychology"
+          },
+          {
+            "code": "PSY 333LEC",
+            "title": "Industrial/Organizational Psychology"
+          },
+          {
+            "code": "PSY 334LEC",
+            "title": "Psychology and Law"
+          },
+          {
+            "code": "SOC 239LEC",
+            "title": "Sociology of Happiness"
+          },
+          {
+            "code": "SOC 315LEC",
+            "title": "Sociology of City Life"
+          },
+          {
+            "code": "SOC 330LEC",
+            "title": "Sociology Through Film"
+          },
+          {
+            "code": "SOC 395SEM",
+            "title": "Urban Schools and Communities"
+          },
+          {
+            "code": "SW 220LEC",
+            "title": "Introduction to Community Organizing and Development"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "MUS 301LEC",
+            "title": "Sound Recording and Production 1"
+          },
+          {
+            "code": "AAS 117SEM",
+            "title": "Hip Hop and Social Issues"
+          },
+          {
+            "code": "AAS 128SEM",
+            "title": "Public Policies & Social Justice"
+          },
+          {
+            "code": "AAS 253LEC",
+            "title": "Blacks in Films"
+          },
+          {
+            "code": "AAS 254LEC",
+            "title": "Race in Films"
+          },
+          {
+            "code": "AAS 280LEC",
+            "title": "Survey of African Studies"
+          },
+          {
+            "code": "AAS 324LEC",
+            "title": "Black Writers"
+          },
+          {
+            "code": "AHI 101LEC",
+            "title": "Survey of Art History: Egypt to Northern Renaissance"
+          },
+          {
+            "code": "AHI 102LEC",
+            "title": "Survey of Art History: Italian Renaissance to Present"
+          },
+          {
+            "code": "AHI 105LEC",
+            "title": "Mythology in the Ancient World"
+          },
+          {
+            "code": "AHI 111LEC",
+            "title": "World Civilizations through Art and Material Culture"
+          },
+          {
+            "code": "AHI 204LEC",
+            "title": "Mythology in Art"
+          },
+          {
+            "code": "AHI 258LEC",
+            "title": "Impressionism & Post Impressionism"
+          },
+          {
+            "code": "AHI 309LEC",
+            "title": "Arts of the Islamic World"
+          },
+          {
+            "code": "AHI 351LEC",
+            "title": "Introduction to Modern Art"
+          },
+          {
+            "code": "AHI 363LEC",
+            "title": "Social Issues in American Art"
+          },
+          {
+            "code": "AHI 395LEC",
+            "title": "Contemporary Art"
+          },
+          {
+            "code": "AMS 145LEC",
+            "title": "Cities of the World"
+          },
+          {
+            "code": "AMS 325SEM",
+            "title": "Contemporary Afro-Caribbean Religion"
+          },
+          {
+            "code": "ARC 121LEC",
+            "title": "Introduction to Architecture"
+          },
+          {
+            "code": "ARC 122LEC",
+            "title": "Architectural Sketching and the Built Environment"
+          },
+          {
+            "code": "ART 100LEC",
+            "title": "What Are You Looking At? Deciphering Design in the World"
+          },
+          {
+            "code": "ART 331LLB",
+            "title": "Art and Life"
+          },
+          {
+            "code": "AS 221LEC",
+            "title": "Survey of Asian Literature"
+          },
+          {
+            "code": "AS 333LEC",
+            "title": "South Asian Cinema:  Bollywood and Beyond"
+          },
+          {
+            "code": "AS 338LEC",
+            "title": "Islam and Literature"
+          },
+          {
+            "code": "AS 345LEC",
+            "title": "Contemporary Korean Popular Culture and the Korean Wave"
+          },
+          {
+            "code": "AS 364LEC",
+            "title": "Chinese Film and Visual Culture"
+          },
+          {
+            "code": "BCH 403LEC",
+            "title": "Biochemical Principles"
+          },
+          {
+            "code": "BE 436LR",
+            "title": "Biomechanics of Human Movement"
+          },
+          {
+            "code": "BIO 305LEC",
+            "title": "Fundamentals of Biological Chemistry"
+          },
+          {
+            "code": "CE 404LR",
+            "title": "Chemical Engineering Product Design"
+          },
+          {
+            "code": "CHI 280LEC",
+            "title": "Survey of Chinese Culture"
+          },
+          {
+            "code": "CIE 415LEC",
+            "title": "Professional Practice Issues"
+          },
+          {
+            "code": "CL 100LEC",
+            "title": "Archaeology and Rediscovery in the Classical World"
+          },
+          {
+            "code": "CL 105LEC",
+            "title": "Greek & Roman Archaeology"
+          },
+          {
+            "code": "CL 110LEC",
+            "title": "The Latest News from the Ancient World"
+          },
+          {
+            "code": "CL 112LEC",
+            "title": "Stone Axe to Tank:  Warfare in World History"
+          },
+          {
+            "code": "CL 113LEC",
+            "title": "Myth and Religion in the Ancient World"
+          },
+          {
+            "code": "CL 151LEC",
+            "title": "Medical Terminology"
+          },
+          {
+            "code": "CL 180LEC",
+            "title": "Ancient Sport"
+          },
+          {
+            "code": "CL 210LEC",
+            "title": "Women in the Ancient World: Queens, Female Kings, and other \"Wicked Women\""
+          },
+          {
+            "code": "CL 222LEC",
+            "title": "Greek Civilization"
+          },
+          {
+            "code": "CL 228LEC",
+            "title": "Warfare in the Ancient World"
+          },
+          {
+            "code": "CL 363LEC",
+            "title": "Roman Religion"
+          },
+          {
+            "code": "COL 112LEC",
+            "title": "Cross-Cultural Explorations:  Encounters with Western, East Asian, and African Cultures"
+          },
+          {
+            "code": "COL 233LEC",
+            "title": "Literature and Happiness"
+          },
+          {
+            "code": "CSE 453LEC",
+            "title": "Hardware/Software Integrated Systems Design 2"
+          },
+          {
+            "code": "DAC 104LEC",
+            "title": "Appreciating Dance"
+          },
+          {
+            "code": "DAC 430LEC",
+            "title": "Dance History"
+          },
+          {
+            "code": "DAC 432LEC",
+            "title": "Applied Kinesiology and Anatomy for Dancers"
+          },
+          {
+            "code": "DMS 107LEC",
+            "title": "Film & Media History 1"
+          },
+          {
+            "code": "DMS 201LEC",
+            "title": "Green Media"
+          },
+          {
+            "code": "DMS 220LEC",
+            "title": "Machines, Codes and Cultures"
+          },
+          {
+            "code": "DMS 259SEM",
+            "title": "Understanding Media Study"
+          },
+          {
+            "code": "DMS 333LEC",
+            "title": "World Cinema"
+          },
+          {
+            "code": "EAS 330LEC",
+            "title": "Ethics in Engineering and Computing"
+          },
+          {
+            "code": "EAS 494SEM",
+            "title": "Interdisciplinary Capstone Design"
+          },
+          {
+            "code": "EE 336LEC",
+            "title": "Fundamentals of Energy Systems"
+          },
+          {
+            "code": "END 279LEC",
+            "title": "Exploring the Design of Buffalo Niagara"
+          },
+          {
+            "code": "END 319LEC",
+            "title": "The City Through Film: Built Environment in Mass Media"
+          },
+          {
+            "code": "END 330DIS",
+            "title": "Global Issues in Design Practice"
+          },
+          {
+            "code": "ENG 110LEC",
+            "title": "Great Books"
+          },
+          {
+            "code": "ENG 125LEC",
+            "title": "Living Well in the Digital World"
+          },
+          {
+            "code": "ENG 191LEC",
+            "title": "Literature and Technology"
+          },
+          {
+            "code": "ENG 221LEC",
+            "title": "World Literature"
+          },
+          {
+            "code": "ENG 232LEC",
+            "title": "British Writers II"
+          },
+          {
+            "code": "ENG 241LEC",
+            "title": "American Writers I"
+          },
+          {
+            "code": "ENG 242LEC",
+            "title": "American Writers II"
+          },
+          {
+            "code": "ENG 256LEC",
+            "title": "Film"
+          },
+          {
+            "code": "ENG 290LEC",
+            "title": "Literature & War"
+          },
+          {
+            "code": "ENG 368LEC",
+            "title": "Modern and Contemporary Poetry"
+          },
+          {
+            "code": "ENG 374LEC",
+            "title": "Bible As Literature"
+          },
+          {
+            "code": "ENG 375LEC",
+            "title": "Heaven, Hell, and Judgement"
+          },
+          {
+            "code": "ENG 377LEC",
+            "title": "Mythology"
+          },
+          {
+            "code": "ENG 380LEC",
+            "title": "New Media"
+          },
+          {
+            "code": "ENG 381LEC",
+            "title": "Film Directors"
+          },
+          {
+            "code": "ENG 383LEC",
+            "title": "Studies in World Literature"
+          },
+          {
+            "code": "ENG 384LEC",
+            "title": "Shakespeare & Film"
+          },
+          {
+            "code": "ENS 493SEM",
+            "title": "Capstone Design 1"
+          },
+          {
+            "code": "ES 200LEC",
+            "title": "Introduction to Exercise Science"
+          },
+          {
+            "code": "EVS 321LEC",
+            "title": "The Environmental Impact of War"
+          },
+          {
+            "code": "GGS 306SEM",
+            "title": "Gender and the Plague Microworld: Women and Science"
+          },
+          {
+            "code": "GGS 308LEC",
+            "title": "Image and Gender"
+          },
+          {
+            "code": "GGS 330SEM",
+            "title": "Global Women's Voices"
+          },
+          {
+            "code": "GGS 334LEC",
+            "title": "Gender and Sexuality in the Middles East and North Africa"
+          },
+          {
+            "code": "GGS 347SEM",
+            "title": "Gender and Sexuality in Latin America"
+          },
+          {
+            "code": "GGS 379SEM",
+            "title": "Sex, Gender, and Pop Culture"
+          },
+          {
+            "code": "HIS 141LR",
+            "title": "World History to 1500"
+          },
+          {
+            "code": "HIS 142LR",
+            "title": "World History since 1500"
+          },
+          {
+            "code": "HIS 143LR",
+            "title": "Global Inequality and Power"
+          },
+          {
+            "code": "HIS 273LEC",
+            "title": "The Art and Practice of Fashion"
+          },
+          {
+            "code": "HIS 293LEC",
+            "title": "The Second World War"
+          },
+          {
+            "code": "HIS 307LEC",
+            "title": "History of Paris"
+          },
+          {
+            "code": "HIS 312LEC",
+            "title": "Politics of Film and Literature in Contemporary Iran"
+          },
+          {
+            "code": "HIS 322LEC",
+            "title": "Latin America: Culture and History"
+          },
+          {
+            "code": "IDS 231SEM",
+            "title": "Early Indigenous History of 1871"
+          },
+          {
+            "code": "IDS 232SEM",
+            "title": "Indigenous History since 1872"
+          },
+          {
+            "code": "IE 323LLB",
+            "title": "Human Factors in System Design"
+          },
+          {
+            "code": "ITA 125LEC",
+            "title": "The Italian Tradition: Introduction to Italian Culture, or What Does It Mean to Be Italian"
+          },
+          {
+            "code": "ITA 221SEM",
+            "title": "Italian Americans: Culture and Identity"
+          },
+          {
+            "code": "ITA 223LEC",
+            "title": "Goal! Soccer in Italian and Global Culture and Society"
+          },
+          {
+            "code": "ITA 225LEC",
+            "title": "Italy and Italian Cinema: Global Contexts, Past and Present"
+          },
+          {
+            "code": "ITA 323SEM",
+            "title": "Italian Fashion: Culture, Tradition, and Global Challenges"
+          },
+          {
+            "code": "ITA 333LEC",
+            "title": "The Genius of Leonardo Da Vinci: Science, Nature and The Arts"
+          },
+          {
+            "code": "ITA 392SEM",
+            "title": "Italian Food: Culture, Health, Sustainability, Marketing"
+          },
+          {
+            "code": "JDS 103LEC",
+            "title": "Introduction to Judaism"
+          },
+          {
+            "code": "JDS 216LEC",
+            "title": "The Origin of Ethics and Politics"
+          },
+          {
+            "code": "JDS 240LEC",
+            "title": "Scripture and Interpretation"
+          },
+          {
+            "code": "JDS 267LEC",
+            "title": "Ancient Western Wisdom"
+          },
+          {
+            "code": "JDS 275LEC",
+            "title": "History of Antisemitism: From Antiquity to the Present"
+          },
+          {
+            "code": "JDS 284LEC",
+            "title": "Justice in Bibles, Law, and Philosophy"
+          },
+          {
+            "code": "JDS 295LEC",
+            "title": "Ecocriticism, Sustainability, and Jewish Environmental Ethics"
+          },
+          {
+            "code": "MAE 451LEC",
+            "title": "Design Process and Methods"
+          },
+          {
+            "code": "MAE 474LEC",
+            "title": "Aerospace Engineering Design Project"
+          },
+          {
+            "code": "MDI 471LEC",
+            "title": "Materials for a Regenerative Economy"
+          },
+          {
+            "code": "MIC 301LLB",
+            "title": "Microbiology for Allied Health Professionals"
+          },
+          {
+            "code": "MIC 401LLB",
+            "title": "Biomedical Microbiology"
+          },
+          {
+            "code": "MT 401LR",
+            "title": "Clinical Biochemistry"
+          },
+          {
+            "code": "MTR 302LEC",
+            "title": "Music Theatre History"
+          },
+          {
+            "code": "MUS 101LEC",
+            "title": "Music in Society: Arts One"
+          },
+          {
+            "code": "MUS 104LEC",
+            "title": "Introduction to Music Theory and Musicianship"
+          },
+          {
+            "code": "MUS 113LEC",
+            "title": "Music in Society: Music and Gender"
+          },
+          {
+            "code": "MUS 114LEC",
+            "title": "Genres of Music"
+          },
+          {
+            "code": "MUS 115LEC",
+            "title": "Understanding Music: A Global Opportunity"
+          },
+          {
+            "code": "MUS 118LEC",
+            "title": "The Beatles, Race, and Gender in 1960's Popular Music"
+          },
+          {
+            "code": "MUS 204LEC",
+            "title": "Music and Money"
+          },
+          {
+            "code": "MUS 206LEC",
+            "title": "Music in Entertainment Media"
+          },
+          {
+            "code": "MUS 302LEC",
+            "title": "Sound Recording and Production 2"
+          },
+          {
+            "code": "MUS 364LEC",
+            "title": "World Music"
+          },
+          {
+            "code": "MUS 365LEC",
+            "title": "Rock Music"
+          },
+          {
+            "code": "NBC 410LLB",
+            "title": "Public Health Nursing for Population Health"
+          },
+          {
+            "code": "NMD 340LEC",
+            "title": "Patient Care and Management in NMT"
+          },
+          {
+            "code": "NSG 314LEC",
+            "title": "Application of Healthcare Informatics to Promote Health, Quality and Safety"
+          },
+          {
+            "code": "NSG 393SEM",
+            "title": "Informatics and the Health Care Environment"
+          },
+          {
+            "code": "NTR 402LEC",
+            "title": "Nutrition in the Life Cycle"
+          },
+          {
+            "code": "PGY 300LEC",
+            "title": "Human Physiology"
+          },
+          {
+            "code": "PGY 451LEC",
+            "title": "Human Physiology I"
+          },
+          {
+            "code": "PHI 101LEC",
+            "title": "Introduction to Philosophy"
+          },
+          {
+            "code": "PHI 104LEC",
+            "title": "Introduction to Political Philosophy"
+          },
+          {
+            "code": "PHI 105LEC",
+            "title": "Contemporary Moral Problems"
+          },
+          {
+            "code": "PHI 107LEC",
+            "title": "Ethics"
+          },
+          {
+            "code": "PHI 115LEC",
+            "title": "Critical Thinking"
+          },
+          {
+            "code": "PHI 234LEC",
+            "title": "Environmental Ethics"
+          },
+          {
+            "code": "PHI 250LEC",
+            "title": "The Meaning of Life"
+          },
+          {
+            "code": "PHI 333LEC",
+            "title": "Epistemology"
+          },
+          {
+            "code": "PHI 345LEC",
+            "title": "Aesthetics and the Philosophy of Art"
+          },
+          {
+            "code": "PHI 360LEC",
+            "title": "Ancient Philosophy"
+          },
+          {
+            "code": "PHI 370LEC",
+            "title": "Early Modern Philosophy"
+          },
+          {
+            "code": "PHI 372LEC",
+            "title": "Early Modern Moral and Political Philosophy"
+          },
+          {
+            "code": "PHI 376LEC",
+            "title": "Buddhist Philosophy"
+          },
+          {
+            "code": "PHI 380LEC",
+            "title": "Nineteenth Century Enlightenment from Kant to Freud"
+          },
+          {
+            "code": "PUB 340LEC",
+            "title": "Introduction to Epidemiology"
+          },
+          {
+            "code": "RSP 313LEC",
+            "title": "World Religions"
+          },
+          {
+            "code": "RUS 250LEC",
+            "title": "Soviet Cinema through a Sensory Approach"
+          },
+          {
+            "code": "TH 101LEC",
+            "title": "Introduction to Theatre"
+          },
+          {
+            "code": "TH 106LEC",
+            "title": "Introduction to Entertainment Technology"
+          },
+          {
+            "code": "TH 240SEM",
+            "title": "Introduction to Stage Combat"
+          },
+          {
+            "code": "TH 301LEC",
+            "title": "World Theatre Before 1700"
+          },
+          {
+            "code": "TH 327LEC",
+            "title": "Seriously Funny: Comedy in Text and Performance"
+          },
+          {
+            "code": "TH 390LEC",
+            "title": "Icons of Style"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "-Humanity",
+    "track": "Humanity",
+    "type": "thematic"
+  },
+  {
+    "description": "Global environmental changes constitute one of the greatest challenges faced by society. Exploring the significance of these changes requires examining not only the physical science underlying the processes generating them, but also their social and ... Show more",
+    "id": "139",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "APY 275LEC",
+            "title": "Culture, Health, and Illness"
+          },
+          {
+            "code": "ARC 211LEC",
+            "title": "American Diversity and Design"
+          },
+          {
+            "code": "END 322DIS",
+            "title": "Race and Place in the Built Environment"
+          },
+          {
+            "code": "GEO 367LEC",
+            "title": "Urban Social Geography"
+          },
+          {
+            "code": "HIS 244LEC",
+            "title": "American Business History"
+          },
+          {
+            "code": "IDS 104SEM",
+            "title": "Introduction to Land-Based Learning"
+          },
+          {
+            "code": "IDS 105SEM",
+            "title": "Intro to Land Based Learning II"
+          },
+          {
+            "code": "IDS 204LEC",
+            "title": "Indigenous Environmental Justice"
+          },
+          {
+            "code": "IDS 304SEM",
+            "title": "Indigenous Climate Justice"
+          },
+          {
+            "code": "IDS 324SEM",
+            "title": "Introduction to Indigenous Science"
+          },
+          {
+            "code": "IDS 344SEM",
+            "title": "Indigenous Health and the Environment"
+          },
+          {
+            "code": "SOC 229LEC",
+            "title": "Population Problems"
+          },
+          {
+            "code": "SOC 348LEC",
+            "title": "Urban Sociology"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "GEO 120LEC",
+            "title": "Maps: Earth From Above"
+          },
+          {
+            "code": "APY 108LEC",
+            "title": "Introduction to Archaeology"
+          },
+          {
+            "code": "APY 326LEC",
+            "title": "Near East and Mid East Prehistory"
+          },
+          {
+            "code": "APY 330LEC",
+            "title": "Prehistory of Europe"
+          },
+          {
+            "code": "APY 339LEC",
+            "title": "Climate Change in Human (Pre)Hisotry"
+          },
+          {
+            "code": "ARC 340LEC",
+            "title": "Building the city - A global history of urbanism"
+          },
+          {
+            "code": "COM 240LEC",
+            "title": "Introduction to Mass Communication"
+          },
+          {
+            "code": "ECO 208LEC",
+            "title": "Introduction to Environmental Economics"
+          },
+          {
+            "code": "END 120LEC",
+            "title": "Introduction to Urban Studies"
+          },
+          {
+            "code": "END 212LEC",
+            "title": "Urban Planning and Environmental Design"
+          },
+          {
+            "code": "END 300LEC",
+            "title": "Environment and Landscapes"
+          },
+          {
+            "code": "END 302LEC",
+            "title": "Sustainable Urban Environments"
+          },
+          {
+            "code": "END 304LEC",
+            "title": "Transportation in Environmental Design and Urban Life"
+          },
+          {
+            "code": "END 308SEM",
+            "title": "Health and Urban Environments"
+          },
+          {
+            "code": "END 331SEM",
+            "title": "Urban China in Transition"
+          },
+          {
+            "code": "END 356SLB",
+            "title": "Computing for Environmental Analysis"
+          },
+          {
+            "code": "END 363LEC",
+            "title": "Cities and Globalization"
+          },
+          {
+            "code": "ES 230LEC",
+            "title": "Intro to Physical Activity Behavior"
+          },
+          {
+            "code": "EVS 101LEC",
+            "title": "Sustainability Quest"
+          },
+          {
+            "code": "EVS 118LEC",
+            "title": "Introduction to Environmental and Sustainability Studies"
+          },
+          {
+            "code": "EVS 201LEC",
+            "title": "Climate Change & Sustainability"
+          },
+          {
+            "code": "EVS 220LEC",
+            "title": "Nature Through Time"
+          },
+          {
+            "code": "EVS 250LR",
+            "title": "Environmental Justice"
+          },
+          {
+            "code": "EVS 326LEC",
+            "title": "Great Lakes Ecology"
+          },
+          {
+            "code": "EVS 327LEC",
+            "title": "Sustainable Food and Agriculture"
+          },
+          {
+            "code": "EVS 330LEC",
+            "title": "Sustainability and Community"
+          },
+          {
+            "code": "EVS 331LEC",
+            "title": "Yellowstone Landscapes and Megafauna: Past and Present"
+          },
+          {
+            "code": "GEO 102LEC",
+            "title": "Introduction to Human Geography"
+          },
+          {
+            "code": "GEO 112LEC",
+            "title": "International Health"
+          },
+          {
+            "code": "GEO 281LEC",
+            "title": "Web-Based Geographic Information Systems"
+          },
+          {
+            "code": "GEO 330LEC",
+            "title": "Dynamics of International Business"
+          },
+          {
+            "code": "PSC 101LEC",
+            "title": "Introduction to American Politics"
+          },
+          {
+            "code": "PSC 317LEC",
+            "title": "Environmental Politics"
+          },
+          {
+            "code": "PSC 324LEC",
+            "title": "Politics and Technology"
+          },
+          {
+            "code": "PSC 359LEC",
+            "title": "Comparative Public Policy"
+          },
+          {
+            "code": "SOC 341LEC",
+            "title": "Environment & Society"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "AHI 101LEC",
+            "title": "Survey of Art History: Egypt to Northern Renaissance"
+          },
+          {
+            "code": "AHI 102LEC",
+            "title": "Survey of Art History: Italian Renaissance to Present"
+          },
+          {
+            "code": "AHI 105LEC",
+            "title": "Mythology in the Ancient World"
+          },
+          {
+            "code": "AHI 111LEC",
+            "title": "World Civilizations through Art and Material Culture"
+          },
+          {
+            "code": "AHI 204LEC",
+            "title": "Mythology in Art"
+          },
+          {
+            "code": "AHI 351LEC",
+            "title": "Introduction to Modern Art"
+          },
+          {
+            "code": "AHI 395LEC",
+            "title": "Contemporary Art"
+          },
+          {
+            "code": "AMS 145LEC",
+            "title": "Cities of the World"
+          },
+          {
+            "code": "ARC 121LEC",
+            "title": "Introduction to Architecture"
+          },
+          {
+            "code": "ARC 122LEC",
+            "title": "Architectural Sketching and the Built Environment"
+          },
+          {
+            "code": "ART 150LEC",
+            "title": "Art Theory and Criticism"
+          },
+          {
+            "code": "ART 375LEC",
+            "title": "Science, Culture, and Emerging Media"
+          },
+          {
+            "code": "AS 347LEC",
+            "title": "The Fantastical World of Japanese Anime"
+          },
+          {
+            "code": "BCH 403LEC",
+            "title": "Biochemical Principles"
+          },
+          {
+            "code": "BE 436LR",
+            "title": "Biomechanics of Human Movement"
+          },
+          {
+            "code": "BIO 305LEC",
+            "title": "Fundamentals of Biological Chemistry"
+          },
+          {
+            "code": "CE 404LR",
+            "title": "Chemical Engineering Product Design"
+          },
+          {
+            "code": "CIE 415LEC",
+            "title": "Professional Practice Issues"
+          },
+          {
+            "code": "CL 100LEC",
+            "title": "Archaeology and Rediscovery in the Classical World"
+          },
+          {
+            "code": "CL 110LEC",
+            "title": "The Latest News from the Ancient World"
+          },
+          {
+            "code": "CL 112LEC",
+            "title": "Stone Axe to Tank:  Warfare in World History"
+          },
+          {
+            "code": "CSE 453LEC",
+            "title": "Hardware/Software Integrated Systems Design 2"
+          },
+          {
+            "code": "DMS 201LEC",
+            "title": "Green Media"
+          },
+          {
+            "code": "DMS 220LEC",
+            "title": "Machines, Codes and Cultures"
+          },
+          {
+            "code": "EAS 330LEC",
+            "title": "Ethics in Engineering and Computing"
+          },
+          {
+            "code": "EAS 494SEM",
+            "title": "Interdisciplinary Capstone Design"
+          },
+          {
+            "code": "EE 336LEC",
+            "title": "Fundamentals of Energy Systems"
+          },
+          {
+            "code": "END 279LEC",
+            "title": "Exploring the Design of Buffalo Niagara"
+          },
+          {
+            "code": "END 330DIS",
+            "title": "Global Issues in Design Practice"
+          },
+          {
+            "code": "ENG 125LEC",
+            "title": "Living Well in the Digital World"
+          },
+          {
+            "code": "ENG 191LEC",
+            "title": "Literature and Technology"
+          },
+          {
+            "code": "ENG 263LEC",
+            "title": "Enviromental Humanities"
+          },
+          {
+            "code": "ENG 380LEC",
+            "title": "New Media"
+          },
+          {
+            "code": "ENS 493SEM",
+            "title": "Capstone Design 1"
+          },
+          {
+            "code": "ES 200LEC",
+            "title": "Introduction to Exercise Science"
+          },
+          {
+            "code": "EVS 321LEC",
+            "title": "The Environmental Impact of War"
+          },
+          {
+            "code": "HIS 141LR",
+            "title": "World History to 1500"
+          },
+          {
+            "code": "HIS 143LR",
+            "title": "Global Inequality and Power"
+          },
+          {
+            "code": "IE 323LLB",
+            "title": "Human Factors in System Design"
+          },
+          {
+            "code": "JDS 295LEC",
+            "title": "Ecocriticism, Sustainability, and Jewish Environmental Ethics"
+          },
+          {
+            "code": "MAE 451LEC",
+            "title": "Design Process and Methods"
+          },
+          {
+            "code": "MAE 474LEC",
+            "title": "Aerospace Engineering Design Project"
+          },
+          {
+            "code": "MDI 471LEC",
+            "title": "Materials for a Regenerative Economy"
+          },
+          {
+            "code": "MIC 301LLB",
+            "title": "Microbiology for Allied Health Professionals"
+          },
+          {
+            "code": "MIC 401LLB",
+            "title": "Biomedical Microbiology"
+          },
+          {
+            "code": "MT 401LR",
+            "title": "Clinical Biochemistry"
+          },
+          {
+            "code": "NBC 410LLB",
+            "title": "Public Health Nursing for Population Health"
+          },
+          {
+            "code": "NMD 340LEC",
+            "title": "Patient Care and Management in NMT"
+          },
+          {
+            "code": "NSG 314LEC",
+            "title": "Application of Healthcare Informatics to Promote Health, Quality and Safety"
+          },
+          {
+            "code": "NSG 393SEM",
+            "title": "Informatics and the Health Care Environment"
+          },
+          {
+            "code": "NTR 402LEC",
+            "title": "Nutrition in the Life Cycle"
+          },
+          {
+            "code": "PGY 300LEC",
+            "title": "Human Physiology"
+          },
+          {
+            "code": "PGY 451LEC",
+            "title": "Human Physiology I"
+          },
+          {
+            "code": "PHI 107LEC",
+            "title": "Ethics"
+          },
+          {
+            "code": "PHI 234LEC",
+            "title": "Environmental Ethics"
+          },
+          {
+            "code": "PUB 340LEC",
+            "title": "Introduction to Epidemiology"
+          },
+          {
+            "code": "TH 106LEC",
+            "title": "Introduction to Entertainment Technology"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "Environment",
+    "track": "Environment",
+    "type": "thematic"
+  },
+  {
+    "description": "This pathway includes the broad examination of health promotion, and the prevention and treatment of disease and disability. What does it mean to be \"healthy\"? What causes illness? These questions involve much more than biological factors. Health is ... Show more",
+    "id": "140",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "AAS 264SEM",
+            "title": "Black Child in America"
+          },
+          {
+            "code": "APY 275LEC",
+            "title": "Culture, Health, and Illness"
+          },
+          {
+            "code": "ARC 211LEC",
+            "title": "American Diversity and Design"
+          },
+          {
+            "code": "GGS 101LEC",
+            "title": "Introduction to Gender and Women's Studies"
+          },
+          {
+            "code": "GGS 109LEC",
+            "title": "Introduction to Sexuality Studies"
+          },
+          {
+            "code": "GGS 228SEM",
+            "title": "Introduction to Feminist Theories"
+          },
+          {
+            "code": "GGS 235SEM",
+            "title": "Sex, Gender, and Biology"
+          },
+          {
+            "code": "HIS 209LEC",
+            "title": "The American Civil War"
+          },
+          {
+            "code": "HIS 240LEC",
+            "title": "Alcohol and Other Drugs in American History"
+          },
+          {
+            "code": "HIS 243LEC",
+            "title": "A History of Eugenics"
+          },
+          {
+            "code": "HIS 345LEC",
+            "title": "US Disability History"
+          },
+          {
+            "code": "IDS 206SEM",
+            "title": "Indigenous Women: History and Theory"
+          },
+          {
+            "code": "IDS 306SEM",
+            "title": "Indigenous Feminisms"
+          },
+          {
+            "code": "IDS 340SEM",
+            "title": "Public Health and Indigenous Wellbeing"
+          },
+          {
+            "code": "IDS 344SEM",
+            "title": "Indigenous Health and the Environment"
+          },
+          {
+            "code": "LIN 200LEC",
+            "title": "Language and Diversity in the United States"
+          },
+          {
+            "code": "PSC 301LEC",
+            "title": "Cases in Civil Liberties"
+          },
+          {
+            "code": "PSY 311LEC",
+            "title": "Psychology of Gender"
+          },
+          {
+            "code": "SOC 101LEC",
+            "title": "Introduction to Sociology"
+          },
+          {
+            "code": "SOC 211LEC",
+            "title": "Sociology of Diversity"
+          },
+          {
+            "code": "SOC 229LEC",
+            "title": "Population Problems"
+          },
+          {
+            "code": "SOC 304LEC",
+            "title": "Sociology of Aging"
+          },
+          {
+            "code": "SOC 322LEC",
+            "title": "Medical Sociology"
+          },
+          {
+            "code": "SSC 363LEC",
+            "title": "Aging, Death, and Dying: A Lifespan Perspective"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "APY 312LEC",
+            "title": "Culture and Reproduction"
+          },
+          {
+            "code": "APY 394LEC",
+            "title": "Shamans and Healers in South America"
+          },
+          {
+            "code": "CDS 286LEC",
+            "title": "Phonetics"
+          },
+          {
+            "code": "ECO 211LEC",
+            "title": "Introduction to Health Economics"
+          },
+          {
+            "code": "END 212LEC",
+            "title": "Urban Planning and Environmental Design"
+          },
+          {
+            "code": "END 300LEC",
+            "title": "Environment and Landscapes"
+          },
+          {
+            "code": "END 304LEC",
+            "title": "Transportation in Environmental Design and Urban Life"
+          },
+          {
+            "code": "END 308SEM",
+            "title": "Health and Urban Environments"
+          },
+          {
+            "code": "ES 230LEC",
+            "title": "Intro to Physical Activity Behavior"
+          },
+          {
+            "code": "GEO 112LEC",
+            "title": "International Health"
+          },
+          {
+            "code": "HIS 144LR",
+            "title": "Introduction to Health, Medicine, and Society"
+          },
+          {
+            "code": "NSG 250LEC",
+            "title": "Human Growth and Development"
+          },
+          {
+            "code": "PSC 343LEC",
+            "title": "The Politics of Civil War"
+          },
+          {
+            "code": "PSC 359LEC",
+            "title": "Comparative Public Policy"
+          },
+          {
+            "code": "PSY 121LEC",
+            "title": "Introduction to Substance Use and Abuse"
+          },
+          {
+            "code": "PSY 323LEC",
+            "title": "Community Psychology"
+          },
+          {
+            "code": "PSY 325LEC",
+            "title": "Health Psychology"
+          },
+          {
+            "code": "PSY 333LEC",
+            "title": "Industrial/Organizational Psychology"
+          },
+          {
+            "code": "PSY 347LEC",
+            "title": "Psychology of Learning"
+          },
+          {
+            "code": "PUB 101LEC",
+            "title": "Introduction to Public Health"
+          },
+          {
+            "code": "SOC 239LEC",
+            "title": "Sociology of Happiness"
+          },
+          {
+            "code": "SSC 103SEM",
+            "title": "Introduction to Health and Human Services"
+          },
+          {
+            "code": "SW 112SEM",
+            "title": "Children's Rights Are Human Rights: Centering Children In the UN Sustainable Development Goals"
+          },
+          {
+            "code": "SW 325LEC",
+            "title": "Perspectives on Child Maltreatment and Advocacy"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "AHI 101LEC",
+            "title": "Survey of Art History: Egypt to Northern Renaissance"
+          },
+          {
+            "code": "AHI 102LEC",
+            "title": "Survey of Art History: Italian Renaissance to Present"
+          },
+          {
+            "code": "ARC 122LEC",
+            "title": "Architectural Sketching and the Built Environment"
+          },
+          {
+            "code": "ART 331LLB",
+            "title": "Art and Life"
+          },
+          {
+            "code": "ART 375LEC",
+            "title": "Science, Culture, and Emerging Media"
+          },
+          {
+            "code": "AS 221LEC",
+            "title": "Survey of Asian Literature"
+          },
+          {
+            "code": "BCH 403LEC",
+            "title": "Biochemical Principles"
+          },
+          {
+            "code": "BE 436LR",
+            "title": "Biomechanics of Human Movement"
+          },
+          {
+            "code": "BIO 305LEC",
+            "title": "Fundamentals of Biological Chemistry"
+          },
+          {
+            "code": "CE 404LR",
+            "title": "Chemical Engineering Product Design"
+          },
+          {
+            "code": "CIE 415LEC",
+            "title": "Professional Practice Issues"
+          },
+          {
+            "code": "CL 151LEC",
+            "title": "Medical Terminology"
+          },
+          {
+            "code": "CSE 453LEC",
+            "title": "Hardware/Software Integrated Systems Design 2"
+          },
+          {
+            "code": "DAC 104LEC",
+            "title": "Appreciating Dance"
+          },
+          {
+            "code": "DAC 432LEC",
+            "title": "Applied Kinesiology and Anatomy for Dancers"
+          },
+          {
+            "code": "DMS 201LEC",
+            "title": "Green Media"
+          },
+          {
+            "code": "EAS 494SEM",
+            "title": "Interdisciplinary Capstone Design"
+          },
+          {
+            "code": "EE 336LEC",
+            "title": "Fundamentals of Energy Systems"
+          },
+          {
+            "code": "ENG 125LEC",
+            "title": "Living Well in the Digital World"
+          },
+          {
+            "code": "ENG 290LEC",
+            "title": "Literature & War"
+          },
+          {
+            "code": "ENS 493SEM",
+            "title": "Capstone Design 1"
+          },
+          {
+            "code": "ES 200LEC",
+            "title": "Introduction to Exercise Science"
+          },
+          {
+            "code": "GGS 241SEM",
+            "title": "Gender, Race, and Class in the Global South"
+          },
+          {
+            "code": "GGS 306SEM",
+            "title": "Gender and the Plague Microworld: Women and Science"
+          },
+          {
+            "code": "GGS 308LEC",
+            "title": "Image and Gender"
+          },
+          {
+            "code": "GGS 325SEM",
+            "title": "Violence in a Gendered World"
+          },
+          {
+            "code": "GGS 360SEM",
+            "title": "Women's Health: Problems and Practices"
+          },
+          {
+            "code": "GGS 379SEM",
+            "title": "Sex, Gender, and Pop Culture"
+          },
+          {
+            "code": "IE 323LLB",
+            "title": "Human Factors in System Design"
+          },
+          {
+            "code": "ITA 392SEM",
+            "title": "Italian Food: Culture, Health, Sustainability, Marketing"
+          },
+          {
+            "code": "MAE 451LEC",
+            "title": "Design Process and Methods"
+          },
+          {
+            "code": "MAE 474LEC",
+            "title": "Aerospace Engineering Design Project"
+          },
+          {
+            "code": "MDI 471LEC",
+            "title": "Materials for a Regenerative Economy"
+          },
+          {
+            "code": "MIC 301LLB",
+            "title": "Microbiology for Allied Health Professionals"
+          },
+          {
+            "code": "MIC 401LLB",
+            "title": "Biomedical Microbiology"
+          },
+          {
+            "code": "MT 401LR",
+            "title": "Clinical Biochemistry"
+          },
+          {
+            "code": "MUS 113LEC",
+            "title": "Music in Society: Music and Gender"
+          },
+          {
+            "code": "NBC 410LLB",
+            "title": "Public Health Nursing for Population Health"
+          },
+          {
+            "code": "NMD 340LEC",
+            "title": "Patient Care and Management in NMT"
+          },
+          {
+            "code": "NSG 314LEC",
+            "title": "Application of Healthcare Informatics to Promote Health, Quality and Safety"
+          },
+          {
+            "code": "NSG 393SEM",
+            "title": "Informatics and the Health Care Environment"
+          },
+          {
+            "code": "NTR 402LEC",
+            "title": "Nutrition in the Life Cycle"
+          },
+          {
+            "code": "PGY 300LEC",
+            "title": "Human Physiology"
+          },
+          {
+            "code": "PGY 451LEC",
+            "title": "Human Physiology I"
+          },
+          {
+            "code": "PHI 105LEC",
+            "title": "Contemporary Moral Problems"
+          },
+          {
+            "code": "PHI 107LEC",
+            "title": "Ethics"
+          },
+          {
+            "code": "PHI 237LEC",
+            "title": "Medical Ethics: Social & Ethical Values in Medicine"
+          },
+          {
+            "code": "PUB 340LEC",
+            "title": "Introduction to Epidemiology"
+          },
+          {
+            "code": "TH 240SEM",
+            "title": "Introduction to Stage Combat"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "Health",
+    "track": "Health",
+    "type": "thematic"
+  },
+  {
+    "description": "Innovation is the development and use of new and creative solutions to old and new problems.  This pathway encourages an interdisciplinary perspective and the idea of doing something different rather than doing the same thing better. It encompasses t... Show more",
+    "id": "137",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "APY 106LEC",
+            "title": "Introduction to Cultural Anthropology"
+          },
+          {
+            "code": "AAS 261LEC",
+            "title": "African American History"
+          },
+          {
+            "code": "AAS 264SEM",
+            "title": "Black Child in America"
+          },
+          {
+            "code": "AMS 102LEC",
+            "title": "The Asian American Experience"
+          },
+          {
+            "code": "AMS 107LEC",
+            "title": "Introduction to American Studies"
+          },
+          {
+            "code": "APY 351SEM",
+            "title": "Global Migrations: Mapping Human Mobilities"
+          },
+          {
+            "code": "ARC 211LEC",
+            "title": "American Diversity and Design"
+          },
+          {
+            "code": "COL 111LEC",
+            "title": "AI, Bias Justice"
+          },
+          {
+            "code": "COL 200LEC",
+            "title": "\"We the People\": On Democracy and Justice in America"
+          },
+          {
+            "code": "HIS 161LR",
+            "title": "United States History I"
+          },
+          {
+            "code": "HIS 162LR",
+            "title": "United States History II"
+          },
+          {
+            "code": "HIS 209LEC",
+            "title": "The American Civil War"
+          },
+          {
+            "code": "HIS 240LEC",
+            "title": "Alcohol and Other Drugs in American History"
+          },
+          {
+            "code": "HIS 244LEC",
+            "title": "American Business History"
+          },
+          {
+            "code": "MUS 210LEC",
+            "title": "Hip Hop, Rap, and the Sounds of Identity"
+          },
+          {
+            "code": "PSC 225LEC",
+            "title": "Equality and Justice in the United States"
+          },
+          {
+            "code": "PSC 301LEC",
+            "title": "Cases in Civil Liberties"
+          },
+          {
+            "code": "SOC 206LEC",
+            "title": "Social Problems"
+          },
+          {
+            "code": "SOC 211LEC",
+            "title": "Sociology of Diversity"
+          },
+          {
+            "code": "SOC 229LEC",
+            "title": "Population Problems"
+          },
+          {
+            "code": "SOC 331LEC",
+            "title": "Wealth and Poverty"
+          },
+          {
+            "code": "SOC 348LEC",
+            "title": "Urban Sociology"
+          },
+          {
+            "code": "SOC 387LEC",
+            "title": "Sociology of Race & Racism"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "ARC 327LEC",
+            "title": "Smart Cities and Urban Intelligence"
+          },
+          {
+            "code": "COM 217LEC",
+            "title": "Communication in Organizations"
+          },
+          {
+            "code": "COM 317DIS",
+            "title": "Business/Professional Communication"
+          },
+          {
+            "code": "ECO 181LD",
+            "title": "Introduction to Macroeconomics"
+          },
+          {
+            "code": "ECO 182LD",
+            "title": "Introduction to Microeconomics"
+          },
+          {
+            "code": "ECO 201LEC",
+            "title": "Economic History of the United States"
+          },
+          {
+            "code": "ECO 205LEC",
+            "title": "Money and Banking"
+          },
+          {
+            "code": "ECO 208LEC",
+            "title": "Introduction to Environmental Economics"
+          },
+          {
+            "code": "ECO 211LEC",
+            "title": "Introduction to Health Economics"
+          },
+          {
+            "code": "END 120LEC",
+            "title": "Introduction to Urban Studies"
+          },
+          {
+            "code": "END 331SEM",
+            "title": "Urban China in Transition"
+          },
+          {
+            "code": "EVS 101LEC",
+            "title": "Sustainability Quest"
+          },
+          {
+            "code": "GEO 100LEC",
+            "title": "World Regions & Issues"
+          },
+          {
+            "code": "GEO 102LEC",
+            "title": "Introduction to Human Geography"
+          },
+          {
+            "code": "GEO 103LEC",
+            "title": "Global Economic Geographies"
+          },
+          {
+            "code": "GEO 330LEC",
+            "title": "Dynamics of International Business"
+          },
+          {
+            "code": "GEO 333LEC",
+            "title": "International Trade"
+          },
+          {
+            "code": "GEO 334LEC",
+            "title": "International Business Cultures"
+          },
+          {
+            "code": "LIS 205LEC",
+            "title": "Information & Society"
+          },
+          {
+            "code": "PHI 340LEC",
+            "title": "Local Justice"
+          },
+          {
+            "code": "PHI 353LEC",
+            "title": "Negotiation & Conflict Resolution"
+          },
+          {
+            "code": "PSC 103LEC",
+            "title": "Introduction to Comparative Politics"
+          },
+          {
+            "code": "PSC 302LEC",
+            "title": "Protecting Civil Liberties"
+          },
+          {
+            "code": "PSC 319LEC",
+            "title": "Media in American Politics"
+          },
+          {
+            "code": "PSC 326LEC",
+            "title": "War and International Security"
+          },
+          {
+            "code": "PSC 328LEC",
+            "title": "International Political Economy"
+          },
+          {
+            "code": "PSC 332LEC",
+            "title": "International Organizations"
+          },
+          {
+            "code": "PSC 335LEC",
+            "title": "American Foreign Policy"
+          },
+          {
+            "code": "PSC 338LEC",
+            "title": "Comparative Foreign Policy"
+          },
+          {
+            "code": "PSC 373LEC",
+            "title": "International Futures"
+          },
+          {
+            "code": "PSY 333LEC",
+            "title": "Industrial/Organizational Psychology"
+          },
+          {
+            "code": "SOC 341LEC",
+            "title": "Environment & Society"
+          },
+          {
+            "code": "SSC 235LEC",
+            "title": "Introduction to Nonprofit Organizations"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "AAS 253LEC",
+            "title": "Blacks in Films"
+          },
+          {
+            "code": "AAS 254LEC",
+            "title": "Race in Films"
+          },
+          {
+            "code": "AHI 395LEC",
+            "title": "Contemporary Art"
+          },
+          {
+            "code": "AMS 145LEC",
+            "title": "Cities of the World"
+          },
+          {
+            "code": "AS 347LEC",
+            "title": "The Fantastical World of Japanese Anime"
+          },
+          {
+            "code": "BCH 403LEC",
+            "title": "Biochemical Principles"
+          },
+          {
+            "code": "BE 436LR",
+            "title": "Biomechanics of Human Movement"
+          },
+          {
+            "code": "BIO 305LEC",
+            "title": "Fundamentals of Biological Chemistry"
+          },
+          {
+            "code": "CE 404LR",
+            "title": "Chemical Engineering Product Design"
+          },
+          {
+            "code": "CIE 415LEC",
+            "title": "Professional Practice Issues"
+          },
+          {
+            "code": "CL 110LEC",
+            "title": "The Latest News from the Ancient World"
+          },
+          {
+            "code": "CL 180LEC",
+            "title": "Ancient Sport"
+          },
+          {
+            "code": "CL 223LEC",
+            "title": "Roman Civilization"
+          },
+          {
+            "code": "CSE 453LEC",
+            "title": "Hardware/Software Integrated Systems Design 2"
+          },
+          {
+            "code": "DMS 107LEC",
+            "title": "Film & Media History 1"
+          },
+          {
+            "code": "DMS 201LEC",
+            "title": "Green Media"
+          },
+          {
+            "code": "DMS 220LEC",
+            "title": "Machines, Codes and Cultures"
+          },
+          {
+            "code": "DMS 259SEM",
+            "title": "Understanding Media Study"
+          },
+          {
+            "code": "DMS 333LEC",
+            "title": "World Cinema"
+          },
+          {
+            "code": "EAS 330LEC",
+            "title": "Ethics in Engineering and Computing"
+          },
+          {
+            "code": "EAS 494SEM",
+            "title": "Interdisciplinary Capstone Design"
+          },
+          {
+            "code": "EE 336LEC",
+            "title": "Fundamentals of Energy Systems"
+          },
+          {
+            "code": "END 279LEC",
+            "title": "Exploring the Design of Buffalo Niagara"
+          },
+          {
+            "code": "ENG 125LEC",
+            "title": "Living Well in the Digital World"
+          },
+          {
+            "code": "ENG 256LEC",
+            "title": "Film"
+          },
+          {
+            "code": "ENG 398LEC",
+            "title": "Ethics in Journalism"
+          },
+          {
+            "code": "ENS 493SEM",
+            "title": "Capstone Design 1"
+          },
+          {
+            "code": "ES 200LEC",
+            "title": "Introduction to Exercise Science"
+          },
+          {
+            "code": "GGS 205LEC",
+            "title": "Gender and Global Change"
+          },
+          {
+            "code": "GGS 241SEM",
+            "title": "Gender, Race, and Class in the Global South"
+          },
+          {
+            "code": "HIS 141LR",
+            "title": "World History to 1500"
+          },
+          {
+            "code": "HIS 143LR",
+            "title": "Global Inequality and Power"
+          },
+          {
+            "code": "HIS 181LR",
+            "title": "Asian Civilization 1"
+          },
+          {
+            "code": "HIS 182LR",
+            "title": "Asian Civilization II"
+          },
+          {
+            "code": "HIS 314LEC",
+            "title": "Modern Africa: Globalization and Imperialism Since 1800"
+          },
+          {
+            "code": "HIS 391LEC",
+            "title": "China and the World"
+          },
+          {
+            "code": "IE 323LLB",
+            "title": "Human Factors in System Design"
+          },
+          {
+            "code": "ITA 323SEM",
+            "title": "Italian Fashion: Culture, Tradition, and Global Challenges"
+          },
+          {
+            "code": "ITA 333LEC",
+            "title": "The Genius of Leonardo Da Vinci: Science, Nature and The Arts"
+          },
+          {
+            "code": "JDS 103LEC",
+            "title": "Introduction to Judaism"
+          },
+          {
+            "code": "JDS 284LEC",
+            "title": "Justice in Bibles, Law, and Philosophy"
+          },
+          {
+            "code": "MAE 451LEC",
+            "title": "Design Process and Methods"
+          },
+          {
+            "code": "MAE 474LEC",
+            "title": "Aerospace Engineering Design Project"
+          },
+          {
+            "code": "MDI 471LEC",
+            "title": "Materials for a Regenerative Economy"
+          },
+          {
+            "code": "MGO 330LEC",
+            "title": "Entrepreneurship and Small Business"
+          },
+          {
+            "code": "MIC 301LLB",
+            "title": "Microbiology for Allied Health Professionals"
+          },
+          {
+            "code": "MIC 401LLB",
+            "title": "Biomedical Microbiology"
+          },
+          {
+            "code": "MT 401LR",
+            "title": "Clinical Biochemistry"
+          },
+          {
+            "code": "MUS 204LEC",
+            "title": "Music and Money"
+          },
+          {
+            "code": "MUS 206LEC",
+            "title": "Music in Entertainment Media"
+          },
+          {
+            "code": "MUS 365LEC",
+            "title": "Rock Music"
+          },
+          {
+            "code": "NBC 410LLB",
+            "title": "Public Health Nursing for Population Health"
+          },
+          {
+            "code": "NMD 340LEC",
+            "title": "Patient Care and Management in NMT"
+          },
+          {
+            "code": "NSG 314LEC",
+            "title": "Application of Healthcare Informatics to Promote Health, Quality and Safety"
+          },
+          {
+            "code": "NSG 393SEM",
+            "title": "Informatics and the Health Care Environment"
+          },
+          {
+            "code": "NTR 402LEC",
+            "title": "Nutrition in the Life Cycle"
+          },
+          {
+            "code": "PGY 300LEC",
+            "title": "Human Physiology"
+          },
+          {
+            "code": "PGY 451LEC",
+            "title": "Human Physiology I"
+          },
+          {
+            "code": "PHI 105LEC",
+            "title": "Contemporary Moral Problems"
+          },
+          {
+            "code": "PHI 107LEC",
+            "title": "Ethics"
+          },
+          {
+            "code": "PHI 217LEC",
+            "title": "Leadership Ethics"
+          },
+          {
+            "code": "PHI 345LEC",
+            "title": "Aesthetics and the Philosophy of Art"
+          },
+          {
+            "code": "PHI 380LEC",
+            "title": "Nineteenth Century Enlightenment from Kant to Freud"
+          },
+          {
+            "code": "TH 301LEC",
+            "title": "World Theatre Before 1700"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "Innovation",
+    "track": "Innovation",
+    "type": "thematic"
+  },
+  {
+    "description": "This pathway offers students an opportunity to explore the principles of equity that underlie sustainable human endeavors. Students are introduced to the ways in which people analyze justice, oppression, and power, and how people organize to confront... Show more",
+    "id": "136",
+    "lists": [
+      {
+        "courses": [
+          {
+            "code": "AAS 100LEC",
+            "title": "Introduction to African American Studies"
+          },
+          {
+            "code": "AAS 261LEC",
+            "title": "African American History"
+          },
+          {
+            "code": "AAS 264SEM",
+            "title": "Black Child in America"
+          },
+          {
+            "code": "AAS 293SEM",
+            "title": "Race, Law, and Society"
+          },
+          {
+            "code": "AAS 314SEM",
+            "title": "Black Philosophy"
+          },
+          {
+            "code": "AAS 355SEM",
+            "title": "Race, Class, and Society"
+          },
+          {
+            "code": "AAS 358SEM",
+            "title": "African Diaspora"
+          },
+          {
+            "code": "APY 351SEM",
+            "title": "Global Migrations: Mapping Human Mobilities"
+          },
+          {
+            "code": "ARC 211LEC",
+            "title": "American Diversity and Design"
+          },
+          {
+            "code": "ASL 211LEC",
+            "title": "Introduction to Deaf Studies"
+          },
+          {
+            "code": "COL 111LEC",
+            "title": "AI, Bias Justice"
+          },
+          {
+            "code": "COL 200LEC",
+            "title": "\"We the People\": On Democracy and Justice in America"
+          },
+          {
+            "code": "COL 305SEM",
+            "title": "Queer Theories of the Americas"
+          },
+          {
+            "code": "COL 307SEM",
+            "title": "Epistemic Oppression & Justice"
+          },
+          {
+            "code": "DMS 213LEC",
+            "title": "Immigration and Film"
+          },
+          {
+            "code": "END 322DIS",
+            "title": "Race and Place in the Built Environment"
+          },
+          {
+            "code": "ENG 211LEC",
+            "title": "American Pluralism in Literature and Culture"
+          },
+          {
+            "code": "ENG 271LEC",
+            "title": "African American Literature"
+          },
+          {
+            "code": "ENG 371LEC",
+            "title": "Queer Theory"
+          },
+          {
+            "code": "ENG 376LEC",
+            "title": "Prison Literature"
+          },
+          {
+            "code": "GGS 101LEC",
+            "title": "Introduction to Gender and Women's Studies"
+          },
+          {
+            "code": "GGS 109LEC",
+            "title": "Introduction to Sexuality Studies"
+          },
+          {
+            "code": "GGS 228SEM",
+            "title": "Introduction to Feminist Theories"
+          },
+          {
+            "code": "HIS 161LR",
+            "title": "United States History I"
+          },
+          {
+            "code": "HIS 162LR",
+            "title": "United States History II"
+          },
+          {
+            "code": "HIS 209LEC",
+            "title": "The American Civil War"
+          },
+          {
+            "code": "HIS 216LEC",
+            "title": "Crime and Punishment"
+          },
+          {
+            "code": "HIS 345LEC",
+            "title": "US Disability History"
+          },
+          {
+            "code": "IDS 101LEC",
+            "title": "Introduction to Indigenous Studies"
+          },
+          {
+            "code": "IDS 103LEC",
+            "title": "Introduction to Haudenosaunee Languages and Culture"
+          },
+          {
+            "code": "IDS 204LEC",
+            "title": "Indigenous Environmental Justice"
+          },
+          {
+            "code": "IDS 206SEM",
+            "title": "Indigenous Women: History and Theory"
+          },
+          {
+            "code": "IDS 207SEM",
+            "title": "Indigenous Resistance and Resurgence"
+          },
+          {
+            "code": "IDS 270LEC",
+            "title": "Indigenous Film Studies"
+          },
+          {
+            "code": "IDS 301LEC",
+            "title": "Introduction to Contemporary and Critical Indigenous Studies"
+          },
+          {
+            "code": "IDS 304SEM",
+            "title": "Indigenous Climate Justice"
+          },
+          {
+            "code": "IDS 306SEM",
+            "title": "Indigenous Feminisms"
+          },
+          {
+            "code": "IDS 312SEM",
+            "title": "Haudenosaunee Peoples in Contemporary Times"
+          },
+          {
+            "code": "IDS 330SEM",
+            "title": "Afro-Indigeneity: Black Natives, Anti-Blackness, and Decolonization"
+          },
+          {
+            "code": "IDS 332SEM",
+            "title": "Indigenous Perspectives on U.S. History"
+          },
+          {
+            "code": "JDS 202LEC",
+            "title": "Religion, Race, and Nation"
+          },
+          {
+            "code": "LIN 200LEC",
+            "title": "Language and Diversity in the United States"
+          },
+          {
+            "code": "MUS 110LEC",
+            "title": "Jazz in American Life"
+          },
+          {
+            "code": "MUS 210LEC",
+            "title": "Hip Hop, Rap, and the Sounds of Identity"
+          },
+          {
+            "code": "PSC 105LEC",
+            "title": "Introduction to Legal Systems"
+          },
+          {
+            "code": "PSC 225LEC",
+            "title": "Equality and Justice in the United States"
+          },
+          {
+            "code": "PSC 293SEM",
+            "title": "Race and the Law"
+          },
+          {
+            "code": "PSC 301LEC",
+            "title": "Cases in Civil Liberties"
+          },
+          {
+            "code": "PSC 321LEC",
+            "title": "Criminal Process I: The Investigation"
+          },
+          {
+            "code": "PSC 322LEC",
+            "title": "Criminal Process II: Bail to Jail"
+          },
+          {
+            "code": "PSC 362LEC",
+            "title": "Native American Law and Politics"
+          },
+          {
+            "code": "RLL 201LEC",
+            "title": "Creoles, Pidgins and Mixed Languages and Cultures"
+          },
+          {
+            "code": "SOC 101LEC",
+            "title": "Introduction to Sociology"
+          },
+          {
+            "code": "SOC 204SEM",
+            "title": "Social Justice"
+          },
+          {
+            "code": "SOC 206LEC",
+            "title": "Social Problems"
+          },
+          {
+            "code": "SOC 211LEC",
+            "title": "Sociology of Diversity"
+          },
+          {
+            "code": "SOC 304LEC",
+            "title": "Sociology of Aging"
+          },
+          {
+            "code": "SOC 322LEC",
+            "title": "Medical Sociology"
+          },
+          {
+            "code": "SOC 331LEC",
+            "title": "Wealth and Poverty"
+          },
+          {
+            "code": "SOC 387LEC",
+            "title": "Sociology of Race & Racism"
+          },
+          {
+            "code": "SW 130SEM",
+            "title": "Black Lives Matter: Building Racial Justice and Solidarity"
+          },
+          {
+            "code": "SW 350LEC",
+            "title": "Restorative Justice"
+          },
+          {
+            "code": "SW 360LEC",
+            "title": "Mass Incarceration and Direct Practice"
+          },
+          {
+            "code": "TH 220LEC",
+            "title": "Performing in America: Race, Gender, Class and American Identities on Stage"
+          }
+        ],
+        "name": "List 1"
+      },
+      {
+        "courses": [
+          {
+            "code": "PSY 101LEC",
+            "title": "Introductory Psychology"
+          },
+          {
+            "code": "APY 146LEC",
+            "title": "Introduction to Forensic Anthropology"
+          },
+          {
+            "code": "ECO 201LEC",
+            "title": "Economic History of the United States"
+          },
+          {
+            "code": "ECO 212LEC",
+            "title": "Current Economic Problems"
+          },
+          {
+            "code": "END 120LEC",
+            "title": "Introduction to Urban Studies"
+          },
+          {
+            "code": "END 212LEC",
+            "title": "Urban Planning and Environmental Design"
+          },
+          {
+            "code": "EVS 250LR",
+            "title": "Environmental Justice"
+          },
+          {
+            "code": "GEO 100LEC",
+            "title": "World Regions & Issues"
+          },
+          {
+            "code": "GEO 102LEC",
+            "title": "Introduction to Human Geography"
+          },
+          {
+            "code": "GEO 103LEC",
+            "title": "Global Economic Geographies"
+          },
+          {
+            "code": "GEO 112LEC",
+            "title": "International Health"
+          },
+          {
+            "code": "GEO 330LEC",
+            "title": "Dynamics of International Business"
+          },
+          {
+            "code": "GEO 333LEC",
+            "title": "International Trade"
+          },
+          {
+            "code": "GEO 334LEC",
+            "title": "International Business Cultures"
+          },
+          {
+            "code": "LAW 101LEC",
+            "title": "Introduction to the American Legal System"
+          },
+          {
+            "code": "LIN 106LEC",
+            "title": "Languages of the World"
+          },
+          {
+            "code": "LIS 205LEC",
+            "title": "Information & Society"
+          },
+          {
+            "code": "PHI 103LEC",
+            "title": "Introducing Philosophy, Politics & Economics (PPE): Ideas That Shape Your World"
+          },
+          {
+            "code": "PHI 323LEC",
+            "title": "Decision Theory"
+          },
+          {
+            "code": "PHI 340LEC",
+            "title": "Local Justice"
+          },
+          {
+            "code": "PHI 353LEC",
+            "title": "Negotiation & Conflict Resolution"
+          },
+          {
+            "code": "PSC 101LEC",
+            "title": "Introduction to American Politics"
+          },
+          {
+            "code": "PSC 102LEC",
+            "title": "Introduction to International Politics"
+          },
+          {
+            "code": "PSC 103LEC",
+            "title": "Introduction to Comparative Politics"
+          },
+          {
+            "code": "PSC 215LEC",
+            "title": "Law and the Political Process"
+          },
+          {
+            "code": "PSC 302LEC",
+            "title": "Protecting Civil Liberties"
+          },
+          {
+            "code": "PSC 303LEC",
+            "title": "Constitutional Law"
+          },
+          {
+            "code": "PSC 319LEC",
+            "title": "Media in American Politics"
+          },
+          {
+            "code": "PSC 326LEC",
+            "title": "War and International Security"
+          },
+          {
+            "code": "PSC 328LEC",
+            "title": "International Political Economy"
+          },
+          {
+            "code": "PSC 330LEC",
+            "title": "International Relations Problems"
+          },
+          {
+            "code": "PSC 332LEC",
+            "title": "International Organizations"
+          },
+          {
+            "code": "PSC 335LEC",
+            "title": "American Foreign Policy"
+          },
+          {
+            "code": "PSC 337LEC",
+            "title": "Human Trafficking"
+          },
+          {
+            "code": "PSC 338LEC",
+            "title": "Comparative Foreign Policy"
+          },
+          {
+            "code": "PSC 343LEC",
+            "title": "The Politics of Civil War"
+          },
+          {
+            "code": "PSC 347LEC",
+            "title": "The Logic of Political Violence"
+          },
+          {
+            "code": "PSC 349SEM",
+            "title": "Revolution and Culture in Paris"
+          },
+          {
+            "code": "PSC 350LEC",
+            "title": "Human Rights"
+          },
+          {
+            "code": "PSC 354LEC",
+            "title": "Capitalism and Democracy"
+          },
+          {
+            "code": "PSC 393LEC",
+            "title": "Game Theory and Politics"
+          },
+          {
+            "code": "PSY 121LEC",
+            "title": "Introduction to Substance Use and Abuse"
+          },
+          {
+            "code": "PSY 334LEC",
+            "title": "Psychology and Law"
+          },
+          {
+            "code": "SOC 309LEC",
+            "title": "Social Change"
+          },
+          {
+            "code": "SOC 330LEC",
+            "title": "Sociology Through Film"
+          },
+          {
+            "code": "SOC 341LEC",
+            "title": "Environment & Society"
+          },
+          {
+            "code": "SOC 395SEM",
+            "title": "Urban Schools and Communities"
+          },
+          {
+            "code": "SW 140LEC",
+            "title": "Power to the People: Introduction to Organizing & Advocacy Strategies"
+          },
+          {
+            "code": "SW 150LEC",
+            "title": "Social Media in Social Change"
+          },
+          {
+            "code": "SW 220LEC",
+            "title": "Introduction to Community Organizing and Development"
+          },
+          {
+            "code": "SW 325LEC",
+            "title": "Perspectives on Child Maltreatment and Advocacy"
+          }
+        ],
+        "name": "List 2"
+      },
+      {
+        "courses": [
+          {
+            "code": "AAS 117SEM",
+            "title": "Hip Hop and Social Issues"
+          },
+          {
+            "code": "AAS 128SEM",
+            "title": "Public Policies & Social Justice"
+          },
+          {
+            "code": "AAS 253LEC",
+            "title": "Blacks in Films"
+          },
+          {
+            "code": "AAS 254LEC",
+            "title": "Race in Films"
+          },
+          {
+            "code": "AAS 280LEC",
+            "title": "Survey of African Studies"
+          },
+          {
+            "code": "AHI 101LEC",
+            "title": "Survey of Art History: Egypt to Northern Renaissance"
+          },
+          {
+            "code": "AHI 102LEC",
+            "title": "Survey of Art History: Italian Renaissance to Present"
+          },
+          {
+            "code": "AHI 111LEC",
+            "title": "World Civilizations through Art and Material Culture"
+          },
+          {
+            "code": "AHI 363LEC",
+            "title": "Social Issues in American Art"
+          },
+          {
+            "code": "AHI 395LEC",
+            "title": "Contemporary Art"
+          },
+          {
+            "code": "AMS 145LEC",
+            "title": "Cities of the World"
+          },
+          {
+            "code": "AMS 325SEM",
+            "title": "Contemporary Afro-Caribbean Religion"
+          },
+          {
+            "code": "ART 100LEC",
+            "title": "What Are You Looking At? Deciphering Design in the World"
+          },
+          {
+            "code": "ART 375LEC",
+            "title": "Science, Culture, and Emerging Media"
+          },
+          {
+            "code": "AS 333LEC",
+            "title": "South Asian Cinema:  Bollywood and Beyond"
+          },
+          {
+            "code": "AS 338LEC",
+            "title": "Islam and Literature"
+          },
+          {
+            "code": "AS 347LEC",
+            "title": "The Fantastical World of Japanese Anime"
+          },
+          {
+            "code": "BCH 403LEC",
+            "title": "Biochemical Principles"
+          },
+          {
+            "code": "BE 436LR",
+            "title": "Biomechanics of Human Movement"
+          },
+          {
+            "code": "BIO 305LEC",
+            "title": "Fundamentals of Biological Chemistry"
+          },
+          {
+            "code": "CE 404LR",
+            "title": "Chemical Engineering Product Design"
+          },
+          {
+            "code": "CIE 415LEC",
+            "title": "Professional Practice Issues"
+          },
+          {
+            "code": "CL 105LEC",
+            "title": "Greek & Roman Archaeology"
+          },
+          {
+            "code": "CL 110LEC",
+            "title": "The Latest News from the Ancient World"
+          },
+          {
+            "code": "CL 112LEC",
+            "title": "Stone Axe to Tank:  Warfare in World History"
+          },
+          {
+            "code": "CL 222LEC",
+            "title": "Greek Civilization"
+          },
+          {
+            "code": "CL 223LEC",
+            "title": "Roman Civilization"
+          },
+          {
+            "code": "CL 228LEC",
+            "title": "Warfare in the Ancient World"
+          },
+          {
+            "code": "CSE 453LEC",
+            "title": "Hardware/Software Integrated Systems Design 2"
+          },
+          {
+            "code": "DAC 432LEC",
+            "title": "Applied Kinesiology and Anatomy for Dancers"
+          },
+          {
+            "code": "DMS 259SEM",
+            "title": "Understanding Media Study"
+          },
+          {
+            "code": "DMS 333LEC",
+            "title": "World Cinema"
+          },
+          {
+            "code": "EAS 494SEM",
+            "title": "Interdisciplinary Capstone Design"
+          },
+          {
+            "code": "EE 336LEC",
+            "title": "Fundamentals of Energy Systems"
+          },
+          {
+            "code": "ENG 221LEC",
+            "title": "World Literature"
+          },
+          {
+            "code": "ENG 290LEC",
+            "title": "Literature & War"
+          },
+          {
+            "code": "ENG 341LEC",
+            "title": "Studies in African American Literature"
+          },
+          {
+            "code": "ENG 374LEC",
+            "title": "Bible As Literature"
+          },
+          {
+            "code": "ENG 375LEC",
+            "title": "Heaven, Hell, and Judgement"
+          },
+          {
+            "code": "ENG 384LEC",
+            "title": "Shakespeare & Film"
+          },
+          {
+            "code": "ENG 397LEC",
+            "title": "Digital and Broadcast Journalism"
+          },
+          {
+            "code": "ENG 398LEC",
+            "title": "Ethics in Journalism"
+          },
+          {
+            "code": "ENS 493SEM",
+            "title": "Capstone Design 1"
+          },
+          {
+            "code": "ES 200LEC",
+            "title": "Introduction to Exercise Science"
+          },
+          {
+            "code": "GGS 205LEC",
+            "title": "Gender and Global Change"
+          },
+          {
+            "code": "GGS 308LEC",
+            "title": "Image and Gender"
+          },
+          {
+            "code": "GGS 325SEM",
+            "title": "Violence in a Gendered World"
+          },
+          {
+            "code": "GGS 347SEM",
+            "title": "Gender and Sexuality in Latin America"
+          },
+          {
+            "code": "HIS 141LR",
+            "title": "World History to 1500"
+          },
+          {
+            "code": "HIS 142LR",
+            "title": "World History since 1500"
+          },
+          {
+            "code": "HIS 143LR",
+            "title": "Global Inequality and Power"
+          },
+          {
+            "code": "HIS 181LR",
+            "title": "Asian Civilization 1"
+          },
+          {
+            "code": "HIS 182LR",
+            "title": "Asian Civilization II"
+          },
+          {
+            "code": "HIS 293LEC",
+            "title": "The Second World War"
+          },
+          {
+            "code": "HIS 314LEC",
+            "title": "Modern Africa: Globalization and Imperialism Since 1800"
+          },
+          {
+            "code": "HIS 322LEC",
+            "title": "Latin America: Culture and History"
+          },
+          {
+            "code": "HIS 328LEC",
+            "title": "History of Brazil"
+          },
+          {
+            "code": "IDS 231SEM",
+            "title": "Early Indigenous History of 1871"
+          },
+          {
+            "code": "IDS 232SEM",
+            "title": "Indigenous History since 1872"
+          },
+          {
+            "code": "IE 323LLB",
+            "title": "Human Factors in System Design"
+          },
+          {
+            "code": "JDS 103LEC",
+            "title": "Introduction to Judaism"
+          },
+          {
+            "code": "JDS 216LEC",
+            "title": "The Origin of Ethics and Politics"
+          },
+          {
+            "code": "JDS 267LEC",
+            "title": "Ancient Western Wisdom"
+          },
+          {
+            "code": "JDS 275LEC",
+            "title": "History of Antisemitism: From Antiquity to the Present"
+          },
+          {
+            "code": "JDS 284LEC",
+            "title": "Justice in Bibles, Law, and Philosophy"
+          },
+          {
+            "code": "MAE 451LEC",
+            "title": "Design Process and Methods"
+          },
+          {
+            "code": "MAE 474LEC",
+            "title": "Aerospace Engineering Design Project"
+          },
+          {
+            "code": "MDI 471LEC",
+            "title": "Materials for a Regenerative Economy"
+          },
+          {
+            "code": "MIC 301LLB",
+            "title": "Microbiology for Allied Health Professionals"
+          },
+          {
+            "code": "MIC 401LLB",
+            "title": "Biomedical Microbiology"
+          },
+          {
+            "code": "MT 401LR",
+            "title": "Clinical Biochemistry"
+          },
+          {
+            "code": "MUS 113LEC",
+            "title": "Music in Society: Music and Gender"
+          },
+          {
+            "code": "MUS 204LEC",
+            "title": "Music and Money"
+          },
+          {
+            "code": "MUS 365LEC",
+            "title": "Rock Music"
+          },
+          {
+            "code": "NBC 410LLB",
+            "title": "Public Health Nursing for Population Health"
+          },
+          {
+            "code": "NMD 340LEC",
+            "title": "Patient Care and Management in NMT"
+          },
+          {
+            "code": "NSG 314LEC",
+            "title": "Application of Healthcare Informatics to Promote Health, Quality and Safety"
+          },
+          {
+            "code": "NSG 393SEM",
+            "title": "Informatics and the Health Care Environment"
+          },
+          {
+            "code": "NTR 402LEC",
+            "title": "Nutrition in the Life Cycle"
+          },
+          {
+            "code": "PGY 300LEC",
+            "title": "Human Physiology"
+          },
+          {
+            "code": "PGY 451LEC",
+            "title": "Human Physiology I"
+          },
+          {
+            "code": "PHI 104LEC",
+            "title": "Introduction to Political Philosophy"
+          },
+          {
+            "code": "PHI 105LEC",
+            "title": "Contemporary Moral Problems"
+          },
+          {
+            "code": "PHI 162LEC",
+            "title": "Law, Morality, Authority"
+          },
+          {
+            "code": "PHI 234LEC",
+            "title": "Environmental Ethics"
+          },
+          {
+            "code": "PHI 237LEC",
+            "title": "Medical Ethics: Social & Ethical Values in Medicine"
+          },
+          {
+            "code": "PHI 341LEC",
+            "title": "Social Philosophy"
+          },
+          {
+            "code": "PHI 342LEC",
+            "title": "Political Philosophy"
+          },
+          {
+            "code": "PHI 343LEC",
+            "title": "Global Justice"
+          },
+          {
+            "code": "PHI 372LEC",
+            "title": "Early Modern Moral and Political Philosophy"
+          },
+          {
+            "code": "PHI 380LEC",
+            "title": "Nineteenth Century Enlightenment from Kant to Freud"
+          },
+          {
+            "code": "TH 240SEM",
+            "title": "Introduction to Stage Combat"
+          },
+          {
+            "code": "TH 301LEC",
+            "title": "World Theatre Before 1700"
+          }
+        ],
+        "name": "List 3"
+      }
+    ],
+    "name": "Justice",
+    "track": "Justice",
+    "type": "thematic"
+  }
+]

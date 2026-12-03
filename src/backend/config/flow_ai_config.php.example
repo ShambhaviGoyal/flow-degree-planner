@@ -1,0 +1,7 @@
+<?php
+// Copy to flow_ai_config.php (ignored by Git) and paste the Groq API key.
+// Never commit the real file or share the key.
+return [
+    'api_key' => 'PASTE_YOUR_GROQ_KEY_HERE',
+    'model' => 'openai/gpt-oss-20b',
+];

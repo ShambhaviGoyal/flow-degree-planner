@@ -1,0 +1,1977 @@
+{
+  "AHI 204": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "No pre-requisites",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148434",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "none",
+      "reviewNotes": "No pre-requisites",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148434",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "APY 339": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "None",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157724",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "none",
+      "reviewNotes": "None",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157724",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "ARI 112": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: ARI 111",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157598",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "ARI 111"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: ARI 111",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157598",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "ASL 112": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: ASL 111",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157594",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "ASL 111"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: ASL 111",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157594",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "ASL 203": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: ASL 101 OR ASL 111  with a grade of C or better.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148850",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "ASL 101",
+            "ASL 111"
+          ],
+          "timing": "before",
+          "minimumGrade": "C"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: ASL 101 OR ASL 111  with a grade of C or better.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148850",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "ASL 306": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: ASL 305 with a grade of B- or better.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152681",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "ASL 305"
+          ],
+          "timing": "before",
+          "minimumGrade": "B-"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: ASL 305 with a grade of B- or better.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152681",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "BE 436": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: EAS 207; Biomedical Engineering Majors Only.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148900",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "EAS 207"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: EAS 207; Biomedical Engineering Majors Only.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148900",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "BE 493": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: BE 201 and BE 311 and BE 312: Biomedical Engineering Majors Only. SEAS Faculty Advisement required.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148896",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "BE 201"
+          ],
+          "timing": "before"
+        },
+        {
+          "anyOf": [
+            "BE 311"
+          ],
+          "timing": "before"
+        },
+        {
+          "anyOf": [
+            "BE 312"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: BE 201 and BE 311 and BE 312: Biomedical Engineering Majors Only. SEAS Faculty Advisement required.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148896",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "BIO 305": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: CHE 201 or CHE 203 or CHE 251",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148956",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "CHE 201",
+            "CHE 203",
+            "CHE 251"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: CHE 201 or CHE 203 or CHE 251",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148956",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "CE 404": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: CE 318; Chemical Engineering Majors Only",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149075",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "CE 318"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: CE 318; Chemical Engineering Majors Only",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149075",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "CE 408": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: CE 318, CE 329, CE 407, Co-Requisite: CE 434. Chemical Engineering Majors Only. CE Majors must complete a mandatory advisement session with their faculty advisor.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149051",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "CE 318"
+          ],
+          "timing": "before"
+        },
+        {
+          "anyOf": [
+            "CE 329"
+          ],
+          "timing": "before"
+        },
+        {
+          "anyOf": [
+            "CE 407"
+          ],
+          "timing": "before"
+        },
+        {
+          "anyOf": [
+            "CE 434"
+          ],
+          "timing": "same"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: CE 318, CE 329, CE 407, Co-Requisite: CE 434. Chemical Engineering Majors Only. CE Majors must complete a mandatory advisement session with their faculty advisor.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149051",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "CHI 102": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: CHI 101",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149177",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "CHI 101"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: CHI 101",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149177",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "CHI 204": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-requisite: CHI 104 or CHI 114",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157644",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "CHI 104",
+            "CHI 114"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-requisite: CHI 104 or CHI 114",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157644",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "CHI 301": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: CHI 202 or CHI 204",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149179",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "CHI 202",
+            "CHI 204"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: CHI 202 or CHI 204",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149179",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "CHI 302": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: CHI 301",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149187",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "CHI 301"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: CHI 301",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149187",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "CHI 401": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: CHI 302",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149183",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "CHI 302"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: CHI 302",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149183",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "CHI 402": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: CHI 401.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149184",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "CHI 401"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: CHI 401.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149184",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "CIE 340": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: MTH 122 or MTH 141 or MTH 153; CHE 101 or CHE 105 or CHE 107; School of Engineering and Applied Sciences and Environmental Sciences Majors Only.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149212",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "MTH 122",
+            "MTH 141",
+            "MTH 153"
+          ],
+          "timing": "before"
+        },
+        {
+          "anyOf": [
+            "CHE 101",
+            "CHE 105",
+            "CHE 107"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: MTH 122 or MTH 141 or MTH 153; CHE 101 or CHE 105 or CHE 107; School of Engineering and Applied Sciences and Environmental Sciences Majors Only.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149212",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "CIE 344": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: MTH 122 or MTH 142 or (MTH 138 and MTH 139); School of Engineering and Applied Sciences and Environmental Sciences Majors Only.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149241",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "MTH 122",
+            "MTH 142",
+            "MTH 138"
+          ],
+          "timing": "before"
+        },
+        {
+          "anyOf": [
+            "MTH 122",
+            "MTH 142",
+            "MTH 139"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: MTH 122 or MTH 142 or (MTH 138 and MTH 139); School of Engineering and Applied Sciences and Environmental Sciences Majors Only.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149241",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "CIE 415": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: Civil or Environmental Engineering Majors Only. Students must satisfy the SEAS faculty advisement requirement. Co-Requisite: One of the following technical elective with design courses: CIE 421, CIE 428, CIE 429, CIE 430, CIE 436, CIE 442, CIE 475, CIE 476.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149196",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "CIE 421",
+            "CIE 428",
+            "CIE 429",
+            "CIE 430",
+            "CIE 436",
+            "CIE 442",
+            "CIE 475",
+            "CIE 476"
+          ],
+          "timing": "same"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: Civil or Environmental Engineering Majors Only. Students must satisfy the SEAS faculty advisement requirement. Co-Requisite: One of the following technical elective with design courses: CIE 421, CIE 428, CIE 429, CIE 430, CIE 436, CIE 442, CIE 475, CIE 476.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149196",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "CSE 450": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: CSE 379 and Computer Science, Computer Engineering, or Bioinformatics majors only. Students must complete a mandatory advisement session with their faculty advisor.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149425",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "CSE 379"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: CSE 379 and Computer Science, Computer Engineering, or Bioinformatics majors only. Students must complete a mandatory advisement session with their faculty advisor.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149425",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "CSE 453": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: CSE 450; Computer Science, Computer Engineering, or Bioinformatics majors only. Students must complete a mandatory advisement session with their faculty advisor.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149391",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "CSE 450"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: CSE 450; Computer Science, Computer Engineering, or Bioinformatics majors only. Students must complete a mandatory advisement session with their faculty advisor.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149391",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "DAC 432": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: DAC 372.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149487",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "DAC 372"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: DAC 372.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149487",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "EAS 494": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: MAE 451 or CIE 415 or CIE 442 or CIE 444 or CSE 442 or (EE 311 and EE 408) or BE 493 or (CE 318 and CE 433).",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149625",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "MAE 451",
+            "CIE 415",
+            "CIE 442",
+            "CIE 444",
+            "CSE 442",
+            "BE 493",
+            "EE 311",
+            "CE 318"
+          ],
+          "timing": "before"
+        },
+        {
+          "anyOf": [
+            "MAE 451",
+            "CIE 415",
+            "CIE 442",
+            "CIE 444",
+            "CSE 442",
+            "BE 493",
+            "EE 311",
+            "CE 433"
+          ],
+          "timing": "before"
+        },
+        {
+          "anyOf": [
+            "MAE 451",
+            "CIE 415",
+            "CIE 442",
+            "CIE 444",
+            "CSE 442",
+            "BE 493",
+            "EE 408",
+            "CE 318"
+          ],
+          "timing": "before"
+        },
+        {
+          "anyOf": [
+            "MAE 451",
+            "CIE 415",
+            "CIE 442",
+            "CIE 444",
+            "CSE 442",
+            "BE 493",
+            "EE 408",
+            "CE 433"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: MAE 451 or CIE 415 or CIE 442 or CIE 444 or CSE 442 or (EE 311 and EE 408) or BE 493 or (CE 318 and CE 433).",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149625",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "EE 336": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: EE 324 or (PHY 403 and PHY 404); Electrical Engineering or Engineering Physics or Engineering Science Majors or Electrical Engineering Minors Only.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149734",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "EE 324",
+            "PHY 403"
+          ],
+          "timing": "before"
+        },
+        {
+          "anyOf": [
+            "EE 324",
+            "PHY 404"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: EE 324 or (PHY 403 and PHY 404); Electrical Engineering or Engineering Physics or Engineering Science Majors or Electrical Engineering Minors Only.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149734",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "EE 383": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: EE 205, Co-Requisite: EE 305 or EAS 305 or CE 305 or CIE 308 (EE 305 is strongly preferred) Electrical Engineering Majors or Minors and Engineering Science Majors Only.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149724",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "EE 205"
+          ],
+          "timing": "before"
+        },
+        {
+          "anyOf": [
+            "EE 305",
+            "EAS 305",
+            "CE 305",
+            "CIE 308"
+          ],
+          "timing": "same"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: EE 205, Co-Requisite: EE 305 or EAS 305 or CE 305 or CIE 308 (EE 305 is strongly preferred) Electrical Engineering Majors or Minors and Engineering Science Majors Only.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149724",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "EE 494": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: EE 353; Electrical Engineering Majors or Minors or Engineering Physics Majors. EE faculty advisement is required.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149722",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "EE 353"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: EE 353; Electrical Engineering Majors or Minors or Engineering Physics Majors. EE faculty advisement is required.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149722",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "ENS 493": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-requisite: ENS 321. ENS Majors only. Students must satisfy the SEAS faculty advisement requirement.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149994",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "ENS 321"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-requisite: ENS 321. ENS Majors only. Students must satisfy the SEAS faculty advisement requirement.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149994",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "ENS 494": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: ENS 493; ENS Majors only. Students must satisfy the SEAS faculty advisement requirement.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149995",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "ENS 493"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: ENS 493; ENS Majors only. Students must satisfy the SEAS faculty advisement requirement.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149995",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "FR 301": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: FR 211 or FR 212 or FR 213 or FR 271 or FR 270. Taught in French.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150117",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "FR 211",
+            "FR 212",
+            "FR 213",
+            "FR 271",
+            "FR 270"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: FR 211 or FR 212 or FR 213 or FR 271 or FR 270. Taught in French.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150117",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "FR 302": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: FR 211 or FR 212 or FR 213 or FR 271 or FR 270. Taught in French.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150118",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "FR 211",
+            "FR 212",
+            "FR 213",
+            "FR 271",
+            "FR 270"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: FR 211 or FR 212 or FR 213 or FR 271 or FR 270. Taught in French.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150118",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "FR 305": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: FR 211 or FR 212 or FR 213 or FR 271 or FR 270. Taught in French.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150123",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "FR 211",
+            "FR 212",
+            "FR 213",
+            "FR 271",
+            "FR 270"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: FR 211 or FR 212 or FR 213 or FR 271 or FR 270. Taught in French.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150123",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "FR 341": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: FR 211 or FR 212 or FR 213 or FR 271 or FR 270. Taught in French.\n\nNote: This is a tutorial or topical course wherein content varies from semester to semester. As such, credit and grade replacement per the Course Repeat policy will not apply. For more details, please refer to the complete Course Repeat policy in the  Academic Policies and Procedures section of this catalog. Additionally, it is important to review specific program requirements, as some majors impose restrictions on the number of credits allowed toward degree requirements.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150114",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "FR 211",
+            "FR 212",
+            "FR 213",
+            "FR 271",
+            "FR 270"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: FR 211 or FR 212 or FR 213 or FR 271 or FR 270. Taught in French.\n\nNote: This is a tutorial or topical course wherein content varies from semester to semester. As such, credit and grade replacement per the Course Repeat policy will not apply. For more details, please refer to the complete Course Repeat policy in the  Academic Policies and Procedures section of this catalog. Additionally, it is important to review specific program requirements, as some majors impose restrictions on the number of credits allowed toward degree requirements.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150114",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "FR 345": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: FR 211 or FR 212 or FR 213 or FR 271 or FR 270. Taught in French.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150126",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "FR 211",
+            "FR 212",
+            "FR 213",
+            "FR 271",
+            "FR 270"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: FR 211 or FR 212 or FR 213 or FR 271 or FR 270. Taught in French.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150126",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "GER 102": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: GER 101.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150204",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "GER 101"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: GER 101.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150204",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "GER 152": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: GER 151.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150202",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "GER 151"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: GER 151.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150202",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "GR 201": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: GR 101 .",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150346",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "GR 101"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: GR 101 .",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150346",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "GRE 113": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-requisite: GRE 112",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157625",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "GRE 112"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-requisite: GRE 112",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157625",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "HIN 102": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: HIN 101.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150376",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "HIN 101"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: HIN 101.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150376",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "IE 494": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: IE 420.Students must meet with their IE faculty advisor prior to registering for this course. Industrial Engineering Majors Only.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150613",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "IE 420"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: IE 420.Students must meet with their IE faculty advisor prior to registering for this course. Industrial Engineering Majors Only.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150613",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "ITA 125": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "None",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=155377",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "none",
+      "reviewNotes": "None",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=155377",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "JPN 102": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: JPN 101.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150715",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "JPN 101"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: JPN 101.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150715",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "JPN 202": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: JPN 201.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150716",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "JPN 201"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: JPN 201.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150716",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "JPN 302": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: JPN 301.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150723",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "JPN 301"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: JPN 301.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150723",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "JPN 321": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Prerequisite: JPN 202",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152730",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "JPN 202"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Prerequisite: JPN 202",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152730",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "KOR 102": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: KOR 101.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150735",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "KOR 101"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: KOR 101.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150735",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "KOR 201": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: KOR 102.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150737",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "KOR 102"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: KOR 102.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150737",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "KOR 202": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: KOR 201.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150738",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "KOR 201"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: KOR 201.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150738",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "KOR 301": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: KOR 201 and KOR 202.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150742",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "KOR 201"
+          ],
+          "timing": "before"
+        },
+        {
+          "anyOf": [
+            "KOR 202"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: KOR 201 and KOR 202.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150742",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "KOR 302": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: KOR 301.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150743",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "KOR 301"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: KOR 301.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150743",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "LAT 201": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: LAT 101.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150783",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "LAT 101"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: LAT 101.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150783",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "LAT 302": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: LAT 301.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150788",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "LAT 301"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: LAT 301.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150788",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "MAE 434": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Co-Requisite: MAE 436. Mechanical Or Aerospace Engineering Majors Only.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150927",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "MAE 436"
+          ],
+          "timing": "same"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Co-Requisite: MAE 436. Mechanical Or Aerospace Engineering Majors Only.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150927",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "MAE 451": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Aerospace and Mechanical Engineering Majors Only. Co-Requisite: MAE 336 and MAE 340.Students must satisfy the SEAS faculty advisement requirement.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150928",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "MAE 336"
+          ],
+          "timing": "same"
+        },
+        {
+          "anyOf": [
+            "MAE 340"
+          ],
+          "timing": "same"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Aerospace and Mechanical Engineering Majors Only. Co-Requisite: MAE 336 and MAE 340.Students must satisfy the SEAS faculty advisement requirement.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150928",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "MAE 494": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Prerequisite: MAE 451. Mechanical Or Aerospace Engineering Majors Only.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150943",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "MAE 451"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Prerequisite: MAE 451. Mechanical Or Aerospace Engineering Majors Only.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150943",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "MGG 306": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: MGG 205 and permission of instructor.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151045",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "MGG 205"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: MGG 205 and permission of instructor.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151045",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "MIC 401": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: (CHE 203 or CHE 251) and (BIO 201).",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151137",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "CHE 203",
+            "CHE 251"
+          ],
+          "timing": "before"
+        },
+        {
+          "anyOf": [
+            "BIO 201"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: (CHE 203 or CHE 251) and (BIO 201).",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151137",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "MT 401": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: (CHE 201 or (CHE 203 and CHE 205)) and PGY 300.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151171",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "CHE 201",
+            "CHE 203"
+          ],
+          "timing": "before"
+        },
+        {
+          "anyOf": [
+            "CHE 201",
+            "CHE 205"
+          ],
+          "timing": "before"
+        },
+        {
+          "anyOf": [
+            "PGY 300"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: (CHE 201 or (CHE 203 and CHE 205)) and PGY 300.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151171",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "MUS 302": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Prerequisite: MUS 301",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151375",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "MUS 301"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Prerequisite: MUS 301",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151375",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "NTR 402": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: NTR 108.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151524",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "NTR 108"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: NTR 108.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151524",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "POL 102": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: POL 101.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151814",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "POL 101"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: POL 101.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151814",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "POL 111": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "None",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157614",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "none",
+      "reviewNotes": "None",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157614",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "POR 102": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Prerequisite: POR 101",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151827",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "POR 101"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Prerequisite: POR 101",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151827",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "PSY 334": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "None",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151953",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "none",
+      "reviewNotes": "None",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151953",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "PUB 340": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: PUB 101.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152038",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "PUB 101"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: PUB 101.",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152038",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "RUS 112": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: RUS 111",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157611",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "RUS 111"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite: RUS 111",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157611",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "RUS 223": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite:RUS 102 or RUS 112",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152114",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [
+        {
+          "anyOf": [
+            "RUS 102",
+            "RUS 112"
+          ],
+          "timing": "before"
+        }
+      ],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "Pre-Requisite:RUS 102 or RUS 112",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152114",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  },
+  "SW 345": {
+    "before": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "conditional",
+      "reviewNotes": "None",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152422",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    },
+    "after": {
+      "allOf": [],
+      "minimumCredits": 0,
+      "status": "none",
+      "reviewNotes": "None",
+      "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152422",
+      "catalogYear": "2026-2027",
+      "reviewedOn": "2026-10-26"
+    }
+  }
+}

@@ -1,0 +1,3896 @@
+[
+  {
+    "courseCode": "AAS 100",
+    "title": "Introduction to African American Studies",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148378"
+  },
+  {
+    "courseCode": "AAS 117",
+    "title": "Hip Hop and Social Issues",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148373"
+  },
+  {
+    "courseCode": "AAS 128",
+    "title": "Public Policies & Social Justice",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148380"
+  },
+  {
+    "courseCode": "AAS 253",
+    "title": "Blacks in Films",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148366"
+  },
+  {
+    "courseCode": "AAS 254",
+    "title": "Race in Films",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148385"
+  },
+  {
+    "courseCode": "AAS 261",
+    "title": "African American History",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148367"
+  },
+  {
+    "courseCode": "AAS 264",
+    "title": "Black Child in America",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148377"
+  },
+  {
+    "courseCode": "AAS 280",
+    "title": "Survey of African Studies",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148368"
+  },
+  {
+    "courseCode": "AAS 293",
+    "title": "Race, Law, and Society",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148369"
+  },
+  {
+    "courseCode": "AAS 314",
+    "title": "Black Philosophy",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148398"
+  },
+  {
+    "courseCode": "AAS 324",
+    "title": "Black Writers",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148416"
+  },
+  {
+    "courseCode": "AAS 355",
+    "title": "Race, Class, and Society",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148393"
+  },
+  {
+    "courseCode": "AAS 358",
+    "title": "African Diaspora",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148404"
+  },
+  {
+    "courseCode": "AHI 101",
+    "title": "Survey of Art History: Egypt to Northern Renaissance",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148436"
+  },
+  {
+    "courseCode": "AHI 102",
+    "title": "Survey of Art History: Italian Renaissance to Present",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148437"
+  },
+  {
+    "courseCode": "AHI 105",
+    "title": "Mythology in the Ancient World",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148439"
+  },
+  {
+    "courseCode": "AHI 111",
+    "title": "World Civilizations through Art and Material Culture",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148447"
+  },
+  {
+    "courseCode": "AHI 204",
+    "title": "Mythology in Art",
+    "credits": 3,
+    "catalogCredits": null,
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148434",
+    "creditSource": "User confirmed 3 credits on 2026-10-26; catalog field omitted."
+  },
+  {
+    "courseCode": "AHI 258",
+    "title": "Impressionism & Post Impressionism",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148446"
+  },
+  {
+    "courseCode": "AHI 309",
+    "title": "Arts of the Islamic World",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152939"
+  },
+  {
+    "courseCode": "AHI 351",
+    "title": "Introduction to Modern Art",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148441"
+  },
+  {
+    "courseCode": "AHI 363",
+    "title": "Social Issues in American Art",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148462"
+  },
+  {
+    "courseCode": "AHI 395",
+    "title": "Contemporary Art",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148468"
+  },
+  {
+    "courseCode": "AMS 102",
+    "title": "The Asian American Experience",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148486"
+  },
+  {
+    "courseCode": "AMS 107",
+    "title": "Introduction to American Studies",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148506"
+  },
+  {
+    "courseCode": "AMS 145",
+    "title": "Cities of the World",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148493"
+  },
+  {
+    "courseCode": "AMS 325",
+    "title": "Contemporary Afro-Caribbean Religion",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148530"
+  },
+  {
+    "courseCode": "APY 104",
+    "title": "Great Sites in Archaeology and the Romantic Imagination",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148547"
+  },
+  {
+    "courseCode": "APY 105",
+    "title": "Introduction to Anthropology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148539"
+  },
+  {
+    "courseCode": "APY 106",
+    "title": "Introduction to Cultural Anthropology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148540"
+  },
+  {
+    "courseCode": "APY 108",
+    "title": "Introduction to Archaeology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148542"
+  },
+  {
+    "courseCode": "APY 146",
+    "title": "Introduction to Forensic Anthropology",
+    "credits": 3,
+    "catalogCredits": "3Grading Graded (GRD)Typically Offered: Spring",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157672"
+  },
+  {
+    "courseCode": "APY 215",
+    "title": "Pirates, Pilgrims, and Plantations: Historic Archaeology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148544"
+  },
+  {
+    "courseCode": "APY 275",
+    "title": "Culture, Health, and Illness",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148545"
+  },
+  {
+    "courseCode": "APY 304",
+    "title": "Food and Culture",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148589"
+  },
+  {
+    "courseCode": "APY 312",
+    "title": "Culture and Reproduction",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148582"
+  },
+  {
+    "courseCode": "APY 326",
+    "title": "Near East and Mid East Prehistory",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148597"
+  },
+  {
+    "courseCode": "APY 330",
+    "title": "Prehistory of Europe",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148576"
+  },
+  {
+    "courseCode": "APY 339",
+    "title": "Climate Change in Human (Pre)Hisotry",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157724"
+  },
+  {
+    "courseCode": "APY 347",
+    "title": "Understanding Human Variation",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148591"
+  },
+  {
+    "courseCode": "APY 351",
+    "title": "Global Migrations: Mapping Human Mobilities",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=188041"
+  },
+  {
+    "courseCode": "APY 355",
+    "title": "The Evolution of Human Behavior: Our Stone Age Heritage",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148600"
+  },
+  {
+    "courseCode": "APY 389",
+    "title": "World Museums, World Views",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157633"
+  },
+  {
+    "courseCode": "APY 394",
+    "title": "Shamans and Healers in South America",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148574"
+  },
+  {
+    "courseCode": "ARC 121",
+    "title": "Introduction to Architecture",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148618"
+  },
+  {
+    "courseCode": "ARC 122",
+    "title": "Architectural Sketching and the Built Environment",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148619"
+  },
+  {
+    "courseCode": "ARC 211",
+    "title": "American Diversity and Design",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148623"
+  },
+  {
+    "courseCode": "ARC 231",
+    "title": "Architecture History: Ancient - 1450",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148625"
+  },
+  {
+    "courseCode": "ARC 327",
+    "title": "Smart Cities and Urban Intelligence",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157596"
+  },
+  {
+    "courseCode": "ARC 340",
+    "title": "Building the city - A global history of urbanism",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157595"
+  },
+  {
+    "courseCode": "ARI 111",
+    "title": "First-Year Arabic 1st Semester",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157597"
+  },
+  {
+    "courseCode": "ARI 112",
+    "title": "First-Year Arabic 2nd Semester",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157598"
+  },
+  {
+    "courseCode": "ARI 201",
+    "title": "Arabic Second Year-First Semester",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157742"
+  },
+  {
+    "courseCode": "ART 100",
+    "title": "What Are You Looking At? Deciphering Design in the World",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148713"
+  },
+  {
+    "courseCode": "ART 150",
+    "title": "Art Theory and Criticism",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148699"
+  },
+  {
+    "courseCode": "ART 331",
+    "title": "Art and Life",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148773"
+  },
+  {
+    "courseCode": "ART 375",
+    "title": "Science, Culture, and Emerging Media",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148779"
+  },
+  {
+    "courseCode": "AS 221",
+    "title": "Survey of Asian Literature",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148794"
+  },
+  {
+    "courseCode": "AS 333",
+    "title": "South Asian Cinema:  Bollywood and Beyond",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148830"
+  },
+  {
+    "courseCode": "AS 338",
+    "title": "Islam and Literature",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148824"
+  },
+  {
+    "courseCode": "AS 345",
+    "title": "Contemporary Korean Popular Culture and the Korean Wave",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148811"
+  },
+  {
+    "courseCode": "AS 347",
+    "title": "The Fantastical World of Japanese Anime",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148827"
+  },
+  {
+    "courseCode": "AS 364",
+    "title": "Chinese Film and Visual Culture",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148838"
+  },
+  {
+    "courseCode": "ASL 111",
+    "title": "First-Year American Sign Language 1st Semester",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157593"
+  },
+  {
+    "courseCode": "ASL 112",
+    "title": "First-Year American Sign Language 2nd Semester",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157594"
+  },
+  {
+    "courseCode": "ASL 203",
+    "title": "Second-Year American Sign Language 1st Semester",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148850"
+  },
+  {
+    "courseCode": "ASL 211",
+    "title": "Introduction to Deaf Studies",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148844"
+  },
+  {
+    "courseCode": "ASL 306",
+    "title": "Third-Year American Sign Language 2nd Semester",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152681"
+  },
+  {
+    "courseCode": "BCH 403",
+    "title": "Biochemical Principles",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148861"
+  },
+  {
+    "courseCode": "BE 436",
+    "title": "Biomechanics of Human Movement",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148900"
+  },
+  {
+    "courseCode": "BE 493",
+    "title": "Research and Design in Biomedical Engineering",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148896"
+  },
+  {
+    "courseCode": "BIO 305",
+    "title": "Fundamentals of Biological Chemistry",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148956"
+  },
+  {
+    "courseCode": "BMI 401",
+    "title": "Introduction to Biomedical Informatics",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=148984"
+  },
+  {
+    "courseCode": "CDS 286",
+    "title": "Phonetics",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149019"
+  },
+  {
+    "courseCode": "CE 404",
+    "title": "Chemical Engineering Product Design",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149075"
+  },
+  {
+    "courseCode": "CE 408",
+    "title": "Chemical Engineering Plant Design",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149051"
+  },
+  {
+    "courseCode": "CHI 101",
+    "title": "First-Year Chinese",
+    "credits": 5,
+    "catalogCredits": "5",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149167"
+  },
+  {
+    "courseCode": "CHI 102",
+    "title": "First-Year Chinese",
+    "credits": 5,
+    "catalogCredits": "5",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149177"
+  },
+  {
+    "courseCode": "CHI 104",
+    "title": "First-Year Chinese for Heritage Learners",
+    "credits": 5,
+    "catalogCredits": "5",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149168"
+  },
+  {
+    "courseCode": "CHI 201",
+    "title": "Second-Year Chinese",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149169"
+  },
+  {
+    "courseCode": "CHI 202",
+    "title": "Second-Year Chinese",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149170"
+  },
+  {
+    "courseCode": "CHI 204",
+    "title": "Second-Year Chinese for Heritage Learners",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157644"
+  },
+  {
+    "courseCode": "CHI 280",
+    "title": "Survey of Chinese Culture",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149171"
+  },
+  {
+    "courseCode": "CHI 301",
+    "title": "Third-Year Chinese",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149179"
+  },
+  {
+    "courseCode": "CHI 302",
+    "title": "Third-Year Chinese",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149187"
+  },
+  {
+    "courseCode": "CHI 341",
+    "title": "Classical Chinese I",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149180"
+  },
+  {
+    "courseCode": "CHI 342",
+    "title": "Classical Chinese II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149181"
+  },
+  {
+    "courseCode": "CHI 401",
+    "title": "Fourth-Year Chinese I",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149183"
+  },
+  {
+    "courseCode": "CHI 402",
+    "title": "Fourth-Year Chinese II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149184"
+  },
+  {
+    "courseCode": "CIE 340",
+    "title": "Environmental Engineering",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149212"
+  },
+  {
+    "courseCode": "CIE 344",
+    "title": "Sustainability",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149241"
+  },
+  {
+    "courseCode": "CIE 359",
+    "title": "Sustainability in Latin America: A Case Study in Costa Rica",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149240"
+  },
+  {
+    "courseCode": "CIE 415",
+    "title": "Professional Practice Issues",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149196"
+  },
+  {
+    "courseCode": "CL 100",
+    "title": "Archaeology and Rediscovery in the Classical World",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152701"
+  },
+  {
+    "courseCode": "CL 105",
+    "title": "Greek & Roman Archaeology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149252"
+  },
+  {
+    "courseCode": "CL 110",
+    "title": "The Latest News from the Ancient World",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149258"
+  },
+  {
+    "courseCode": "CL 112",
+    "title": "Stone Axe to Tank:  Warfare in World History",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149259"
+  },
+  {
+    "courseCode": "CL 113",
+    "title": "Myth and Religion in the Ancient World",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149260"
+  },
+  {
+    "courseCode": "CL 151",
+    "title": "Medical Terminology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149253"
+  },
+  {
+    "courseCode": "CL 180",
+    "title": "Ancient Sport",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149254"
+  },
+  {
+    "courseCode": "CL 210",
+    "title": "Women in the Ancient World: Queens, Female Kings, and other \"Wicked Women\"",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149250"
+  },
+  {
+    "courseCode": "CL 222",
+    "title": "Greek Civilization",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149247"
+  },
+  {
+    "courseCode": "CL 223",
+    "title": "Roman Civilization",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149248"
+  },
+  {
+    "courseCode": "CL 228",
+    "title": "Warfare in the Ancient World",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149251"
+  },
+  {
+    "courseCode": "CL 287",
+    "title": "The Art & Archaeology of Greece",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149261"
+  },
+  {
+    "courseCode": "CL 315",
+    "title": "Epic in Translation",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152651"
+  },
+  {
+    "courseCode": "CL 338",
+    "title": "Roman Archaeology I",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152665"
+  },
+  {
+    "courseCode": "CL 339",
+    "title": "Roman Archaeology II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152666"
+  },
+  {
+    "courseCode": "CL 340",
+    "title": "The Classical Origins of Western Literature",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152653"
+  },
+  {
+    "courseCode": "CL 363",
+    "title": "Roman Religion",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149270"
+  },
+  {
+    "courseCode": "CL 391",
+    "title": "Art & Archaeology of Rome",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152736"
+  },
+  {
+    "courseCode": "COL 111",
+    "title": "AI, Bias Justice",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=160816"
+  },
+  {
+    "courseCode": "COL 112",
+    "title": "Cross-Cultural Explorations:  Encounters with Western, East Asian, and African Cultures",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149282"
+  },
+  {
+    "courseCode": "COL 200",
+    "title": "\"We the People\": On Democracy and Justice in America",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149283"
+  },
+  {
+    "courseCode": "COL 233",
+    "title": "Literature and Happiness",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149277"
+  },
+  {
+    "courseCode": "COL 305",
+    "title": "Queer Theories of the Americas",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157659"
+  },
+  {
+    "courseCode": "COL 307",
+    "title": "Epistemic Oppression & Justice",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157660"
+  },
+  {
+    "courseCode": "COM 202",
+    "title": "Intercultural Communication",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149292"
+  },
+  {
+    "courseCode": "COM 217",
+    "title": "Communication in Organizations",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149294"
+  },
+  {
+    "courseCode": "COM 240",
+    "title": "Introduction to Mass Communication",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149299"
+  },
+  {
+    "courseCode": "COM 317",
+    "title": "Business/Professional Communication",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149325"
+  },
+  {
+    "courseCode": "CSE 450",
+    "title": "Hardware/Software Integrated Systems Design I",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149425"
+  },
+  {
+    "courseCode": "CSE 453",
+    "title": "Hardware/Software Integrated Systems Design 2",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149391"
+  },
+  {
+    "courseCode": "DAC 104",
+    "title": "Appreciating Dance",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149475"
+  },
+  {
+    "courseCode": "DAC 430",
+    "title": "Dance History",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149486"
+  },
+  {
+    "courseCode": "DAC 432",
+    "title": "Applied Kinesiology and Anatomy for Dancers",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149487"
+  },
+  {
+    "courseCode": "DMS 107",
+    "title": "Film & Media History 1",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149529"
+  },
+  {
+    "courseCode": "DMS 201",
+    "title": "Green Media",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149536"
+  },
+  {
+    "courseCode": "DMS 213",
+    "title": "Immigration and Film",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149515"
+  },
+  {
+    "courseCode": "DMS 220",
+    "title": "Machines, Codes and Cultures",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149517"
+  },
+  {
+    "courseCode": "DMS 235",
+    "title": "Korean Cinema",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157708"
+  },
+  {
+    "courseCode": "DMS 259",
+    "title": "Understanding Media Study",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149516"
+  },
+  {
+    "courseCode": "DMS 333",
+    "title": "World Cinema",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149586"
+  },
+  {
+    "courseCode": "EAS 330",
+    "title": "Ethics in Engineering and Computing",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149626"
+  },
+  {
+    "courseCode": "EAS 494",
+    "title": "Interdisciplinary Capstone Design",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149625"
+  },
+  {
+    "courseCode": "ECO 181",
+    "title": "Introduction to Macroeconomics",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149645"
+  },
+  {
+    "courseCode": "ECO 182",
+    "title": "Introduction to Microeconomics",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149646"
+  },
+  {
+    "courseCode": "ECO 201",
+    "title": "Economic History of the United States",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149649"
+  },
+  {
+    "courseCode": "ECO 205",
+    "title": "Money and Banking",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149637"
+  },
+  {
+    "courseCode": "ECO 208",
+    "title": "Introduction to Environmental Economics",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149640"
+  },
+  {
+    "courseCode": "ECO 211",
+    "title": "Introduction to Health Economics",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149642"
+  },
+  {
+    "courseCode": "ECO 212",
+    "title": "Current Economic Problems",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149643"
+  },
+  {
+    "courseCode": "EE 336",
+    "title": "Fundamentals of Energy Systems",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149734"
+  },
+  {
+    "courseCode": "EE 383",
+    "title": "Communications Systems I",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149724"
+  },
+  {
+    "courseCode": "EE 494",
+    "title": "Senior Capstone Design Project",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149722"
+  },
+  {
+    "courseCode": "END 120",
+    "title": "Introduction to Urban Studies",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149778"
+  },
+  {
+    "courseCode": "END 212",
+    "title": "Urban Planning and Environmental Design",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149779"
+  },
+  {
+    "courseCode": "END 279",
+    "title": "Exploring the Design of Buffalo Niagara",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149781"
+  },
+  {
+    "courseCode": "END 300",
+    "title": "Environment and Landscapes",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149810"
+  },
+  {
+    "courseCode": "END 302",
+    "title": "Sustainable Urban Environments",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149816"
+  },
+  {
+    "courseCode": "END 304",
+    "title": "Transportation in Environmental Design and Urban Life",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149828"
+  },
+  {
+    "courseCode": "END 308",
+    "title": "Health and Urban Environments",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149787"
+  },
+  {
+    "courseCode": "END 319",
+    "title": "The City Through Film: Built Environment in Mass Media",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149818"
+  },
+  {
+    "courseCode": "END 322",
+    "title": "Race and Place in the Built Environment",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149846"
+  },
+  {
+    "courseCode": "END 330",
+    "title": "Global Issues in Design Practice",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149841"
+  },
+  {
+    "courseCode": "END 331",
+    "title": "Urban China in Transition",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149845"
+  },
+  {
+    "courseCode": "END 356",
+    "title": "Computing for Environmental Analysis",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149825"
+  },
+  {
+    "courseCode": "END 363",
+    "title": "Cities and Globalization",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149824"
+  },
+  {
+    "courseCode": "ENG 110",
+    "title": "Great Books",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149881"
+  },
+  {
+    "courseCode": "ENG 125",
+    "title": "Living Well in the Digital World",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149856"
+  },
+  {
+    "courseCode": "ENG 191",
+    "title": "Literature and Technology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152659"
+  },
+  {
+    "courseCode": "ENG 211",
+    "title": "American Pluralism in Literature and Culture",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149880"
+  },
+  {
+    "courseCode": "ENG 221",
+    "title": "World Literature",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149851"
+  },
+  {
+    "courseCode": "ENG 232",
+    "title": "British Writers II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149859"
+  },
+  {
+    "courseCode": "ENG 241",
+    "title": "American Writers I",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149860"
+  },
+  {
+    "courseCode": "ENG 242",
+    "title": "American Writers II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149865"
+  },
+  {
+    "courseCode": "ENG 256",
+    "title": "Film",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149852"
+  },
+  {
+    "courseCode": "ENG 263",
+    "title": "Enviromental Humanities",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149863"
+  },
+  {
+    "courseCode": "ENG 271",
+    "title": "African American Literature",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149871"
+  },
+  {
+    "courseCode": "ENG 290",
+    "title": "Literature & War",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149879"
+  },
+  {
+    "courseCode": "ENG 341",
+    "title": "Studies in African American Literature",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149913"
+  },
+  {
+    "courseCode": "ENG 349",
+    "title": "Literature of Migration",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149915"
+  },
+  {
+    "courseCode": "ENG 368",
+    "title": "Modern and Contemporary Poetry",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149978"
+  },
+  {
+    "courseCode": "ENG 371",
+    "title": "Queer Theory",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149907"
+  },
+  {
+    "courseCode": "ENG 374",
+    "title": "Bible As Literature",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149950"
+  },
+  {
+    "courseCode": "ENG 375",
+    "title": "Heaven, Hell, and Judgement",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149951"
+  },
+  {
+    "courseCode": "ENG 376",
+    "title": "Prison Literature",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=154511"
+  },
+  {
+    "courseCode": "ENG 377",
+    "title": "Mythology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149938"
+  },
+  {
+    "courseCode": "ENG 380",
+    "title": "New Media",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149937"
+  },
+  {
+    "courseCode": "ENG 381",
+    "title": "Film Directors",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149961"
+  },
+  {
+    "courseCode": "ENG 383",
+    "title": "Studies in World Literature",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149933"
+  },
+  {
+    "courseCode": "ENG 384",
+    "title": "Shakespeare & Film",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149962"
+  },
+  {
+    "courseCode": "ENG 397",
+    "title": "Digital and Broadcast Journalism",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149964"
+  },
+  {
+    "courseCode": "ENG 398",
+    "title": "Ethics in Journalism",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149902"
+  },
+  {
+    "courseCode": "ENS 493",
+    "title": "Capstone Design 1",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149994"
+  },
+  {
+    "courseCode": "ENS 494",
+    "title": "Capstone Design 2",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149995"
+  },
+  {
+    "courseCode": "ES 200",
+    "title": "Introduction to Exercise Science",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149998"
+  },
+  {
+    "courseCode": "ES 230",
+    "title": "Intro to Physical Activity Behavior",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=149997"
+  },
+  {
+    "courseCode": "EVS 101",
+    "title": "Sustainability Quest",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157670"
+  },
+  {
+    "courseCode": "EVS 118",
+    "title": "Introduction to Environmental and Sustainability Studies",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150046"
+  },
+  {
+    "courseCode": "EVS 201",
+    "title": "Climate Change & Sustainability",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150049"
+  },
+  {
+    "courseCode": "EVS 220",
+    "title": "Nature Through Time",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150044"
+  },
+  {
+    "courseCode": "EVS 250",
+    "title": "Environmental Justice",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150050"
+  },
+  {
+    "courseCode": "EVS 321",
+    "title": "The Environmental Impact of War",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150082"
+  },
+  {
+    "courseCode": "EVS 326",
+    "title": "Great Lakes Ecology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150057"
+  },
+  {
+    "courseCode": "EVS 327",
+    "title": "Sustainable Food and Agriculture",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150085"
+  },
+  {
+    "courseCode": "EVS 330",
+    "title": "Sustainability and Community",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150086"
+  },
+  {
+    "courseCode": "EVS 331",
+    "title": "Yellowstone Landscapes and Megafauna: Past and Present",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=171357"
+  },
+  {
+    "courseCode": "FR 111",
+    "title": "Elementary French I",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157563"
+  },
+  {
+    "courseCode": "FR 112",
+    "title": "Elementary French II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157564"
+  },
+  {
+    "courseCode": "FR 151",
+    "title": "Intermediate French 1st Semester",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150094"
+  },
+  {
+    "courseCode": "FR 201",
+    "title": "Intermediate French I",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157565"
+  },
+  {
+    "courseCode": "FR 202",
+    "title": "Intermediate French II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157566"
+  },
+  {
+    "courseCode": "FR 211",
+    "title": "Languages, Texts, and Contexts of the French-Speaking World I",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150101"
+  },
+  {
+    "courseCode": "FR 212",
+    "title": "Languages, Texts, and Contexts of the French-Speaking World II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150096"
+  },
+  {
+    "courseCode": "FR 213",
+    "title": "Languages, Texts, and Contexts of the French-Speaking World III",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150102"
+  },
+  {
+    "courseCode": "FR 301",
+    "title": "Survey of French Literature I",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150117"
+  },
+  {
+    "courseCode": "FR 302",
+    "title": "Survey of French Literature II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150118"
+  },
+  {
+    "courseCode": "FR 305",
+    "title": "Reading French Historians",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150123"
+  },
+  {
+    "courseCode": "FR 341",
+    "title": "Topics in French Film",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150114"
+  },
+  {
+    "courseCode": "FR 345",
+    "title": "French Phonetics and Phonology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150126"
+  },
+  {
+    "courseCode": "GEO 100",
+    "title": "World Regions & Issues",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150144"
+  },
+  {
+    "courseCode": "GEO 102",
+    "title": "Introduction to Human Geography",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150146"
+  },
+  {
+    "courseCode": "GEO 103",
+    "title": "Global Economic Geographies",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150147"
+  },
+  {
+    "courseCode": "GEO 112",
+    "title": "International Health",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150156"
+  },
+  {
+    "courseCode": "GEO 120",
+    "title": "Maps: Earth From Above",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150148"
+  },
+  {
+    "courseCode": "GEO 281",
+    "title": "Web-Based Geographic Information Systems",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150151"
+  },
+  {
+    "courseCode": "GEO 330",
+    "title": "Dynamics of International Business",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150174"
+  },
+  {
+    "courseCode": "GEO 333",
+    "title": "International Trade",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150175"
+  },
+  {
+    "courseCode": "GEO 334",
+    "title": "International Business Cultures",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150176"
+  },
+  {
+    "courseCode": "GEO 367",
+    "title": "Urban Social Geography",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150172"
+  },
+  {
+    "courseCode": "GER 101",
+    "title": "Elementary German 1st Semester",
+    "credits": 5,
+    "catalogCredits": "5",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150203"
+  },
+  {
+    "courseCode": "GER 102",
+    "title": "Elementary German 2nd Semester",
+    "credits": 5,
+    "catalogCredits": "5",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150204"
+  },
+  {
+    "courseCode": "GER 151",
+    "title": "Intermediate German I",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150201"
+  },
+  {
+    "courseCode": "GER 152",
+    "title": "Intermediate German II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150202"
+  },
+  {
+    "courseCode": "GER 301",
+    "title": "Survey of German Cultural History I",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150209"
+  },
+  {
+    "courseCode": "GER 302",
+    "title": "Survey of German Cultural History II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150210"
+  },
+  {
+    "courseCode": "GER 337",
+    "title": "Advanced Conversation and Composition",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150211"
+  },
+  {
+    "courseCode": "GGS 101",
+    "title": "Introduction to Gender and Women's Studies",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150239"
+  },
+  {
+    "courseCode": "GGS 109",
+    "title": "Introduction to Sexuality Studies",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150235"
+  },
+  {
+    "courseCode": "GGS 205",
+    "title": "Gender and Global Change",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150226"
+  },
+  {
+    "courseCode": "GGS 228",
+    "title": "Introduction to Feminist Theories",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150228"
+  },
+  {
+    "courseCode": "GGS 235",
+    "title": "Sex, Gender, and Biology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157681"
+  },
+  {
+    "courseCode": "GGS 241",
+    "title": "Gender, Race, and Class in the Global South",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150225"
+  },
+  {
+    "courseCode": "GGS 306",
+    "title": "Gender and the Plague Microworld: Women and Science",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157589"
+  },
+  {
+    "courseCode": "GGS 308",
+    "title": "Image and Gender",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150259"
+  },
+  {
+    "courseCode": "GGS 325",
+    "title": "Violence in a Gendered World",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150284"
+  },
+  {
+    "courseCode": "GGS 330",
+    "title": "Global Women's Voices",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150257"
+  },
+  {
+    "courseCode": "GGS 334",
+    "title": "Gender and Sexuality in the Middles East and North Africa",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150287"
+  },
+  {
+    "courseCode": "GGS 347",
+    "title": "Gender and Sexuality in Latin America",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150288"
+  },
+  {
+    "courseCode": "GGS 360",
+    "title": "Women's Health: Problems and Practices",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150289"
+  },
+  {
+    "courseCode": "GGS 379",
+    "title": "Sex, Gender, and Pop Culture",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150250"
+  },
+  {
+    "courseCode": "GR 101",
+    "title": "Ancient Greek Language and Culture I",
+    "credits": 5,
+    "catalogCredits": "5",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150343"
+  },
+  {
+    "courseCode": "GR 201",
+    "title": "Ancient Greek Language and Culture II",
+    "credits": 5,
+    "catalogCredits": "5",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150346"
+  },
+  {
+    "courseCode": "GRE 111",
+    "title": "Elementary Modern Greek 1st Semester",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157608"
+  },
+  {
+    "courseCode": "GRE 112",
+    "title": "Elementary Modern Greek 2nd Semester",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157609"
+  },
+  {
+    "courseCode": "GRE 113",
+    "title": "Elementary Modern Greek 3rd Semester",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157625"
+  },
+  {
+    "courseCode": "HEB 101",
+    "title": "Elementary Hebrew",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150366"
+  },
+  {
+    "courseCode": "HEB 102",
+    "title": "Elementary Modern Hebrew 2",
+    "credits": 5,
+    "catalogCredits": "5",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150367"
+  },
+  {
+    "courseCode": "HEB 201",
+    "title": "Intermediate Hebrew 1",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150368"
+  },
+  {
+    "courseCode": "HEB 202",
+    "title": "Intermediate Hebrew 2",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150369"
+  },
+  {
+    "courseCode": "HIN 101",
+    "title": "Intensive First Year Hindi-Urdu",
+    "credits": 5,
+    "catalogCredits": "5",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150375"
+  },
+  {
+    "courseCode": "HIN 102",
+    "title": "Intensive First Year Hindi-Urdu",
+    "credits": 5,
+    "catalogCredits": "5",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150376"
+  },
+  {
+    "courseCode": "HIS 141",
+    "title": "World History to 1500",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150417"
+  },
+  {
+    "courseCode": "HIS 142",
+    "title": "World History since 1500",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150404"
+  },
+  {
+    "courseCode": "HIS 143",
+    "title": "Global Inequality and Power",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150401"
+  },
+  {
+    "courseCode": "HIS 144",
+    "title": "Introduction to Health, Medicine, and Society",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150402"
+  },
+  {
+    "courseCode": "HIS 161",
+    "title": "United States History I",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150397"
+  },
+  {
+    "courseCode": "HIS 162",
+    "title": "United States History II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150387"
+  },
+  {
+    "courseCode": "HIS 181",
+    "title": "Asian Civilization 1",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150414"
+  },
+  {
+    "courseCode": "HIS 182",
+    "title": "Asian Civilization II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150408"
+  },
+  {
+    "courseCode": "HIS 205",
+    "title": "History of the Middle East",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157568"
+  },
+  {
+    "courseCode": "HIS 209",
+    "title": "The American Civil War",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150388"
+  },
+  {
+    "courseCode": "HIS 216",
+    "title": "Crime and Punishment",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150390"
+  },
+  {
+    "courseCode": "HIS 235",
+    "title": "Latinx History, 1500 to Present",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152764"
+  },
+  {
+    "courseCode": "HIS 240",
+    "title": "Alcohol and Other Drugs in American History",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150405"
+  },
+  {
+    "courseCode": "HIS 243",
+    "title": "A History of Eugenics",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150410"
+  },
+  {
+    "courseCode": "HIS 244",
+    "title": "American Business History",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150413"
+  },
+  {
+    "courseCode": "HIS 273",
+    "title": "The Art and Practice of Fashion",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150406"
+  },
+  {
+    "courseCode": "HIS 293",
+    "title": "The Second World War",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150416"
+  },
+  {
+    "courseCode": "HIS 307",
+    "title": "History of Paris",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150448"
+  },
+  {
+    "courseCode": "HIS 312",
+    "title": "Politics of Film and Literature in Contemporary Iran",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152765"
+  },
+  {
+    "courseCode": "HIS 314",
+    "title": "Modern Africa: Globalization and Imperialism Since 1800",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150522"
+  },
+  {
+    "courseCode": "HIS 322",
+    "title": "Latin America: Culture and History",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150458"
+  },
+  {
+    "courseCode": "HIS 328",
+    "title": "History of Brazil",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150433"
+  },
+  {
+    "courseCode": "HIS 345",
+    "title": "US Disability History",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150528"
+  },
+  {
+    "courseCode": "HIS 391",
+    "title": "China and the World",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150496"
+  },
+  {
+    "courseCode": "IDS 101",
+    "title": "Introduction to Indigenous Studies",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150567"
+  },
+  {
+    "courseCode": "IDS 103",
+    "title": "Introduction to Haudenosaunee Languages and Culture",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150568"
+  },
+  {
+    "courseCode": "IDS 104",
+    "title": "Introduction to Land-Based Learning",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150569"
+  },
+  {
+    "courseCode": "IDS 105",
+    "title": "Intro to Land Based Learning II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152738"
+  },
+  {
+    "courseCode": "IDS 204",
+    "title": "Indigenous Environmental Justice",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150571"
+  },
+  {
+    "courseCode": "IDS 206",
+    "title": "Indigenous Women: History and Theory",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150572"
+  },
+  {
+    "courseCode": "IDS 207",
+    "title": "Indigenous Resistance and Resurgence",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150573"
+  },
+  {
+    "courseCode": "IDS 231",
+    "title": "Early Indigenous History of 1871",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150575"
+  },
+  {
+    "courseCode": "IDS 232",
+    "title": "Indigenous History since 1872",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150576"
+  },
+  {
+    "courseCode": "IDS 270",
+    "title": "Indigenous Film Studies",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152641"
+  },
+  {
+    "courseCode": "IDS 272",
+    "title": "Indigenous Literature",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150566"
+  },
+  {
+    "courseCode": "IDS 301",
+    "title": "Introduction to Contemporary and Critical Indigenous Studies",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150570"
+  },
+  {
+    "courseCode": "IDS 302",
+    "title": "Indigenous Media",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152697"
+  },
+  {
+    "courseCode": "IDS 304",
+    "title": "Indigenous Climate Justice",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152698"
+  },
+  {
+    "courseCode": "IDS 306",
+    "title": "Indigenous Feminisms",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150580"
+  },
+  {
+    "courseCode": "IDS 312",
+    "title": "Haudenosaunee Peoples in Contemporary Times",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150587"
+  },
+  {
+    "courseCode": "IDS 324",
+    "title": "Introduction to Indigenous Science",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157557"
+  },
+  {
+    "courseCode": "IDS 330",
+    "title": "Afro-Indigeneity: Black Natives, Anti-Blackness, and Decolonization",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152699"
+  },
+  {
+    "courseCode": "IDS 332",
+    "title": "Indigenous Perspectives on U.S. History",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152700"
+  },
+  {
+    "courseCode": "IDS 340",
+    "title": "Public Health and Indigenous Wellbeing",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157558"
+  },
+  {
+    "courseCode": "IDS 344",
+    "title": "Indigenous Health and the Environment",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157559"
+  },
+  {
+    "courseCode": "IE 323",
+    "title": "Human Factors in System Design",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150592"
+  },
+  {
+    "courseCode": "IE 494",
+    "title": "Capstone Industry Project",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150613"
+  },
+  {
+    "courseCode": "ITA 111",
+    "title": "Elementary Italian I",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157569"
+  },
+  {
+    "courseCode": "ITA 112",
+    "title": "Elementary Italian II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157570"
+  },
+  {
+    "courseCode": "ITA 125",
+    "title": "The Italian Tradition: Introduction to Italian Culture, or What Does It Mean to Be Italian",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=155377"
+  },
+  {
+    "courseCode": "ITA 151",
+    "title": "Intermediate Italian 1st Semester",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150623"
+  },
+  {
+    "courseCode": "ITA 201",
+    "title": "Intermediate Italian I",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157571"
+  },
+  {
+    "courseCode": "ITA 202",
+    "title": "Intermediate Italian II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157572"
+  },
+  {
+    "courseCode": "ITA 207",
+    "title": "Italian Conversation & Composition",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150625"
+  },
+  {
+    "courseCode": "ITA 221",
+    "title": "Italian Americans: Culture and Identity",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157718"
+  },
+  {
+    "courseCode": "ITA 223",
+    "title": "Goal! Soccer in Italian and Global Culture and Society",
+    "credits": 3,
+    "catalogCredits": null,
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=163095",
+    "creditSource": "User confirmed 3 credits on 2026-10-26; catalog field omitted."
+  },
+  {
+    "courseCode": "ITA 225",
+    "title": "Italy and Italian Cinema: Global Contexts, Past and Present",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157746"
+  },
+  {
+    "courseCode": "ITA 323",
+    "title": "Italian Fashion: Culture, Tradition, and Global Challenges",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157706"
+  },
+  {
+    "courseCode": "ITA 333",
+    "title": "The Genius of Leonardo Da Vinci: Science, Nature and The Arts",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157721"
+  },
+  {
+    "courseCode": "ITA 392",
+    "title": "Italian Food: Culture, Health, Sustainability, Marketing",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157705"
+  },
+  {
+    "courseCode": "ITA 405",
+    "title": "Twentieth-Century Italian Literature",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150639"
+  },
+  {
+    "courseCode": "ITA 413",
+    "title": "Italian Theatre",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150643"
+  },
+  {
+    "courseCode": "ITA 415",
+    "title": "Modern Novel From Manzoni to the Present",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150644"
+  },
+  {
+    "courseCode": "ITA 422",
+    "title": "Modern Italian Literature",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150645"
+  },
+  {
+    "courseCode": "ITA 425",
+    "title": "Italian Novella",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150647"
+  },
+  {
+    "courseCode": "JDS 103",
+    "title": "Introduction to Judaism",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150680"
+  },
+  {
+    "courseCode": "JDS 202",
+    "title": "Religion, Race, and Nation",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152756"
+  },
+  {
+    "courseCode": "JDS 216",
+    "title": "The Origin of Ethics and Politics",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150676"
+  },
+  {
+    "courseCode": "JDS 240",
+    "title": "Scripture and Interpretation",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157591"
+  },
+  {
+    "courseCode": "JDS 250",
+    "title": "Introduction to Biblical Hebrew",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150667"
+  },
+  {
+    "courseCode": "JDS 267",
+    "title": "Ancient Western Wisdom",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150670"
+  },
+  {
+    "courseCode": "JDS 275",
+    "title": "History of Antisemitism: From Antiquity to the Present",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150685"
+  },
+  {
+    "courseCode": "JDS 284",
+    "title": "Justice in Bibles, Law, and Philosophy",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150681"
+  },
+  {
+    "courseCode": "JDS 295",
+    "title": "Ecocriticism, Sustainability, and Jewish Environmental Ethics",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150684"
+  },
+  {
+    "courseCode": "JDS 302",
+    "title": "Biblical Hebrew II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152767"
+  },
+  {
+    "courseCode": "JDS 389",
+    "title": "The American Jewish Experience: History, Social Justice, and the Counter Culture",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150689"
+  },
+  {
+    "courseCode": "JPN 101",
+    "title": "First-Year Japanese",
+    "credits": 5,
+    "catalogCredits": "5",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150718"
+  },
+  {
+    "courseCode": "JPN 102",
+    "title": "First-Year Japanese",
+    "credits": 5,
+    "catalogCredits": "5",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150715"
+  },
+  {
+    "courseCode": "JPN 201",
+    "title": "Second-Year Japanese",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150719"
+  },
+  {
+    "courseCode": "JPN 202",
+    "title": "Second-Year Japanese",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150716"
+  },
+  {
+    "courseCode": "JPN 301",
+    "title": "Third-Year Japanese",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150722"
+  },
+  {
+    "courseCode": "JPN 302",
+    "title": "Third-Year Japanese",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150723"
+  },
+  {
+    "courseCode": "JPN 321",
+    "title": "Food Culture in Japan",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152730"
+  },
+  {
+    "courseCode": "KOR 101",
+    "title": "First-Year Korean",
+    "credits": 5,
+    "catalogCredits": "5",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150734"
+  },
+  {
+    "courseCode": "KOR 102",
+    "title": "First-Year Korean",
+    "credits": 5,
+    "catalogCredits": "5",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150735"
+  },
+  {
+    "courseCode": "KOR 201",
+    "title": "Second-Year Korean",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150737"
+  },
+  {
+    "courseCode": "KOR 202",
+    "title": "Second-Year Korean",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150738"
+  },
+  {
+    "courseCode": "KOR 301",
+    "title": "Third-Year Korean",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150742"
+  },
+  {
+    "courseCode": "KOR 302",
+    "title": "Third-Year Korean",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150743"
+  },
+  {
+    "courseCode": "LAT 101",
+    "title": "Latin Language and Culture I",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150780"
+  },
+  {
+    "courseCode": "LAT 201",
+    "title": "Latin Language and Culture II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150783"
+  },
+  {
+    "courseCode": "LAT 301",
+    "title": "Latin Language and Culture III",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150787"
+  },
+  {
+    "courseCode": "LAT 302",
+    "title": "Latin Language and Culture IV",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150788"
+  },
+  {
+    "courseCode": "LAW 101",
+    "title": "Introduction to the American Legal System",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150796"
+  },
+  {
+    "courseCode": "LIN 106",
+    "title": "Languages of the World",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150823"
+  },
+  {
+    "courseCode": "LIN 108",
+    "title": "Roots of English",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150824"
+  },
+  {
+    "courseCode": "LIN 200",
+    "title": "Language and Diversity in the United States",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150831"
+  },
+  {
+    "courseCode": "LIN 205",
+    "title": "Introduction to Linguistic Analysis",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150825"
+  },
+  {
+    "courseCode": "LIN 207",
+    "title": "Language, Society, and the Individual",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150826"
+  },
+  {
+    "courseCode": "LIS 205",
+    "title": "Information & Society",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150871"
+  },
+  {
+    "courseCode": "MAE 434",
+    "title": "Aircraft Design",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150927"
+  },
+  {
+    "courseCode": "MAE 451",
+    "title": "Design Process and Methods",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150928"
+  },
+  {
+    "courseCode": "MAE 474",
+    "title": "Aerospace Engineering Design Project",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=155626"
+  },
+  {
+    "courseCode": "MAE 494",
+    "title": "Design Project",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150943"
+  },
+  {
+    "courseCode": "MDI 450",
+    "title": "Machine Learning in Materials Design",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150970"
+  },
+  {
+    "courseCode": "MDI 471",
+    "title": "Materials for a Regenerative Economy",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=150971"
+  },
+  {
+    "courseCode": "MGG 105",
+    "title": "First-Year Global Experience: UN Sustainable Development Goals",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157616"
+  },
+  {
+    "courseCode": "MGG 205",
+    "title": "Social Innovation & Entrepreneurial Leadership in Africa",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151032"
+  },
+  {
+    "courseCode": "MGG 301",
+    "title": "International Business in Europe",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151043"
+  },
+  {
+    "courseCode": "MGG 302",
+    "title": "Social Innovation and Entrepreneurial Leadership in Latin America and Caribbean",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151044"
+  },
+  {
+    "courseCode": "MGG 306",
+    "title": "Ghana:  Social & Intercultural Leadership in Africa",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151045"
+  },
+  {
+    "courseCode": "MGG 380",
+    "title": "International Business in Asia",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151039"
+  },
+  {
+    "courseCode": "MGO 330",
+    "title": "Entrepreneurship and Small Business",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151083"
+  },
+  {
+    "courseCode": "MIC 301",
+    "title": "Microbiology for Allied Health Professionals",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151134"
+  },
+  {
+    "courseCode": "MIC 401",
+    "title": "Biomedical Microbiology",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151137"
+  },
+  {
+    "courseCode": "MOH 101",
+    "title": "Introduction to Mohawk Language",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151159"
+  },
+  {
+    "courseCode": "MT 401",
+    "title": "Clinical Biochemistry",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151171"
+  },
+  {
+    "courseCode": "MTR 302",
+    "title": "Music Theatre History",
+    "credits": 3,
+    "catalogCredits": "3Grading Graded (GRD)Typically Offered: Every Other Fall",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151289"
+  },
+  {
+    "courseCode": "MUS 101",
+    "title": "Music in Society: Arts One",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=155899"
+  },
+  {
+    "courseCode": "MUS 104",
+    "title": "Introduction to Music Theory and Musicianship",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151321"
+  },
+  {
+    "courseCode": "MUS 110",
+    "title": "Jazz in American Life",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151303"
+  },
+  {
+    "courseCode": "MUS 113",
+    "title": "Music in Society: Music and Gender",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151323"
+  },
+  {
+    "courseCode": "MUS 114",
+    "title": "Genres of Music",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151306"
+  },
+  {
+    "courseCode": "MUS 115",
+    "title": "Understanding Music: A Global Opportunity",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151307"
+  },
+  {
+    "courseCode": "MUS 118",
+    "title": "The Beatles, Race, and Gender in 1960's Popular Music",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151310"
+  },
+  {
+    "courseCode": "MUS 204",
+    "title": "Music and Money",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151327"
+  },
+  {
+    "courseCode": "MUS 206",
+    "title": "Music in Entertainment Media",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151317"
+  },
+  {
+    "courseCode": "MUS 210",
+    "title": "Hip Hop, Rap, and the Sounds of Identity",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157723"
+  },
+  {
+    "courseCode": "MUS 301",
+    "title": "Sound Recording and Production 1",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151366"
+  },
+  {
+    "courseCode": "MUS 302",
+    "title": "Sound Recording and Production 2",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151375"
+  },
+  {
+    "courseCode": "MUS 364",
+    "title": "World Music",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151373"
+  },
+  {
+    "courseCode": "MUS 365",
+    "title": "Rock Music",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151400"
+  },
+  {
+    "courseCode": "NBC 410",
+    "title": "Public Health Nursing for Population Health",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151416"
+  },
+  {
+    "courseCode": "NMD 340",
+    "title": "Patient Care and Management in NMT",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151430"
+  },
+  {
+    "courseCode": "NSG 250",
+    "title": "Human Growth and Development",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151462"
+  },
+  {
+    "courseCode": "NSG 314",
+    "title": "Application of Healthcare Informatics to Promote Health, Quality and Safety",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151492"
+  },
+  {
+    "courseCode": "NSG 393",
+    "title": "Informatics and the Health Care Environment",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151482"
+  },
+  {
+    "courseCode": "NTR 402",
+    "title": "Nutrition in the Life Cycle",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151524"
+  },
+  {
+    "courseCode": "OPR 400",
+    "title": "Study Abroad - No UB Area",
+    "credits": 0,
+    "catalogCredits": "0-18",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151576"
+  },
+  {
+    "courseCode": "OPR 401",
+    "title": "Study Abroad - Arts",
+    "credits": 0,
+    "catalogCredits": "0-3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151577"
+  },
+  {
+    "courseCode": "OPR 402",
+    "title": "Study Abroad - Languages",
+    "credits": 0,
+    "catalogCredits": "0-3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151578"
+  },
+  {
+    "courseCode": "OPR 404",
+    "title": "Study Abroad - Humanities",
+    "credits": 0,
+    "catalogCredits": "0-3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151580"
+  },
+  {
+    "courseCode": "OPR 405",
+    "title": "Study Abroad - Social Sciences",
+    "credits": 0,
+    "catalogCredits": "0-3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151581"
+  },
+  {
+    "courseCode": "OPR 406",
+    "title": "Study Abroad - World History and Global Awareness",
+    "credits": 0,
+    "catalogCredits": "0-3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157741"
+  },
+  {
+    "courseCode": "PGY 300",
+    "title": "Human Physiology",
+    "credits": 4,
+    "catalogCredits": "4",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151653"
+  },
+  {
+    "courseCode": "PGY 451",
+    "title": "Human Physiology I",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151648"
+  },
+  {
+    "courseCode": "PHI 101",
+    "title": "Introduction to Philosophy",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151701"
+  },
+  {
+    "courseCode": "PHI 103",
+    "title": "Introducing Philosophy, Politics & Economics (PPE): Ideas That Shape Your World",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152775"
+  },
+  {
+    "courseCode": "PHI 104",
+    "title": "Introduction to Political Philosophy",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157734"
+  },
+  {
+    "courseCode": "PHI 105",
+    "title": "Contemporary Moral Problems",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151696"
+  },
+  {
+    "courseCode": "PHI 107",
+    "title": "Ethics",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151689"
+  },
+  {
+    "courseCode": "PHI 115",
+    "title": "Critical Thinking",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151694"
+  },
+  {
+    "courseCode": "PHI 162",
+    "title": "Law, Morality, Authority",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151683"
+  },
+  {
+    "courseCode": "PHI 217",
+    "title": "Leadership Ethics",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151703"
+  },
+  {
+    "courseCode": "PHI 234",
+    "title": "Environmental Ethics",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151686"
+  },
+  {
+    "courseCode": "PHI 237",
+    "title": "Medical Ethics: Social & Ethical Values in Medicine",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151700"
+  },
+  {
+    "courseCode": "PHI 250",
+    "title": "The Meaning of Life",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151709"
+  },
+  {
+    "courseCode": "PHI 323",
+    "title": "Decision Theory",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151744"
+  },
+  {
+    "courseCode": "PHI 324",
+    "title": "Philosophy of Biology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152777"
+  },
+  {
+    "courseCode": "PHI 333",
+    "title": "Epistemology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151722"
+  },
+  {
+    "courseCode": "PHI 340",
+    "title": "Local Justice",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157732"
+  },
+  {
+    "courseCode": "PHI 341",
+    "title": "Social Philosophy",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151725"
+  },
+  {
+    "courseCode": "PHI 342",
+    "title": "Political Philosophy",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151726"
+  },
+  {
+    "courseCode": "PHI 343",
+    "title": "Global Justice",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151740"
+  },
+  {
+    "courseCode": "PHI 345",
+    "title": "Aesthetics and the Philosophy of Art",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151727"
+  },
+  {
+    "courseCode": "PHI 353",
+    "title": "Negotiation & Conflict Resolution",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151741"
+  },
+  {
+    "courseCode": "PHI 360",
+    "title": "Ancient Philosophy",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151731"
+  },
+  {
+    "courseCode": "PHI 370",
+    "title": "Early Modern Philosophy",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151734"
+  },
+  {
+    "courseCode": "PHI 372",
+    "title": "Early Modern Moral and Political Philosophy",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152763"
+  },
+  {
+    "courseCode": "PHI 376",
+    "title": "Buddhist Philosophy",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151738"
+  },
+  {
+    "courseCode": "PHI 380",
+    "title": "Nineteenth Century Enlightenment from Kant to Freud",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151733"
+  },
+  {
+    "courseCode": "POL 101",
+    "title": "Elementary Polish 1st Semester",
+    "credits": 5,
+    "catalogCredits": "5",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151813"
+  },
+  {
+    "courseCode": "POL 102",
+    "title": "Elementary Polish 2nd Semester",
+    "credits": 5,
+    "catalogCredits": "5",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151814"
+  },
+  {
+    "courseCode": "POL 111",
+    "title": "Elementary Polish 1st Semester",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157614"
+  },
+  {
+    "courseCode": "POR 101",
+    "title": "Elementary Portuguese 1st Semester",
+    "credits": 5,
+    "catalogCredits": "5",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151826"
+  },
+  {
+    "courseCode": "POR 102",
+    "title": "Elementary Portuguese 2nd Semester",
+    "credits": 5,
+    "catalogCredits": "5",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151827"
+  },
+  {
+    "courseCode": "PSC 101",
+    "title": "Introduction to American Politics",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151839"
+  },
+  {
+    "courseCode": "PSC 102",
+    "title": "Introduction to International Politics",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151842"
+  },
+  {
+    "courseCode": "PSC 103",
+    "title": "Introduction to Comparative Politics",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151830"
+  },
+  {
+    "courseCode": "PSC 105",
+    "title": "Introduction to Legal Systems",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=156584"
+  },
+  {
+    "courseCode": "PSC 215",
+    "title": "Law and the Political Process",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151837"
+  },
+  {
+    "courseCode": "PSC 225",
+    "title": "Equality and Justice in the United States",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151832"
+  },
+  {
+    "courseCode": "PSC 293",
+    "title": "Race and the Law",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151834"
+  },
+  {
+    "courseCode": "PSC 301",
+    "title": "Cases in Civil Liberties",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151877"
+  },
+  {
+    "courseCode": "PSC 302",
+    "title": "Protecting Civil Liberties",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151900"
+  },
+  {
+    "courseCode": "PSC 303",
+    "title": "Constitutional Law",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151892"
+  },
+  {
+    "courseCode": "PSC 317",
+    "title": "Environmental Politics",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151882"
+  },
+  {
+    "courseCode": "PSC 319",
+    "title": "Media in American Politics",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151859"
+  },
+  {
+    "courseCode": "PSC 321",
+    "title": "Criminal Process I: The Investigation",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151903"
+  },
+  {
+    "courseCode": "PSC 322",
+    "title": "Criminal Process II: Bail to Jail",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151906"
+  },
+  {
+    "courseCode": "PSC 324",
+    "title": "Politics and Technology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151889"
+  },
+  {
+    "courseCode": "PSC 326",
+    "title": "War and International Security",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151860"
+  },
+  {
+    "courseCode": "PSC 328",
+    "title": "International Political Economy",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151861"
+  },
+  {
+    "courseCode": "PSC 330",
+    "title": "International Relations Problems",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151862"
+  },
+  {
+    "courseCode": "PSC 332",
+    "title": "International Organizations",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151884"
+  },
+  {
+    "courseCode": "PSC 335",
+    "title": "American Foreign Policy",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151863"
+  },
+  {
+    "courseCode": "PSC 337",
+    "title": "Human Trafficking",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=156649"
+  },
+  {
+    "courseCode": "PSC 338",
+    "title": "Comparative Foreign Policy",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151891"
+  },
+  {
+    "courseCode": "PSC 343",
+    "title": "The Politics of Civil War",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151878"
+  },
+  {
+    "courseCode": "PSC 347",
+    "title": "The Logic of Political Violence",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151893"
+  },
+  {
+    "courseCode": "PSC 348",
+    "title": "Trade Wars and International Trade Law",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151887"
+  },
+  {
+    "courseCode": "PSC 349",
+    "title": "Revolution and Culture in Paris",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152638"
+  },
+  {
+    "courseCode": "PSC 350",
+    "title": "Human Rights",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151873"
+  },
+  {
+    "courseCode": "PSC 354",
+    "title": "Capitalism and Democracy",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157575"
+  },
+  {
+    "courseCode": "PSC 359",
+    "title": "Comparative Public Policy",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157577"
+  },
+  {
+    "courseCode": "PSC 362",
+    "title": "Native American Law and Politics",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151907"
+  },
+  {
+    "courseCode": "PSC 373",
+    "title": "International Futures",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151898"
+  },
+  {
+    "courseCode": "PSC 385",
+    "title": "Domination to Democracy: Czechia",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=156662"
+  },
+  {
+    "courseCode": "PSC 393",
+    "title": "Game Theory and Politics",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151846"
+  },
+  {
+    "courseCode": "PSY 101",
+    "title": "Introductory Psychology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151913"
+  },
+  {
+    "courseCode": "PSY 121",
+    "title": "Introduction to Substance Use and Abuse",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151916"
+  },
+  {
+    "courseCode": "PSY 311",
+    "title": "Psychology of Gender",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=156771"
+  },
+  {
+    "courseCode": "PSY 323",
+    "title": "Community Psychology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152683"
+  },
+  {
+    "courseCode": "PSY 325",
+    "title": "Health Psychology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151984"
+  },
+  {
+    "courseCode": "PSY 333",
+    "title": "Industrial/Organizational Psychology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151987"
+  },
+  {
+    "courseCode": "PSY 334",
+    "title": "Psychology and Law",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151953"
+  },
+  {
+    "courseCode": "PSY 347",
+    "title": "Psychology of Learning",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=151997"
+  },
+  {
+    "courseCode": "PUB 101",
+    "title": "Introduction to Public Health",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152017"
+  },
+  {
+    "courseCode": "PUB 340",
+    "title": "Introduction to Epidemiology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152038"
+  },
+  {
+    "courseCode": "RLL 175",
+    "title": "Indigenous Cultures of Latin America Through the Lens of Theatre",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152101"
+  },
+  {
+    "courseCode": "RLL 201",
+    "title": "Creoles, Pidgins and Mixed Languages and Cultures",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152102"
+  },
+  {
+    "courseCode": "RSP 313",
+    "title": "World Religions",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152109"
+  },
+  {
+    "courseCode": "RUS 111",
+    "title": "First-Year Russian 1st Semester",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157607"
+  },
+  {
+    "courseCode": "RUS 112",
+    "title": "First-Year Russian 2nd Semester",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157611"
+  },
+  {
+    "courseCode": "RUS 223",
+    "title": "Intermediate Russian 1st Semester",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152114"
+  },
+  {
+    "courseCode": "RUS 250",
+    "title": "Soviet Cinema through a Sensory Approach",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152709"
+  },
+  {
+    "courseCode": "SCN 101",
+    "title": "Introduction to Seneca Language",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152124"
+  },
+  {
+    "courseCode": "SOC 101",
+    "title": "Introduction to Sociology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152128"
+  },
+  {
+    "courseCode": "SOC 204",
+    "title": "Social Justice",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152141"
+  },
+  {
+    "courseCode": "SOC 206",
+    "title": "Social Problems",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152130"
+  },
+  {
+    "courseCode": "SOC 211",
+    "title": "Sociology of Diversity",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152127"
+  },
+  {
+    "courseCode": "SOC 229",
+    "title": "Population Problems",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152140"
+  },
+  {
+    "courseCode": "SOC 239",
+    "title": "Sociology of Happiness",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152135"
+  },
+  {
+    "courseCode": "SOC 304",
+    "title": "Sociology of Aging",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152205"
+  },
+  {
+    "courseCode": "SOC 309",
+    "title": "Social Change",
+    "credits": 3,
+    "catalogCredits": "3Grading Graded (GRD)Typically Offered: Fall",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152158"
+  },
+  {
+    "courseCode": "SOC 315",
+    "title": "Sociology of City Life",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152176"
+  },
+  {
+    "courseCode": "SOC 322",
+    "title": "Medical Sociology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152152"
+  },
+  {
+    "courseCode": "SOC 330",
+    "title": "Sociology Through Film",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152180"
+  },
+  {
+    "courseCode": "SOC 331",
+    "title": "Wealth and Poverty",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152172"
+  },
+  {
+    "courseCode": "SOC 341",
+    "title": "Environment & Society",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152163"
+  },
+  {
+    "courseCode": "SOC 348",
+    "title": "Urban Sociology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152143"
+  },
+  {
+    "courseCode": "SOC 358",
+    "title": "Sociology of Food",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152181"
+  },
+  {
+    "courseCode": "SOC 387",
+    "title": "Sociology of Race & Racism",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152154"
+  },
+  {
+    "courseCode": "SOC 395",
+    "title": "Urban Schools and Communities",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152333"
+  },
+  {
+    "courseCode": "SOC 467",
+    "title": "Sociology and Social Policy",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152168"
+  },
+  {
+    "courseCode": "SOC 477",
+    "title": "Sociology of Health Care",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152190"
+  },
+  {
+    "courseCode": "SPA 111",
+    "title": "Elementary Spanish I",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157579"
+  },
+  {
+    "courseCode": "SPA 112",
+    "title": "Elementary Spanish II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157580"
+  },
+  {
+    "courseCode": "SPA 151",
+    "title": "Intermediate Spanish 1st Semester",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152219"
+  },
+  {
+    "courseCode": "SPA 171",
+    "title": "Elementary Spanish for Heritage Speakers I",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152221"
+  },
+  {
+    "courseCode": "SPA 172",
+    "title": "Elementary Spanish for Heritage Speakers II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152222"
+  },
+  {
+    "courseCode": "SPA 201",
+    "title": "Intermediate Spanish I",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157581"
+  },
+  {
+    "courseCode": "SPA 202",
+    "title": "Intermediate Spanish II",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157582"
+  },
+  {
+    "courseCode": "SPA 207",
+    "title": "Spanish Conversation and Language Workshop",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152223"
+  },
+  {
+    "courseCode": "SPA 208",
+    "title": "Spanish Composition and Language Workshop",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152224"
+  },
+  {
+    "courseCode": "SPA 210",
+    "title": "How to Read a Spanish Text",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152225"
+  },
+  {
+    "courseCode": "SPA 215",
+    "title": "Intermediate Review of Spanish Grammar",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152226"
+  },
+  {
+    "courseCode": "SPA 216",
+    "title": "Hispanic Civilization",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152227"
+  },
+  {
+    "courseCode": "SPA 225",
+    "title": "Spanish Language Through Theatre",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152214"
+  },
+  {
+    "courseCode": "SPA 241",
+    "title": "Spanish for Bilinguals",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152215"
+  },
+  {
+    "courseCode": "SPA 301",
+    "title": "Survey of Spanish Literature: Middle Ages to Seventeenth Century",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152254"
+  },
+  {
+    "courseCode": "SPA 302",
+    "title": "Survey of Spanish Literature: Eighteenth Century to Present",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152255"
+  },
+  {
+    "courseCode": "SPA 304",
+    "title": "Early Spanish American Literature",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152257"
+  },
+  {
+    "courseCode": "SPA 311",
+    "title": "Survey of Spanish American Literature",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152260"
+  },
+  {
+    "courseCode": "SPA 313",
+    "title": "Advanced Grammar",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152261"
+  },
+  {
+    "courseCode": "SPA 327",
+    "title": "Spanish Culture and Civilization",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152235"
+  },
+  {
+    "courseCode": "SPA 328",
+    "title": "Spanish American Culture and Civilization",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152236"
+  },
+  {
+    "courseCode": "SPA 350",
+    "title": "Topics in Spanish American Short Story",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152272"
+  },
+  {
+    "courseCode": "SPA 407",
+    "title": "Contemporary Literature of Spain",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152240"
+  },
+  {
+    "courseCode": "SPA 413",
+    "title": "Spanish Translation",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152245"
+  },
+  {
+    "courseCode": "SPA 416",
+    "title": "Spanish American Theatre",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152247"
+  },
+  {
+    "courseCode": "SPA 421",
+    "title": "Introduction to Spanish Linguistics",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152248"
+  },
+  {
+    "courseCode": "SPA 435",
+    "title": "Latin American Film",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152263"
+  },
+  {
+    "courseCode": "SSC 103",
+    "title": "Introduction to Health and Human Services",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152293"
+  },
+  {
+    "courseCode": "SSC 235",
+    "title": "Introduction to Nonprofit Organizations",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152300"
+  },
+  {
+    "courseCode": "SSC 363",
+    "title": "Aging, Death, and Dying: A Lifespan Perspective",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152315"
+  },
+  {
+    "courseCode": "SW 111",
+    "title": "Media Advocacy and the UN Sustainable Development Goals: Living and Leading in a Global World",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152695"
+  },
+  {
+    "courseCode": "SW 112",
+    "title": "Children's Rights Are Human Rights: Centering Children In the UN Sustainable Development Goals",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157615"
+  },
+  {
+    "courseCode": "SW 130",
+    "title": "Black Lives Matter: Building Racial Justice and Solidarity",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152426"
+  },
+  {
+    "courseCode": "SW 140",
+    "title": "Power to the People: Introduction to Organizing & Advocacy Strategies",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152424"
+  },
+  {
+    "courseCode": "SW 150",
+    "title": "Social Media in Social Change",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152423"
+  },
+  {
+    "courseCode": "SW 220",
+    "title": "Introduction to Community Organizing and Development",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152419"
+  },
+  {
+    "courseCode": "SW 325",
+    "title": "Perspectives on Child Maltreatment and Advocacy",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152420"
+  },
+  {
+    "courseCode": "SW 345",
+    "title": "Global Child Advocacy Issues",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152422"
+  },
+  {
+    "courseCode": "SW 350",
+    "title": "Restorative Justice",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157585"
+  },
+  {
+    "courseCode": "SW 360",
+    "title": "Mass Incarceration and Direct Practice",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157586"
+  },
+  {
+    "courseCode": "TH 101",
+    "title": "Introduction to Theatre",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152436"
+  },
+  {
+    "courseCode": "TH 102",
+    "title": "American Popular Entertainments",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157587"
+  },
+  {
+    "courseCode": "TH 106",
+    "title": "Introduction to Entertainment Technology",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152437"
+  },
+  {
+    "courseCode": "TH 220",
+    "title": "Performing in America: Race, Gender, Class and American Identities on Stage",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152453"
+  },
+  {
+    "courseCode": "TH 240",
+    "title": "Introduction to Stage Combat",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152461"
+  },
+  {
+    "courseCode": "TH 301",
+    "title": "World Theatre Before 1700",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152493"
+  },
+  {
+    "courseCode": "TH 325",
+    "title": "Performance and the Critic",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152499"
+  },
+  {
+    "courseCode": "TH 327",
+    "title": "Seriously Funny: Comedy in Text and Performance",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=157749"
+  },
+  {
+    "courseCode": "TH 390",
+    "title": "Icons of Style",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152470"
+  },
+  {
+    "courseCode": "TH 481",
+    "title": "Irish Dramatists",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152489"
+  },
+  {
+    "courseCode": "TUS 101",
+    "title": "Introduction to Tuscarora Language",
+    "credits": 3,
+    "catalogCredits": "3",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152589"
+  },
+  {
+    "courseCode": "UBC 400",
+    "title": "Global Pathway Course - No UB Area",
+    "credits": 0,
+    "catalogCredits": "0",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152594"
+  },
+  {
+    "courseCode": "UBC 401",
+    "title": "Global Pathway Course - Arts",
+    "credits": 0,
+    "catalogCredits": "0",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152592"
+  },
+  {
+    "courseCode": "UBC 402",
+    "title": "Global Pathway Course - Languages",
+    "credits": 0,
+    "catalogCredits": "0",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152596"
+  },
+  {
+    "courseCode": "UBC 403",
+    "title": "Global Pathway Course - Civilization and History",
+    "credits": 0,
+    "catalogCredits": "0",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152590"
+  },
+  {
+    "courseCode": "UBC 404",
+    "title": "Global Pathway Course - Humanities",
+    "credits": 0,
+    "catalogCredits": "0",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152591"
+  },
+  {
+    "courseCode": "UBC 405",
+    "title": "Global Pathway Course - Social Sciences",
+    "credits": 0,
+    "catalogCredits": "0",
+    "sourceUrl": "https://catalogs.buffalo.edu/preview_course_nopop.php?catoid=21&coid=152593"
+  }
+]
