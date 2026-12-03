@@ -1,0 +1,718 @@
+/* Layout, navigation, cards and button colors come from Manage Courses. */
+.degree-page:has(.program-builder) {
+  width: min(2400px, 100% - 32px);
+}
+.degree-heading {
+  align-items: flex-start;
+}
+.degree-heading h1 {
+  overflow-wrap: anywhere;
+}
+.degree-card p {
+  color: #5b6577;
+  line-height: 1.6;
+}
+.degree-draft-note {
+  background: #edf2f7;
+  border: 1px solid #ced8e3;
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin-bottom: 24px;
+  line-height: 1.5;
+  color: #435266;
+}
+.degree-card {
+  padding: 32px;
+  margin-bottom: 24px;
+}
+.degree-card h2 {
+  font-size: 22px;
+  margin-bottom: 16px;
+  overflow-wrap: anywhere;
+}
+.degree-card p {
+  margin-bottom: 20px;
+}
+.degree-fields {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr;
+  gap: 20px;
+}
+.degree-fields label,
+.degree-course-picker label {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: bold;
+}
+.degree-fields label > span {
+  display: none;
+}
+.degree-fields input,
+.degree-fields select,
+.degree-course-picker select {
+  width: 100%;
+  min-width: 0;
+  min-height: 54px;
+  padding: 14px 16px;
+  font-size: 16px;
+  border: 1px solid #c7c9d1;
+  background: #e5e6ea;
+  color: #111827;
+  border-radius: 10px;
+  font: inherit;
+  font-weight: normal;
+}
+.degree-fields [aria-invalid="true"] {
+  border-color: #b42318;
+}
+.degree-fields small {
+  color: #b42318;
+  font-weight: normal;
+}
+.degree-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 32px;
+}
+.degree-primary,
+.degree-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  padding: 12px 20px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+}
+.degree-primary {
+  min-height: 54px;
+  height: auto;
+  font-size: 17px;
+  border: none;
+}
+.degree-secondary {
+  background: white;
+  color: #344054;
+  border: 1px solid #cfd6df;
+}
+.degree-secondary.course-cancel {
+  background: #ffc72c;
+  border: none;
+  color: #111827;
+}
+.degree-secondary.course-cancel:hover {
+  background: #f2b600;
+}
+.degree-course-description {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.degree-page :focus-visible {
+  outline: 3px solid #3579bd;
+  outline-offset: 3px;
+}
+.degree-badge {
+  display: inline-block;
+  color: #435266;
+  background: #edf2f7;
+  border-radius: 20px;
+  padding: 5px 12px;
+  font-size: 12px;
+  margin-bottom: 16px;
+}
+.degree-course-picker {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  margin: 24px 0;
+}
+.degree-course-picker label {
+  flex: 1;
+  min-width: 0;
+}
+.degree-course-list {
+  list-style: none;
+}
+.degree-course-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid #e5e7eb;
+  padding: 18px 0;
+}
+.degree-course-list li div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.degree-course-list span {
+  color: #5b6577;
+  font-size: 14px;
+}
+.degree-notice {
+  padding: 16px;
+  border: 1px solid #ced8e3;
+  background: white;
+  border-radius: 10px;
+}
+@media (max-width: 760px) {
+  .degree-page {
+    padding: 28px 18px 48px;
+  }
+  .degree-heading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .degree-heading h1 {
+    font-size: 32px;
+  }
+  .degree-card {
+    padding: 24px 18px;
+  }
+  .degree-fields {
+    grid-template-columns: 1fr;
+  }
+  .degree-course-picker {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .degree-actions > * {
+    flex: 1;
+  }
+}
+
+.degree-form-fields {
+  border: 0;
+  min-width: 0;
+}
+
+.degree-back {
+  margin-bottom: 24px;
+  min-height: 44px;
+}
+.degree-submit-actions {
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+.builder-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+.builder-total {
+  white-space: nowrap;
+  padding: 12px;
+  background: #eef4ff;
+  border-radius: 8px;
+  color: #164d8d;
+}
+.builder-years {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+.builder-year {
+  min-width: 0;
+  background: #f8fafc;
+  border: 1px solid #d3dae5;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.builder-year > h3 {
+  background: #34465e;
+  color: white;
+  margin: 0;
+  padding: 14px 12px;
+  font-size: 18px;
+}
+.builder-semesters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  height: calc(100% - 49px);
+}
+.builder-semester {
+  min-width: 0;
+  border-right: 1px solid #d3dae5;
+}
+.builder-semester:last-child {
+  border: 0;
+}
+.builder-semester header {
+  padding: 12px;
+  background: #e8edf4;
+  border-bottom: 1px solid #d3dae5;
+}
+.builder-semester h4 {
+  margin: 0 0 8px;
+}
+.builder-semester header span {
+  font-size: 13px;
+  font-weight: bold;
+}
+.builder-drop-zone {
+  padding: 8px;
+  min-height: 230px;
+}
+.builder-drop-zone > p {
+  margin: 20px 0;
+  font-size: 13px;
+  text-align: center;
+}
+.builder-drag-over {
+  background: #dcecff;
+  outline: 3px solid #3978c6;
+  outline-offset: -3px;
+}
+.builder-item {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 1px solid #b9d2e2;
+  border-radius: 8px;
+  background: #eaf4fb;
+  overflow-wrap: anywhere;
+  min-width: 0;
+  cursor: grab;
+}
+.builder-item-requirement {
+  background: #fff8df;
+  border-color: #dfce8e;
+}
+.builder-item-kind {
+  color: #475569;
+  font-size: 11px;
+}
+.builder-item > span:not(.builder-item-kind) {
+  font-size: 13px;
+}
+.requirement-details-link {
+  font: inherit;
+  font-weight: bold;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #164d8d;
+  text-align: left;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.builder-item-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.builder-item-actions button {
+  font: inherit;
+  font-size: 11px;
+  background: transparent;
+  border: 0;
+  text-decoration: underline;
+  color: #344054;
+  cursor: pointer;
+  min-height: 30px;
+  padding: 0;
+}
+.builder-library h3 {
+  margin: 24px 0 14px;
+}
+.builder-library-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 12px;
+}
+.builder-library-grid > .builder-item {
+  aspect-ratio: auto;
+  min-height: 170px;
+  padding: 16px;
+  margin: 0;
+}
+.builder-item-actions {
+  margin-top: auto;
+}
+.builder-item:active {
+  cursor: grabbing;
+}
+.builder-library-grid > .builder-item > strong {
+  font-size: 19px;
+}
+.builder-search,
+.requirement-fields > label {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 16px;
+  font-weight: bold;
+}
+.builder-search input,
+.requirement-dialog input:not([type="checkbox"]),
+.requirement-dialog textarea,
+.builder-catalog-list select {
+  padding: 12px;
+  min-width: 0;
+  max-width: 100%;
+  border: 1px solid #b7c4d3;
+  border-radius: 7px;
+  font: inherit;
+  background: white;
+  color: #111827;
+}
+.builder-status:empty {
+  display: none;
+}
+.requirement-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(820px, calc(100% - 32px));
+  max-height: 85vh;
+  padding: 28px;
+  border: 1px solid #bcc9da;
+  border-radius: 14px;
+  color: #1e293b;
+  overflow-y: auto;
+}
+.requirement-dialog::backdrop {
+  background: rgb(15 23 42 / 55%);
+}
+.requirement-dialog h3,
+.requirement-dialog h4 {
+  margin: 20px 0 12px;
+}
+.requirement-dialog p {
+  line-height: 1.6;
+  margin: 12px 0;
+}
+.requirement-dialog ul {
+  padding-left: 24px;
+  line-height: 1.8;
+}
+.requirement-fields {
+  border: 0;
+  min-width: 0;
+  padding: 0;
+}
+.requirement-course-options {
+  max-height: 310px;
+  overflow-y: auto;
+  margin: 15px 0;
+  border: 1px solid #d3dae5;
+  border-radius: 7px;
+}
+.requirement-course-options > div {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 12px;
+  border-bottom: 1px solid #e1e6ed;
+}
+.requirement-course-options span {
+  flex: 1;
+}
+.requirement-course-options label {
+  white-space: nowrap;
+}
+.requirement-dialog input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+.requirement-dialog :focus-visible {
+  outline: 3px solid #3579bd;
+  outline-offset: 3px;
+}
+@media (max-width: 1250px) {
+  .builder-years {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 650px) {
+  .builder-library-grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  }
+  .builder-library-grid > .builder-item {
+    min-height: 0;
+    padding: 12px;
+  }
+  .builder-years {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .builder-section-heading {
+    flex-direction: column;
+  }
+  .builder-catalog-list article {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .requirement-dialog {
+    padding: 18px;
+  }
+  .requirement-course-options > div {
+    flex-wrap: wrap;
+  }
+  .requirement-course-options span {
+    flex-basis: 100%;
+  }
+}
+
+/* Keep the catalog within reach while building long semester plans. */
+.builder-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(520px, 40vw, 800px);
+  gap: 20px;
+  align-items: stretch;
+  margin-bottom: 24px;
+}
+.builder-workspace > .degree-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  height: min(960px, calc(100dvh - 48px));
+  margin-bottom: 0;
+  padding: 20px;
+}
+.builder-flowsheet-scroll,
+.builder-library-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  scrollbar-gutter: stable;
+}
+.builder-flowsheet-scroll:focus-visible,
+.builder-library-scroll:focus-visible {
+  outline: 3px solid #3978c6;
+  outline-offset: 2px;
+}
+.builder-workspace .builder-years {
+  grid-template-columns: repeat(4, minmax(240px, 1fr));
+}
+.builder-workspace .builder-library .builder-section-heading {
+  flex-direction: column;
+  gap: 12px;
+}
+.builder-workspace .builder-library-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.builder-workspace .builder-library-grid > .builder-item {
+  min-height: 120px;
+  padding: 10px;
+  overflow-wrap: anywhere;
+}
+.builder-workspace .builder-search {
+  margin-bottom: 16px;
+}
+.builder-workspace .builder-status {
+  flex-shrink: 0;
+}
+@media (max-width: 950px) {
+  .builder-workspace .builder-years {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .builder-workspace {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .builder-workspace > .degree-card {
+    height: min(640px, 70dvh);
+  }
+}
+@media (max-width: 650px) {
+  .builder-workspace .builder-library-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .builder-workspace > .degree-card {
+    padding: 14px;
+  }
+  .builder-workspace .builder-years {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.flowsheet-view-toggle {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  cursor: pointer;
+  position: relative;
+}
+.flowsheet-view-toggle input {
+  position: absolute;
+  right: 0;
+  width: 48px;
+  height: 28px;
+  opacity: 0;
+  margin: 0;
+  cursor: pointer;
+}
+.flowsheet-view-track {
+  width: 48px;
+  height: 28px;
+  border-radius: 20px;
+  background: #64748b;
+  pointer-events: none;
+  padding: 3px;
+  box-sizing: border-box;
+}
+.flowsheet-view-track::after {
+  content: "";
+  display: block;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: white;
+}
+.flowsheet-view-toggle input:checked + .flowsheet-view-track {
+  background: #164d8d;
+}
+.flowsheet-view-toggle input:checked + .flowsheet-view-track::after {
+  transform: translateX(20px);
+}
+.flowsheet-view-toggle input:focus-visible + .flowsheet-view-track {
+  outline: 3px solid #3978c6;
+  outline-offset: 3px;
+}
+.builder-workspace.builder-preview {
+  grid-template-columns: minmax(0, 1fr);
+}
+.builder-preview .builder-preview-card {
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+.builder-preview-card:focus-visible {
+  outline: 3px solid #3978c6;
+  outline-offset: -3px;
+}
+.builder-preview-card:hover {
+  border-color: #3978c6;
+}
+.builder-preview-hint {
+  margin-top: auto;
+  text-decoration: underline;
+  color: #164d8d;
+}
+.preview-course-description {
+  white-space: pre-wrap;
+}
+
+/* The student preview shows the whole plan; editing keeps its scrollable panes. */
+.builder-workspace.builder-preview > .degree-card {
+  height: auto;
+}
+.builder-preview .builder-flowsheet-scroll {
+  flex: none;
+  overflow: visible;
+  scrollbar-gutter: auto;
+}
+.builder-workspace.builder-preview .builder-years {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+@media (max-width: 950px) {
+  .builder-workspace.builder-preview .builder-years {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 650px) {
+  .builder-workspace.builder-preview .builder-years {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.builder-requisite-summary {
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  border: 1px solid #b7c9df;
+  border-radius: 12px;
+  background: #f4f8ff;
+}
+.builder-requisite-summary h2 {
+  margin-top: 0;
+  font-size: 18px;
+}
+.builder-requisite-summary summary,
+.builder-requisite-details summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.builder-requisite-summary > details {
+  max-height: 320px;
+  overflow: auto;
+}
+.builder-requisite-details p {
+  white-space: pre-wrap;
+}
+.builder-item.builder-item-warning {
+  border: 2px solid #a45b00;
+  background: #fff4dc;
+}
+.builder-warning-label {
+  font-size: 12px;
+  font-weight: bold;
+  color: #7a4200;
+}
+
+/* Let library content determine card height; never spill into the next row. */
+.builder-library-grid > .builder-item {
+  height: auto;
+  overflow: hidden;
+}
+.builder-library-grid .builder-course-requisites[open] {
+  max-height: 220px;
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+
+.degree-delete {
+  margin-left: 12px;
+  border: 1px solid #b42318;
+  border-radius: 8px;
+  color: #b42318;
+  background: white;
+  padding: 10px 16px;
+  font: inherit;
+  cursor: pointer;
+}
+.degree-delete:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+/* Advisor Dashboard alignment, scoped to degree-program routes. */
+.courses-page.degree-page { width: min(1440px, 100%); margin: 0 auto; padding: 96px 6.25% 112px; color: #1b1d28; font-family: Inter, Arial, Helvetica, sans-serif; }
+.courses-page.degree-page:has(.program-builder) { width: min(1800px, 100%); }
+.degree-page .courses-heading.degree-heading { padding: 0; align-items: center; margin-bottom: 40px; }
+.degree-page .degree-heading h1 { font-size: clamp(36px, 3.6vw, 48px); line-height: 1.14; letter-spacing: -1.7px; }
+.degree-page .degree-heading p { max-width: 760px; margin-top: 16px; color: #5e6d81; font-size: 18px; line-height: 1.45; }
+.degree-page .courses-card.degree-card { border: 1px solid #dfe8f3; border-radius: 14px; background: white; box-shadow: 0 10px 28px rgb(56 77 103 / 7%); }
+.degree-page .degree-card h2 { color: #1b1d28; font-size: 25px; letter-spacing: -.6px; }
+.degree-page .degree-card p { color: #5e6d81; }
+.degree-page .program-list-actions { flex-direction: column; align-items: stretch; flex: 0 0 auto; }
+.degree-page .degree-primary, .degree-page .course-submit { min-height: 54px; padding: 12px 22px; border: 1px solid #1b1d28; border-radius: 999px; background: #1b1d28; color: white; font-size: 16px; font-weight: 700; }
+.degree-page .degree-card > .degree-primary { border-radius: 9px; margin-right: 12px; }
+.degree-page .degree-primary:hover, .degree-page .course-submit:hover { background: #303544; }
+.degree-page .degree-secondary, .degree-page .degree-secondary.course-cancel, .degree-page .program-list-actions > button { min-height: 44px; padding: 10px 17px; border: 1px solid #cfd6df; border-radius: 9px; background: white; color: #243d55; font-size: 14px; font-weight: 650; }
+.degree-page .program-list-actions > :is(a, button) { display: inline-flex; align-items: center; justify-content: center; width: 292px; min-height: 54px; border-radius: 11px; text-align: center; }
+.degree-page .degree-secondary:hover, .degree-page .degree-secondary.course-cancel:hover, .degree-page .program-list-actions > button:hover { background: #eef3f8; }
+.degree-page .degree-fields input, .degree-page .degree-fields select, .degree-page .degree-course-picker select { border-color: #c9d6e3; border-radius: 9px; background: white; color: #1b1d28; }
+.degree-page :focus-visible { outline: 3px solid #53799b; outline-offset: 3px; }
+@media (max-width: 760px) { .courses-page.degree-page { padding: 48px 6.25% 80px; } .degree-page .courses-heading.degree-heading { align-items: stretch; } .degree-page .degree-heading p { font-size: 16px; } .degree-page .program-list-actions { width: 100%; } .degree-page .program-list-actions > :is(a, button) { width: 100%; } }
+@media (max-width: 480px) { .degree-page .degree-card > .degree-primary { display: flex; width: max-content; max-width: 100%; margin-right: 0; margin-bottom: 12px; } }

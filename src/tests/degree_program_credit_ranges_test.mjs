@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {itemCreditRange,sumCreditRanges,formatCreditRange} from '../frontend/pages/degree-programs/creditRanges.js';
+const catalog=[{id:1,credits:3},{id:2,credits:4},{id:3,credits:5},{id:4,credits:.5}];
+const requirement={kind:'requirement',courseIds:[1,2,3],excludedCourseIds:[3]};
+assert.deepEqual(itemCreditRange(requirement,catalog),{min:3,max:4,variable:false});
+assert.equal(formatCreditRange(sumCreditRanges([{kind:'course',credits:11},requirement],catalog)),'14 or 15');
+assert.deepEqual(itemCreditRange({...requirement,creditMinimum:2,creditMaximum:2},catalog),{min:2,max:2});
+assert.equal(formatCreditRange(sumCreditRanges([{kind:'course',credits:3.5},{kind:'course',credits:.5}],catalog)),'4');
+assert.equal(formatCreditRange(itemCreditRange({...requirement,courseIds:[]},catalog)),'0');
+console.log('PASS: credit ranges, exclusions, explicit bounds and fractional totals');

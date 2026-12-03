@@ -1,0 +1,40 @@
+<?php
+require __DIR__.'/../backend/features/degree-programs/imported_catalog.php';
+require __DIR__.'/fixtures/imported_degree_catalog.php';
+$failed=0;
+function icCheck($condition,$name){global $failed;echo ($condition?'[PASS] ':'[FAIL] ').$name."\n";if(!$condition)$failed++;}
+function icReject($fn,$class,$name){try{$fn();icCheck(false,$name);}catch(Throwable $e){icCheck($e instanceof $class,$name);}}
+$pdo=importedCatalogFixture();$list=listImportedDegreePrograms($pdo);
+icCheck(count($list)===1&&$list[0]['name']==='Accounting BS'&&$list[0]['catalogYear']==='2026-2027','CSV program and full catalog year are loaded directly from imported rows');
+icCheck($list[0]['courseCount']===3,'named course count comes from database');
+$key=$list[0]['key'];$p=getImportedDegreeProgram($pdo,$key);
+icCheck(count($p['courses'])===3,'all supplied Accounting rows are returned');
+$byCode=array_column($p['courses'],null,'course_code');
+icCheck($byCode['ECO 181']['title']==='Introduction to Macroeconomics'&&$byCode['ECO 181']['credits']==='4','course titles and credits retain source values');
+icCheck($byCode['ECO 182']['sample_plan_year_term']==='1 Spring','sample semester retained');
+icCheck($byCode['ENG 105']['sample_plan_year_term']==='1 Fall OR 1 Spring','OR-choice semester not converted to two mandatory placements');
+icCheck($byCode['ENG 105']['requirement_rule']==='Additional degree / UB Curriculum requirement','additional curriculum rule is preserved');
+icCheck($p['programNotes']['program_admission_and_progression'][0]==='Major GPA >=2.950; UB GPA >=2.750; overall GPA >=2.000','program progression notes retained');
+icCheck($byCode['ENG 105']['prerequisites_summary']==='ENG 105 non-Z Requisite (not further explained by source)','prerequisite summary retained verbatim');
+$pdo->exec("UPDATE accounting_catalog_import_2026_2027 SET description='Changed in existing DB' WHERE course_code='ECO 181'");
+icCheck(array_column(getImportedDegreeProgram($pdo,$key)['courses'],null,'course_code')['ECO 181']['description']==='Changed in existing DB','fresh read reflects database updates without rebuild or import');
+$pdo->exec("INSERT INTO accounting_catalog_import_2026_2027 SELECT * FROM accounting_catalog_import_2026_2027 WHERE course_code='ECO 181'");
+icCheck(count(listImportedDegreePrograms($pdo))===1&&listImportedDegreePrograms($pdo)[0]['courseCount']===3&&count(getImportedDegreeProgram($pdo,$key)['courses'])===3,'identical re-imported rows do not duplicate programs or course records');
+$pdo->exec("CREATE TABLE finance_catalog_import_2026_2027 AS SELECT * FROM accounting_catalog_import_2026_2027 WHERE course_code='ECO 182';UPDATE finance_catalog_import_2026_2027 SET program='Finance BS'");
+icCheck(count(listImportedDegreePrograms($pdo))===2,'a future degree in another compatible imported table appears automatically');
+$pdo->exec("INSERT INTO accounting_catalog_import_2026_2027 SELECT * FROM finance_catalog_import_2026_2027");
+icCheck(count(listImportedDegreePrograms($pdo))===2,'same degree in multiple compatible tables appears once');
+$pdo->exec("UPDATE accounting_catalog_import_2026_2027 SET title='<img src=x onerror=alert(1)>',course_source_url='javascript:alert(1)' WHERE course_code='ENG 105'");
+$row=array_column(getImportedDegreeProgram($pdo,$key)['courses'],null,'course_code')['ENG 105'];
+icCheck($row['title']==='<img src=x onerror=alert(1)>','HTML-like source is returned as text, not interpreted');
+icCheck($row['course_source_url']==='','non-HTTPS source links are not returned as clickable links');
+$before=$pdo->query('SELECT * FROM degree_programs')->fetchAll();listImportedDegreePrograms($pdo);getImportedDegreeProgram($pdo,$key);
+icCheck($before===$pdo->query('SELECT * FROM degree_programs')->fetchAll(),'read operations never overwrite manually edited programs or program 10');
+icReject(fn()=>getImportedDegreeProgram($pdo,'bad key'),InvalidArgumentException::class,'malformed lookup key rejected');
+icReject(fn()=>getImportedDegreeProgram($pdo,importedProgramKey("Accounting BS' OR 1=1 --",'2026-2027')),ImportedDegreeProgramNotFound::class,'SQL-like program name cannot expose unrelated rows');
+$empty=new PDO('sqlite::memory:');
+icCheck(listImportedDegreePrograms($empty)===[],'no compatible CSV import table returns an empty list');
+$empty->exec('CREATE TABLE wrong_import(course_code TEXT,title TEXT,program TEXT)');
+icCheck(listImportedDegreePrograms($empty)===[],'incomplete import schema is ignored without breaking managed degree programs');
+icReject(fn()=>getImportedDegreeProgram($pdo,importedProgramKey('Missing BS','2026-2027')),ImportedDegreeProgramNotFound::class,'missing degree rejected without returning other programs');
+echo $failed?"Imported catalog checks failed\n":"Imported catalog checks passed\n";exit($failed?1:0);

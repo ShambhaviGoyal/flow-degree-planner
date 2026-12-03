@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {loadDegreeCatalog} from '../frontend/pages/degree-programs/catalogLoader.js';
+let calls=[];
+const courses=[{id:1,courseCode:'APY 107',credits:3}];
+const legacy=async url=>{calls.push(url);return url.includes('catalog=1')?{programs:[]}:{courses};};
+assert.deepEqual(await loadDegreeCatalog(legacy,'programs.php'),courses);
+assert.equal(calls.length,2);
+calls=[];
+assert.deepEqual(await loadDegreeCatalog(async url=>{calls.push(url);return {courses};},'programs.php'),courses);
+assert.equal(calls.length,1);
+await assert.rejects(loadDegreeCatalog(async()=>({programs:[]}),'programs.php'),/catalog could not be loaded/);
+console.log('PASS: full catalog loads through current API or legacy fallback; invalid responses are reported.');
