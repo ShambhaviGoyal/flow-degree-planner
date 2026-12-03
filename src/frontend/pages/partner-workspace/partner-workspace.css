@@ -1,0 +1,31 @@
+.partner-workspace {
+  min-height: 100vh;
+  padding: clamp(16px, 4vw, 48px);
+  background: linear-gradient(180deg, #fcfcfa, #f3f5f5 40%, #d7e1eb);
+  color: #1b1d28;
+  font-family: Inter, Arial, Helvetica, sans-serif;
+}
+.partner-workspace-header, .partner-workspace-tabs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.partner-workspace-header img { object-fit: contain; }
+.partner-workspace-header h1 { flex: 1; margin: 0; }
+.partner-workspace-card {
+  background: white;
+  border: 1px solid #dfe8f3;
+  border-radius: 14px;
+  padding: clamp(16px, 3vw, 32px);
+}
+.partner-form { display: grid; gap: 12px; max-width: 430px; }
+.partner-form label { display: grid; gap: 6px; }
+.partner-form input, .partner-form select, .partner-form textarea {
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid #cfd8e3;
+  border-radius: 8px;
+  font: inherit;
+}

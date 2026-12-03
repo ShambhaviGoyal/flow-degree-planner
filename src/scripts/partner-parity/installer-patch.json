@@ -1,0 +1,15 @@
+{
+  "baseRevision": "883080cbb19baae4562da82606be7e0df279a097",
+  "oldSha256": "3c4382f595c95734f1076ee4e87b02bb2394d729a4e236b1e18b40afa63898cc",
+  "newSha256": "b504838a0136db7a9deba8d1b685512b68de9d451dbe65a256f2b7286e9d46ce",
+  "previousEntryAssets": [
+    {
+      "js": "./assets/index-CRQZlbWP.js",
+      "css": "./assets/index-BEmQD3Qe.css"
+    }
+  ],
+  "reviewedPrevious": {
+    "backend/controllers/partner-auth/login.php": "c3856582838c3bd39ff561d57fedd94a0d85b5182100e6920f30804a5d99f243",
+    "backend/features/partner-auth/http.php": "4db7b8e511ac253f61956de48aa692f20f3e3941c803f480efed7374edca269b"
+  }
+}

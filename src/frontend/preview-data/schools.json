@@ -1,0 +1,743 @@
+{
+  "buffalo-state": {
+    "edition": "2026\u20132027",
+    "source": "https://undergraduate.catalog.buffalostate.edu/programs/BA-AS-MAT",
+    "courses": [
+      {
+        "courseCode": "MAT 161",
+        "title": "Calculus I",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 162",
+        "title": "Calculus II",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 202",
+        "title": "Introduction to Linear Algebra",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 263",
+        "title": "Calculus III",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 300",
+        "title": "Techniques of Proof",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 301",
+        "title": "Introduction to Group Theory",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 325",
+        "title": "Probability and Statistics",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 417",
+        "title": "Introduction to Real Analysis I",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 491",
+        "title": "Capstone Research in Mathematics",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIS 151",
+        "title": "Computer Programming I",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 241",
+        "title": "Computational Tools for Applied Mathematicians I",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 302",
+        "title": "Abstract Algebra II",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 309",
+        "title": "Combinatorics",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 315",
+        "title": "Differential Equations",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 316",
+        "title": "Intermediate Differential Equations",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 319",
+        "title": "Mathematical Biology",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 322",
+        "title": "Modern Geometry",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 351",
+        "title": "Elementary Theory of Numbers",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 370",
+        "title": "Applied Networks",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 383",
+        "title": "Applied Statistics I",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 404",
+        "title": "Applications of Linear Algebra",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 411",
+        "title": "Complex Variables",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 461",
+        "title": "Numerical Analysis",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 490",
+        "title": "Seminar",
+        "credits": "1-3",
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 495",
+        "title": "Special Project",
+        "credits": "1-3",
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 499",
+        "title": "Independent Study",
+        "credits": "3-12",
+        "prerequisiteStatus": "not-reviewed"
+      }
+    ],
+    "reviewNotes": [
+      "42-credit major: 33 required credits including CIS 151 OR MAT 241, plus three major electives totaling 9 credits.",
+      "General education: 33 credits. All-college electives: 48 credits. Degree total: 120 credits.",
+      "Semester placements are suggestions pending advisor review. Variable-credit options require individual credit selection."
+    ]
+  },
+  "stony-brook": {
+    "edition": "Spring 2027 (2026\u20132027 academic year)",
+    "source": "https://catalog.stonybrook.edu/preview_program.php?catoid=14&poid=1974",
+    "courses": [
+      {
+        "courseCode": "AMS 151",
+        "title": "Applied Calculus I",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "AMS 161",
+        "title": "Applied Calculus II",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "AMS 261",
+        "title": "Applied Calculus III",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 203",
+        "title": "Calculus III with Applications",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 307",
+        "title": "Multivariable Calculus with Linear Algebra",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "AMS 361",
+        "title": "Applied Calculus IV: Differential Equations",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAT 303",
+        "title": "Calculus IV with Applications",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "PHY 131",
+        "title": "Classical Physics I",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "PHY 133",
+        "title": "Classical Physics Laboratory I",
+        "credits": 1,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "PHY 132",
+        "title": "Classical Physics II",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "PHY 134",
+        "title": "Classical Physics Laboratory II",
+        "credits": 1,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CHE 131",
+        "title": "General Chemistry IB",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CHE 133",
+        "title": "General Chemistry Laboratory I",
+        "credits": 1,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CHE 132",
+        "title": "General Chemistry II",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CHE 134",
+        "title": "General Chemistry Laboratory II",
+        "credits": 1,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CHE 152",
+        "title": "Molecular Science I",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CHE 154",
+        "title": "Molecular Science Laboratory I",
+        "credits": 2,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "GEO 102",
+        "title": "The Earth",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MAR 104",
+        "title": "Oceanography",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "BIO 201",
+        "title": "Fundamentals of Biology: Organisms to Ecosystems",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "ATM 201",
+        "title": "Introduction to Climate and Climate Change",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MEC 102",
+        "title": "Engineering Computing and Problem Solving",
+        "credits": 2,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 301",
+        "title": "Probability and Statistics for Civil and Environmental Engineering",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 350",
+        "title": "Numerical Analysis for Civil Engineers",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 260",
+        "title": "Engineering Mechanics",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MEC 363",
+        "title": "Mechanics of Solids",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 364",
+        "title": "Fluid Mechanics for Civil Engineers",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 340",
+        "title": "Civil Engineering Materials Laboratory",
+        "credits": 2,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 341",
+        "title": "Geotechnical Engineering Laboratory",
+        "credits": 2,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 342",
+        "title": "Civil Engineering Hydraulics Laboratory",
+        "credits": 1,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 101",
+        "title": "Introduction to Civil Engineering",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 203",
+        "title": "Autocad Basics",
+        "credits": 1,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 210",
+        "title": "Land Surveying",
+        "credits": 1,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 220",
+        "title": "Civil and Environmental Infrastructure Systems",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 305",
+        "title": "Transportation Systems Analysis I",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 310",
+        "title": "Structural Analysis",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 330",
+        "title": "Introduction to Geotechnical Engineering",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 393",
+        "title": "Construction Engineering, Management, and Technology",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 420",
+        "title": "Hydraulics",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 312",
+        "title": "Steel and Reinforced Concrete Design I",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 320",
+        "title": "Water Supply and Wastewater Treatment Design",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 440",
+        "title": "Senior Design I",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 441",
+        "title": "Senior Design II",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "EST 392",
+        "title": "Engineering Economics",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 300",
+        "title": "Technical Communication",
+        "credits": 1,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "ESE 301",
+        "title": "Engineering Ethics and Societal Impact",
+        "credits": 2,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CME 233",
+        "title": "Ethics and Business Practices for Engineers",
+        "credits": 2,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 306",
+        "title": "Transportation Systems Analysis II",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 355",
+        "title": "Introduction to Data Science and AI for Civil Engineering",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 394",
+        "title": "Sustainability of Building and Infrastructure Systems",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 402",
+        "title": "Introduction to Transportation Planning",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 407",
+        "title": "Transportation Economics",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 410",
+        "title": "Principles of Foundation Engineering",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 411",
+        "title": "Advanced Structural Analysis",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 412",
+        "title": "Steel and Reinforced Concrete Design II",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 414",
+        "title": "Advanced Construction Materials",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 418",
+        "title": "Subsurface Infrastructure",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 423",
+        "title": "Coastal Engineering Planning and Design",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 424",
+        "title": "Stormwater Management & Design",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 426",
+        "title": "Introduction to Environmental Biotechnology",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 432",
+        "title": "Vibration Mechanics",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 436",
+        "title": "Prestressed Concrete Design",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 445",
+        "title": "Environmental Fluid Mechanics",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 446",
+        "title": "Environmental Aquatic Chemistry",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 455",
+        "title": "Renewable Energy Systems",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 476",
+        "title": "Instructional Laboratory Development Practicum",
+        "credits": "0-3",
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 488",
+        "title": "Civil Engineering Internship",
+        "credits": "0-6",
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 491",
+        "title": "Topics in Civil Engineering",
+        "credits": "1-4",
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CIV 499",
+        "title": "Independent Research",
+        "credits": "0-3",
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "AMS 315",
+        "title": "Data Analysis",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "ESG 332",
+        "title": "Materials Science I: Structure and Properties of Materials",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "GEO 315",
+        "title": "Groundwater Hydrology",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "GEO 347",
+        "title": "Remote Sensing",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MEC 393",
+        "title": "Engineering Fluid Mechanics",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "MEC 455",
+        "title": "Applied Stress Analysis",
+        "credits": 3,
+        "prerequisiteStatus": "not-reviewed"
+      }
+    ],
+    "reviewNotes": [
+      "Current catalog replaces older MEC 260/262 and AMS 310 routes with CIV 260 and CIV 301 in its sample plan.",
+      "Course sequences contain alternatives, not cumulative requirements to take every option. Technical electives require 12 credits with additional subject and experiential limits.",
+      "SBC requirements, alternate sequences, variable-credit enrollment, prerequisites, and minimum-grade rules still need full modeling and advisor review."
+    ]
+  },
+  "binghamton": {
+    "edition": "2026\u20132027",
+    "source": "https://catalog.binghamton.edu/preview_program.php?catoid=7&poid=2007",
+    "courses": [
+      {
+        "courseCode": "BIOL 113",
+        "title": "Intro to Cell & Molecular Biology",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "BIOL 114",
+        "title": "Intro to Organisms & Populations Biology",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "BIOL 115",
+        "title": "Intro Biology Lab",
+        "credits": 2,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CHEM 104",
+        "title": "General Chemistry I",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CHEM 105",
+        "title": "General Chemistry II",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CHEM 106",
+        "title": "General Chemistry Laboratory",
+        "credits": 2,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CHEM 107",
+        "title": "General Chemistry I for Chemistry/Biochemistry Majors",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CHEM 108",
+        "title": "General Chemistry II for Chemistry/Biochemistry Majors",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CHEM 111",
+        "title": "Chemical Principles",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CHEM 231",
+        "title": "Organic Chemistry I",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "CHEM 332",
+        "title": "Organic Chemistry II",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "BIOL 311",
+        "title": "Principles of Cell Biology",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "BIOL 332",
+        "title": "Genetics",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "BIOL 401",
+        "title": "Molecular Genetics",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "BIOL 351",
+        "title": "Mechanisms of Evolution",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "BIOL 355",
+        "title": "Ecology",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      },
+      {
+        "courseCode": "BIOL 373",
+        "title": "Ecological Principles & Application",
+        "credits": 4,
+        "prerequisiteStatus": "not-reviewed"
+      }
+    ],
+    "reviewNotes": [
+      "General chemistry uses one of three alternative sequences; not every chemistry option is required.",
+      "Additional requirements include an approved statistics course, 8 math/science elective credits, and 20 upper-level biology elective credits with two qualifying labs.",
+      "Harpur and university requirements, approved elective options, residency, exclusions, and placement-dependent prerequisites still need complete modeling."
+    ]
+  }
+}
