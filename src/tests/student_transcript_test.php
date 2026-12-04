@@ -28,7 +28,7 @@ $pdo->exec('UPDATE courses SET credits = 5 WHERE course_id = 10');
 $expected = [
     'studentName' => 'Test Student',
     'studentUniversityId' => '00001234',
-    'schoolName' => 'University at Buffalo',
+    'schoolName' => '',
     'terms' => [
         ['term' => 'Spring', 'year' => 2026, 'courses' => [
             ['id' => 10, 'courseCode' => 'CSE 115', 'title' => 'Intro', 'credits' => 3.5, 'status' => 'completed', 'grade' => 'B'],

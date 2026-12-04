@@ -18,7 +18,7 @@ for (const flag of [undefined, "0"]) {
     const html = readFileSync(join(output, "index.html"), "utf8");
     const script = html.match(/src="([^\"]+\.js)"/)[1];
     const bundle = readFileSync(join(output, script), "utf8");
-    assert.equal(bundle.includes("Not a UB student or faculty member? Click here"), flag !== "0", "A normal build must retain school login; only an explicit disable may hide it.");
+    assert.equal(bundle.includes("Signing in from a partner school? Click here"), flag !== "0", "A normal build must retain school login; only an explicit disable may hide it.");
   } finally {
     rmSync(output, { recursive: true, force: true });
   }

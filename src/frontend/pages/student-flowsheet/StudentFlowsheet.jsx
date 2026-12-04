@@ -359,10 +359,7 @@ function CourseDetailsDialog({ course, onClose }) {
           <p className="flow-visual-muted">
             Course details come from Flow's shared Course Catalog and, when
             available, advisor-uploaded program information. They are not live{" "}
-            {schoolRuntime
-              ? "university registration records"
-              : "UB HUB records"}
-            .
+            university registration records .
           </p>
         </div>
       </section>
@@ -648,8 +645,7 @@ function RequirementInspector({
             {item.demo ? (
               <p className="flow-v3-demo-disclaimer">
                 Sample elective choices are illustrations only; they are not
-                confirmed {schoolRuntime ? "school" : "UB"} program
-                requirements.
+                confirmed school program requirements.
               </p>
             ) : null}
             {!requirement ? (
@@ -715,7 +711,7 @@ function Metrics({ program, result, allItems, planEntries, demoMode }) {
           <p>
             {demoMode
               ? "Illustrative 120-credit goal · 28 additional sample credits are not shown on the 10-course layout."
-              : `Only credits and grades recorded by Flow can be shown here. This is not an official ${schoolRuntime ? "university" : "UB"} degree audit.`}
+              : `Only credits and grades recorded by Flow can be shown here. This is not an official university degree audit.`}
           </p>
         </div>
         <span className="flow-v3-overview-tag">
@@ -1555,8 +1551,7 @@ export default function StudentFlowsheet() {
 
             <div className="flow-visual-demo-note" role="note">
               <strong>
-                Partial degree catalog — not an official{" "}
-                {schoolRuntime ? "university" : "UB"} audit.
+                Partial degree catalog — not an official university audit.
               </strong>{" "}
               Requirements come from your program; course grades and notes come
               from your personal Flow Degree Plan.

@@ -25,7 +25,7 @@ export function courseRequisiteInfo(rule) {
   )
     return {
       label: "No prerequisites listed",
-      details: "No prerequisites are listed in the reviewed UB catalog entry.",
+      details: "No prerequisites are listed in the reviewed catalog entry.",
     };
   const timing = {
     before: "before this course",

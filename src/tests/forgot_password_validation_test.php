@@ -4,12 +4,12 @@ require_once __DIR__ . '/../backend/features/password-recovery/forgot_password_v
 
 $testCases = [
     [
-        'name' => 'accepts a valid UB email',
+        'name' => 'accepts a valid email',
         'email' => 'student@buffalo.edu',
         'expected' => null,
     ],
     [
-        'name' => 'accepts an uppercase UB domain',
+        'name' => 'accepts an uppercase domain',
         'email' => 'student@BUFFALO.EDU',
         'expected' => null,
     ],
@@ -24,24 +24,24 @@ $testCases = [
         'expected' => 'Email address is required.',
     ],
     [
-        'name' => 'rejects a non-UB email',
+        'name' => 'accepts an email from any school or provider',
         'email' => 'student@gmail.com',
-        'expected' => 'Enter a valid @buffalo.edu email address.',
+        'expected' => null,
     ],
     [
-        'name' => 'rejects a malformed UB email',
+        'name' => 'accepts a subdomain',
+        'email' => 'student@mail.example.edu',
+        'expected' => null,
+    ],
+    [
+        'name' => 'rejects a domain without a dot',
         'email' => 'student@buffalo',
-        'expected' => 'Enter a valid @buffalo.edu email address.',
+        'expected' => 'Enter a valid email address.',
     ],
     [
-        'name' => 'rejects a UB subdomain',
-        'email' => 'student@mail.buffalo.edu',
-        'expected' => 'Enter a valid @buffalo.edu email address.',
-    ],
-    [
-        'name' => 'rejects a misleading domain suffix',
-        'email' => 'student@buffalo.edu.example.com',
-        'expected' => 'Enter a valid @buffalo.edu email address.',
+        'name' => 'rejects a missing @',
+        'email' => 'student.example.com',
+        'expected' => 'Enter a valid email address.',
     ],
 ];
 

@@ -3,7 +3,6 @@
 header('Content-Type: application/json; charset=UTF-8');
 
 $allowedOrigins = [
-    'https://aptitude.cse.buffalo.edu',
     'http://localhost:5173',
     'http://127.0.0.1:5173',
 ];

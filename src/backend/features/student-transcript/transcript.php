@@ -31,7 +31,7 @@ function loadStudentTranscript(PDO $pdo, int $userId): ?array
 
     $school = defined('FLOW_RUNTIME_SCHOOL')
         ? FLOW_SCHOOL_DIRECTORY[FLOW_RUNTIME_SCHOOL]['name']
-        : 'University at Buffalo';
+        : '';
     return [
         'studentName' => trim($student['first_name'] . ' ' . $student['last_name']),
         'studentUniversityId' => $student['university_id'],

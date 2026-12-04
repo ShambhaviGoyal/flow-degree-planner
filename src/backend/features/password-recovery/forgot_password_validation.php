@@ -15,14 +15,7 @@ function validateForgotPasswordEmail($email): ?string
     }
 
     if (filter_var($email, FILTER_VALIDATE_EMAIL) === false) {
-        return 'Enter a valid @buffalo.edu email address.';
-    }
-
-    $atPosition = strrpos($email, '@');
-    $domain = strtolower(substr($email, $atPosition + 1));
-
-    if ($domain !== 'buffalo.edu') {
-        return 'Enter a valid @buffalo.edu email address.';
+        return 'Enter a valid email address.';
     }
 
     return null;

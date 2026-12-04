@@ -141,7 +141,7 @@ export const faqs = [
     audience: "all",
     question: "Where can I get help that Flow cannot give?",
     answer:
-      "Flow covers planning and scheduling. For tutoring, financial aid, accessibility services, career services, or official policy questions, contact your advisor or the University at Buffalo office that handles it. Your advisor can point you to the right one.",
+      "Flow covers planning and scheduling. For tutoring, financial aid, accessibility services, career services, or official policy questions, contact your advisor or the campus office that handles it. Your advisor can point you to the right one.",
   },
   {
     id: "support-program-help",

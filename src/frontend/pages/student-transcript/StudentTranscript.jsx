@@ -159,7 +159,7 @@ export default function StudentTranscript() {
         )}
         <header className="transcript-heading">
           <h1>
-            {transcript
+            {transcript?.schoolName
               ? "UNOFFICIAL " + transcript.schoolName + " Transcript"
               : "Unofficial Transcript"}
           </h1>

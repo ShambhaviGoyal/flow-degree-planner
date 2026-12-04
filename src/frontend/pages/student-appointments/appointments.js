@@ -44,8 +44,8 @@ export function previewAppointments() {
     .value.replace("GMT", "");
   return {
     advisors: [
-      { id: 1, name: "Jordan Lee", email: "jordan@buffalo.edu" },
-      { id: 2, name: "Taylor Morgan", email: "taylor@buffalo.edu" },
+      { id: 1, name: "Jordan Lee", email: "jordan@example.com" },
+      { id: 2, name: "Taylor Morgan", email: "taylor@example.com" },
     ],
     slots: days.slice(1, 6).flatMap((date, index) =>
       [9, 10, 13, 14].map((hour, i) => ({

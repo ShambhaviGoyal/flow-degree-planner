@@ -2,15 +2,15 @@
 
 return [
     'host' => 'localhost',
-    'database' => 'cse442_2026_fall_team_d_db',
-    'username' => 'YOUR UBIT USERNAME',
-    'password' => 'YOUR UB PERSON NUMBER',
+    'database' => 'flow',
+    'username' => 'YOUR DATABASE USERNAME',
+    'password' => 'YOUR DATABASE PASSWORD',
 
     // Address shown as the sender of password-reset emails.
-    'mail_from' => 'YOUR UB EMAIL ADDRESS',
+    'mail_from' => 'noreply@example.com',
 
     // Public reset-password page for this environment.
-    'reset_url' => 'https://aptitude.cse.buffalo.edu/CSE442/2026-Fall/cse-442d/app/#/reset-password',
+    'reset_url' => 'https://your-domain.example/app/#/reset-password',
 
     // Generate with: php -r 'echo bin2hex(random_bytes(32)), PHP_EOL;'
     // Store the real value only in database_information.php.

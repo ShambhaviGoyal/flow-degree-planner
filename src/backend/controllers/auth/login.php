@@ -109,28 +109,6 @@ if (
 }
 
 
-/*
- * Require @buffalo.edu email
- */
-$requiredDomain = "@buffalo.edu";
-
-if (
-    substr(
-        $email,
-        -strlen($requiredDomain)
-    ) !== $requiredDomain
-) {
-
-    http_response_code(400);
-
-    echo json_encode([
-        "success" => false,
-        "message" =>
-            "Please use your @buffalo.edu email."
-    ]);
-
-    exit;
-}
 
 
 /*
@@ -334,7 +312,7 @@ if ($user["role"] === "advisor") {
     if ($user["role"] === "student") {
 
     $redirect =
-        "/CSE442/2026-Fall/cse-442d/app/#/dashboard";
+        "#/dashboard";
 
 } elseif ($user["role"] === "advisor") {
 
@@ -343,12 +321,12 @@ if ($user["role"] === "advisor") {
      * The React login page handles this state.
      */
     $redirect =
-        "/CSE442/2026-Fall/cse-442d/app/#/login";
+        "#/login";
 
 } else {
 
     $redirect =
-        "/CSE442/2026-Fall/cse-442d/app/#/login";
+        "#/login";
 }
 
 

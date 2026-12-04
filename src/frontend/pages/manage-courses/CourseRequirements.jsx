@@ -281,7 +281,7 @@ export default function CourseRequirements({
                 type="url"
                 value={rule.sourceUrl}
                 onChange={(e) => change("sourceUrl", e.target.value)}
-                placeholder="https://catalogs.buffalo.edu/…"
+                placeholder="https://catalog.example.edu/…"
               />
             </label>
           </div>

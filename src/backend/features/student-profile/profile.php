@@ -71,7 +71,7 @@ function saveStudentProfile(PDO $pdo,int $id,array $data,?array $photo=null,bool
         $lock=$pdo->getAttribute(PDO::ATTR_DRIVER_NAME)==='mysql'?' FOR UPDATE':'';
         $q=$pdo->prepare('SELECT student_id,email,university_id FROM students WHERE student_id=?'.$lock);$q->execute([$id]);if(!($identity=$q->fetch(PDO::FETCH_ASSOC)))throw new InvalidArgumentException('Student profile not found.');
         $expected=['email'=>$identity['email'],'ubit'=>explode('@',$identity['email'],2)[0],'universityId'=>$identity['university_id']??''];
-        foreach($data['identity']??[] as $key=>$value)if($value!==$expected[$key])throw new InvalidArgumentException('Your UBIT, UBID and university email cannot be changed here.');
+        foreach($data['identity']??[] as $key=>$value)if($value!==$expected[$key])throw new InvalidArgumentException('Your username, student ID and email cannot be changed here.');
         $x=profileExtension($pdo,$id);if(!$x['available'])throw new RuntimeException('Deploy migration 026 before editing extended profiles.');
         if((int)($x['revision']??0)!==$data['revision'])throw new StudentProfileConflict('Your profile changed in another tab. Reload before saving again.');
         $baseline=readStudentProfile($pdo,$id);

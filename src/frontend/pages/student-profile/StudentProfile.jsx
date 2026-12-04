@@ -188,7 +188,7 @@ export default function StudentProfile() {
                 <p className="small-text">
                   {schoolRuntime
                     ? `Started at ${schoolRuntime.name}:`
-                    : "Started at UB:"}{" "}
+                    : "Started:"}{" "}
                   {profile.startedAt || "Not added"}
                 </p>
                 <p className="small-text">

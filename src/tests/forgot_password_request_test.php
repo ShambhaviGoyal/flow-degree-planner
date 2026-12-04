@@ -39,17 +39,17 @@ $testCases = [
         'expectedOtpRequest' => false,
     ],
     [
-        'name' => 'rejects a non-UB email',
-        'input' => ['email' => 'student@gmail.com'],
+        'name' => 'rejects an email without @',
+        'input' => ['email' => 'student.gmail.com'],
         'expectedSuccess' => false,
-        'expectedMessage' => 'Enter a valid @buffalo.edu email address.',
+        'expectedMessage' => 'Enter a valid email address.',
         'expectedOtpRequest' => false,
     ],
     [
         'name' => 'rejects a malformed email',
         'input' => ['email' => 'student@buffalo'],
         'expectedSuccess' => false,
-        'expectedMessage' => 'Enter a valid @buffalo.edu email address.',
+        'expectedMessage' => 'Enter a valid email address.',
         'expectedOtpRequest' => false,
     ],
 ];

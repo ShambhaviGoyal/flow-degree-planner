@@ -6,7 +6,7 @@ require_once __DIR__ . '/forgot_password_validation.php';
  * Validate a forgot-password request and delegate valid requests to
  * the OTP workflow.
  *
- * Valid UB addresses receive the same public response whether or not
+ * Valid addresses receive the same public response whether or not
  * an account exists. The OTP workflow privately determines whether an
  * email should be sent.
  */

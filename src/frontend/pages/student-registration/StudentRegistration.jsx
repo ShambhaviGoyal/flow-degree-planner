@@ -180,8 +180,8 @@ export default function StudentRegistration({
         )
           found.backupEmail =
             "Enter a valid backup email different from your school email.";
-      } else if (!/^[^\s@]+@buffalo\.edu$/i.test(profile.email.trim()))
-        found.email = "Enter your @buffalo.edu email address.";
+      } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(profile.email.trim()))
+        found.email = "Enter a valid email address.";
       const passwordBytes = new TextEncoder().encode(profile.password).length;
       if (
         passwordBytes < 8 ||
@@ -290,7 +290,7 @@ export default function StudentRegistration({
               [
                 partner
                   ? "Use your school email and enter a backup email for verification."
-                  : "Use your UB email and choose a password with at least 8 characters.",
+                  : "Use your email and choose a password with at least 8 characters.",
                 "Start with your student information.",
                 "Tell us what you’re studying and when you plan to graduate.",
                 "Share the things you’d like to explore. You can skip these for now.",
@@ -376,7 +376,7 @@ export default function StudentRegistration({
                   )}
                   {input(
                     "email",
-                    partner ? "School email address" : "UB email address",
+                    partner ? "School email address" : "Email address",
                     {
                       required: true,
                       type: "email",
@@ -384,7 +384,7 @@ export default function StudentRegistration({
                       maxLength: 254,
                       placeholder: partner
                         ? "Your school email"
-                        : "you@buffalo.edu",
+                        : "you@example.com",
                     },
                   )}
                   {partner &&
@@ -424,13 +424,13 @@ export default function StudentRegistration({
                   <div className="grid">
                     {input(
                       "universityId",
-                      partner ? "School student ID" : "UBID",
+                      partner ? "School student ID" : "Student ID",
                       {
                         required: true,
                         maxLength: 50,
                         placeholder: partner
                           ? "Your school student ID"
-                          : "Your UBID",
+                          : "Your student ID",
                       },
                     )}
                   </div>
@@ -703,7 +703,7 @@ export default function StudentRegistration({
                   </dd>
                   <dt>Preferred name</dt>
                   <dd>{profile.preferredName || "Not provided"}</dd>
-                  <dt>{partner ? "School student ID" : "UBID"}</dt>
+                  <dt>{partner ? "School student ID" : "Student ID"}</dt>
                   <dd>{profile.universityId}</dd>
                   <dt>About you</dt>
                   <dd>{profile.summary || "Not provided"}</dd>

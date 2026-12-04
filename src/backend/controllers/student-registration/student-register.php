@@ -37,7 +37,7 @@ try {
     registrationResponse(422, ['success'=>false,'message'=>$error instanceof JsonException ? 'Submit valid student information.' : $error->getMessage()]);
 } catch (PDOException $error) {
     error_log('Student registration database error: '.$error->getMessage());
-    registrationResponse($error->getCode() === '23000' ? 409 : 503, ['success'=>false,'message'=>$error->getCode() === '23000' ? 'That UBID or email is already associated with another profile.' : 'Unable to save your student information right now.']);
+    registrationResponse($error->getCode() === '23000' ? 409 : 503, ['success'=>false,'message'=>$error->getCode() === '23000' ? 'That student ID or email is already associated with another profile.' : 'Unable to save your student information right now.']);
 } catch (Throwable $error) {
     error_log('Student registration error: '.$error->getMessage());
     registrationResponse(503, ['success'=>false,'message'=>'Unable to save your student information right now.']);

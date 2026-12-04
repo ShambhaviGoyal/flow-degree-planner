@@ -10,8 +10,11 @@ import flowLogo from "../../../assets/images/flow-logo.png";
 import { partnerLoginError, partnerSchools } from "../partner-login/schools.js";
 import { partnerRegistrationRequest } from "../partner-login/registrationApi.js";
 
-const API_BASE =
-  "/CSE442/2026-Fall/cse-442d/backend/controllers/advisor-registration";
+// Sibling backend path, like lib/api.js, so the page works wherever the app is hosted.
+const API_BASE = new URL(
+  "../backend/controllers/advisor-registration",
+  window.location.href,
+).href;
 
 export default function AdvisorRegister({ partner = Boolean(schoolRuntime) }) {
   const [partnerVerified, setPartnerVerified] = useState(false);
@@ -82,19 +85,19 @@ export default function AdvisorRegister({ partner = Boolean(schoolRuntime) }) {
     }
 
     /*
-     * UB email validation
+     * Email validation
      */
     const email = formData.email.trim().toLowerCase();
 
     if (
       partner
         ? partnerLoginError(formData.school, email)
-        : !email.endsWith("@buffalo.edu")
+        : !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
     ) {
       setError(
         partner
           ? partnerLoginError(formData.school, email)
-          : "Please use a valid @buffalo.edu email.",
+          : "Please enter a valid email address.",
       );
 
       return;
@@ -438,7 +441,7 @@ export default function AdvisorRegister({ partner = Boolean(schoolRuntime) }) {
                   name="email"
                   type="email"
                   placeholder={
-                    partner ? "Your school email" : "advisor@buffalo.edu"
+                    partner ? "Your school email" : "advisor@example.com"
                   }
                   value={formData.email}
                   onChange={handleChange}

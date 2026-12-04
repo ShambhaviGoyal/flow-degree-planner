@@ -3,7 +3,6 @@
 header('Content-Type: application/json; charset=UTF-8');
 
 $allowedOrigins = [
-    'https://aptitude.cse.buffalo.edu',
     'http://localhost:5173',
     'http://127.0.0.1:5173',
 ];
@@ -74,19 +73,7 @@ if (filter_var($email, FILTER_VALIDATE_EMAIL) === false) {
     http_response_code(400);
     echo json_encode([
         'success' => false,
-        'message' => 'Please use a valid @buffalo.edu email.',
-    ]);
-    exit;
-}
-
-$atPosition = strrpos($email, '@');
-$domain = strtolower(substr($email, $atPosition + 1));
-
-if ($domain !== 'buffalo.edu') {
-    http_response_code(400);
-    echo json_encode([
-        'success' => false,
-        'message' => 'Please use a valid @buffalo.edu email.',
+        'message' => 'Please enter a valid email address.',
     ]);
     exit;
 }
@@ -288,7 +275,7 @@ $emailSent = sendAdvisorVerificationEmail(
     echo json_encode([
         'success' => true,
         'message' =>
-            'A 6-digit verification code was sent to your @buffalo.edu email.',
+            'A 6-digit verification code was sent to your email.',
     ]);
 
 } catch (Throwable $error) {

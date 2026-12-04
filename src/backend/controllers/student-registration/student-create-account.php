@@ -46,7 +46,7 @@ try {
     error_log('Student account database error: ' . $error->getMessage());
     $duplicate = (string)$error->getCode() === '23000';
     accountResponse($duplicate ? 409 : 503, ['success' => false, 'message' => $duplicate
-        ? 'That email or UBID is already in use. Please log in or use different information.'
+        ? 'That email or student ID is already in use. Please log in or use different information.'
         : 'Unable to create your account right now.']);
 } catch (Throwable $error) {
     error_log('Student account error: ' . $error->getMessage());

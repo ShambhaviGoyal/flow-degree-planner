@@ -6,9 +6,8 @@ function validateStudentAccount(array $input): array
     $email = $input['email'] ?? null;
     $password = $input['password'] ?? null;
     if (!is_string($email) || strlen($email) > 255
-        || !filter_var(trim($email), FILTER_VALIDATE_EMAIL)
-        || !preg_match('/@buffalo\.edu$/i', trim($email))) {
-        throw new InvalidArgumentException('Enter a valid @buffalo.edu email address.');
+        || !filter_var(trim($email), FILTER_VALIDATE_EMAIL)) {
+        throw new InvalidArgumentException('Enter a valid email address.');
     }
     // PASSWORD_DEFAULT currently uses bcrypt, which accepts at most 72 bytes.
     if (!is_string($password) || strlen($password) < 8 || strlen($password) > 72

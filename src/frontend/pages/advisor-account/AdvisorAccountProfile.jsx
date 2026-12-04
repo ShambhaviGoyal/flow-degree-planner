@@ -162,7 +162,9 @@ export default function AdvisorAccountProfile() {
               </div>
               <div>
                 <strong>
-                  {schoolRuntime?.name || "University at Buffalo"}
+                  {schoolRuntime?.name ||
+                    profile.department ||
+                    "Academic advising"}
                 </strong>
                 <p>
                   {profile.email}

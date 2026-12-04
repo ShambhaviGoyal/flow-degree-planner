@@ -16,10 +16,10 @@ function UbForgotPassword() {
     event.preventDefault();
     if (pending) return;
     setFeedback(null);
-    if (!/^[^\s@]+@buffalo\.edu$/i.test(email.trim())) {
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
       setFeedback({
         success: false,
-        message: "Enter a valid @buffalo.edu email address.",
+        message: "Enter a valid email address.",
       });
       return;
     }
@@ -50,7 +50,7 @@ function UbForgotPassword() {
         >
           <h1 id="forgot-heading">Forgot Password</h1>
           <p className="instructions">
-            Enter your @buffalo.edu email to request password recovery.
+            Enter your account email to request password recovery.
           </p>
           <form onSubmit={submit}>
             <div className="form-group">
@@ -61,7 +61,7 @@ function UbForgotPassword() {
                 id="email"
                 name="email"
                 type="email"
-                placeholder="you@buffalo.edu"
+                placeholder="you@example.com"
                 autoComplete="email"
                 required
                 value={email}

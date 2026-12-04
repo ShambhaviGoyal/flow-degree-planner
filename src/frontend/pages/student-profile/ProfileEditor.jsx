@@ -222,14 +222,14 @@ export default function ProfileEditor({ profile, onSaved, onClose }) {
                   maxLength: 254,
                 })}
                 <label>
-                  {schoolRuntime ? "School username" : "UBIT name"}
+                  {schoolRuntime ? "School username" : "Username"}
                   <ValidatedInput
                     value={profile.ubit ?? profile.email.split("@")[0]}
                     readOnly
                   />
                 </label>
                 <label>
-                  {schoolRuntime ? "School student ID" : "UBID"}
+                  {schoolRuntime ? "School student ID" : "Student ID"}
                   <ValidatedInput value={profile.universityId} readOnly />
                 </label>
               </div>
@@ -260,7 +260,7 @@ export default function ProfileEditor({ profile, onSaved, onClose }) {
                 {input(
                   schoolRuntime
                     ? "Date started at your school"
-                    : "Date started at UB",
+                    : "Date started",
                   "startedAt",
                   { type: "date" },
                 )}

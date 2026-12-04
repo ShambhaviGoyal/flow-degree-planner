@@ -15,11 +15,10 @@ function validateStudentRegistration(array $input, string $accountEmail, ?array 
         $data[$key] = trim($value);
     }
     foreach (['firstName','lastName','universityId','email'] as $key) {
-        if ($data[$key] === '') throw new InvalidArgumentException('Name, UBID, and email are required.');
+        if ($data[$key] === '') throw new InvalidArgumentException('Name, student ID, and email are required.');
     }
-    if (!filter_var($data['email'], FILTER_VALIDATE_EMAIL)
-        || !preg_match('/@buffalo\.edu$/i', $data['email'])) {
-        throw new InvalidArgumentException('Enter a valid @buffalo.edu email address.');
+    if (!filter_var($data['email'], FILTER_VALIDATE_EMAIL)) {
+        throw new InvalidArgumentException('Enter a valid email address.');
     }
     if (strcasecmp($data['email'], $accountEmail) !== 0) {
         throw new InvalidArgumentException('Use the email address associated with your login account.');

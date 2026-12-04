@@ -45,7 +45,7 @@ $pdo->exec('DROP TRIGGER fail_tag; CREATE UNIQUE INDEX users_email ON users(emai
 try { saveStudentRegistration($pdo,1,$input,false); checkRegistration(false,'public signup cannot adopt an existing profile'); }
 catch (InvalidArgumentException $e) { checkRegistration(true,'public signup cannot adopt an existing profile'); }
 $signup = array_replace($input, ['email'=>'new@buffalo.edu', 'universityId'=>'99999999', 'password'=>'SecurePass123!']);
-foreach ([['email','person@example.com'], ['email',['bad']], ['password','short'], ['password',str_repeat('x',73)], ['password',"abc\0defghi"], ['password',['bad']]] as [$key,$value]) {
+foreach ([['email','not-an-email'], ['email',['bad']], ['password','short'], ['password',str_repeat('x',73)], ['password',"abc\0defghi"], ['password',['bad']]] as [$key,$value]) {
     try { createStudentAccount($pdo,array_replace($signup,[$key=>$value])); checkRegistration(false,"signup rejects invalid $key"); }
     catch (InvalidArgumentException $e) { checkRegistration(true,"signup rejects invalid $key"); }
 }
