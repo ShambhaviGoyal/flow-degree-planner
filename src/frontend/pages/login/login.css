@@ -204,3 +204,151 @@ body:has(.login-page) {
   outline: 3px solid #53799b;
   outline-offset: 3px;
 }
+.login-container-demo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.login-demo {
+  position: relative;
+  width: min(100%, 430px);
+  padding: 28px 40px;
+  border: 1px solid #c9d8ea;
+  border-radius: 14px;
+  background:
+    radial-gradient(circle at 100% 0, rgb(83 121 155 / 16%), transparent 55%),
+    linear-gradient(160deg, #f5f9fd, #e9f0f8);
+  box-shadow: 0 8px 24px rgb(37 52 78 / 8%);
+  overflow: hidden;
+}
+.login-demo-header {
+  margin-bottom: 18px;
+  text-align: center;
+}
+.login-demo-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #1b1d28;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.login-demo-header h2 {
+  margin: 12px 0 6px;
+  font-size: 22px;
+  letter-spacing: -0.3px;
+  color: #1b1d28;
+}
+.login-demo-header p {
+  margin: 0;
+  color: #5e6d81;
+  font-size: 14px;
+}
+.login-demo-accounts {
+  display: grid;
+  gap: 10px;
+}
+.login-demo-account {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #dfe8f3;
+  border-radius: 12px;
+  background: #fff;
+  color: #1b1d28;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    transform 0.15s,
+    border-color 0.15s,
+    box-shadow 0.15s;
+}
+.login-demo-account:hover:not(:disabled) {
+  transform: translateY(-1px);
+  border-color: #25344e;
+  box-shadow: 0 6px 16px rgb(37 52 78 / 14%);
+}
+.login-demo-account:focus-visible {
+  outline: 3px solid #53799b;
+  outline-offset: 2px;
+}
+.login-demo-account:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+.login-demo-avatar {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+.login-demo-account.is-student .login-demo-avatar {
+  background: linear-gradient(135deg, #53799b, #25344e);
+}
+.login-demo-account.is-advisor .login-demo-avatar {
+  background: linear-gradient(135deg, #8b7bb8, #4b3f72);
+}
+.login-demo-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+.login-demo-role {
+  color: #53799b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.login-demo-account.is-advisor .login-demo-role {
+  color: #6b5b9a;
+}
+.login-demo-text strong {
+  font-size: 15px;
+}
+.login-demo-detail {
+  color: #5e6d81;
+  font-size: 12px;
+}
+.login-demo-arrow {
+  color: #8592a3;
+  font-size: 18px;
+  transition:
+    transform 0.15s,
+    color 0.15s;
+}
+.login-demo-account:hover:not(:disabled) .login-demo-arrow {
+  transform: translateX(3px);
+  color: #1b1d28;
+}
+.login-demo-note {
+  margin: 12px 0 0;
+  color: #8592a3;
+  font-size: 12px;
+  text-align: center;
+}
+@media (prefers-reduced-motion: reduce) {
+  .login-demo-account,
+  .login-demo-arrow {
+    transition: none;
+  }
+}
+@media (max-width: 600px) {
+  .login-demo {
+    padding: 24px;
+  }
+}

@@ -14,6 +14,25 @@ import {
 import { partnerLoginError, partnerSchools } from "../partner-login/schools.js";
 
 const partnerEnabled = import.meta.env.VITE_PARTNER_SCHOOLS !== "0";
+// Public demo builds (VITE_DEMO=1) offer ready-made accounts with sample data.
+const demoAccounts =
+  import.meta.env.VITE_DEMO === "1"
+    ? [
+        {
+          role: "student",
+          email: "alex.morgan@flowdemo.app",
+          name: "Alex Morgan",
+          detail: "Junior, Accounting",
+        },
+        {
+          role: "advisor",
+          email: "taylor.brooks@flowdemo.app",
+          name: "Taylor Brooks",
+          detail: "Academic advisor",
+        },
+      ]
+    : null;
+const demoPassword = "FlowDemo2026!";
 
 function takeLogoutNotice() {
   try {
@@ -36,6 +55,8 @@ export default function Login({ partner = Boolean(schoolRuntime) }) {
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
   const [pending, setPending] = useState(false);
+  const [demoRole, setDemoRole] = useState("");
+  const showDemo = Boolean(demoAccounts) && !partner;
   const [error, setError] = useState("");
   const [notice, setNotice] = useState(takeLogoutNotice);
   async function submit(event) {
@@ -72,17 +93,16 @@ export default function Login({ partner = Boolean(schoolRuntime) }) {
       }
       return;
     }
-    if (!/^[^\s@]+@buffalo\.edu$/i.test(email.trim())) {
-      setError("Please use your @buffalo.edu email.");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+      setError("Please enter a valid email address.");
       return;
     }
+    await signIn({ email: email.trim().toLowerCase(), password, role });
+  }
+  async function signIn(credentials) {
     setPending(true);
     try {
-      const result = await requestLogin({
-        email: email.trim().toLowerCase(),
-        password,
-        role,
-      });
+      const result = await requestLogin(credentials);
       const destination = destinationAfterLogin(
         result.role,
         requestedDestination,
@@ -106,7 +126,11 @@ export default function Login({ partner = Boolean(schoolRuntime) }) {
         <img src={logo} alt="Flow" />
       </a>
 
-      <main className="login-container">
+      <main
+        className={
+          "login-container" + (showDemo ? " login-container-demo" : "")
+        }
+      >
         <form className="login-card" onSubmit={submit}>
           <h1>{partner ? "School login" : "Welcome Back"}</h1>
 
@@ -180,7 +204,7 @@ export default function Login({ partner = Boolean(schoolRuntime) }) {
                 ? partnerSchools[school]
                   ? "you@" + partnerSchools[school].domain
                   : "Your school email"
-                : "you@buffalo.edu"
+                : "you@example.com"
             }
             autoComplete="email"
           />
@@ -265,7 +289,7 @@ export default function Login({ partner = Boolean(schoolRuntime) }) {
               </a>
               {" · "}
               <a className="login-back-to-ub" href={ubLoginUrl}>
-                Back to UB login
+                Back to main login
               </a>
             </p>
           ) : (
@@ -281,11 +305,63 @@ export default function Login({ partner = Boolean(schoolRuntime) }) {
           {!partner && partnerEnabled && (
             <p className="signup-text">
               <a href="#/school-login">
-                Not a UB student or faculty member? Click here
+                Signing in from a partner school? Click here
               </a>
             </p>
           )}
         </form>
+        {showDemo && (
+          <aside className="login-demo" aria-labelledby="login-demo-title">
+            <div className="login-demo-header">
+              <span className="login-demo-badge">Live demo</span>
+              <h2 id="login-demo-title">Explore Flow in one click</h2>
+              <p>No sign-up needed. Pick an account to look around.</p>
+            </div>
+            <div className="login-demo-accounts">
+              {demoAccounts.map((account) => (
+                <button
+                  key={account.role}
+                  type="button"
+                  className={"login-demo-account is-" + account.role}
+                  disabled={pending}
+                  aria-label={`Sign in as demo ${account.role} ${account.name}`}
+                  onClick={() => {
+                    if (pending) return;
+                    setError("");
+                    setNotice("");
+                    setRole(account.role);
+                    setDemoRole(account.role);
+                    signIn({
+                      email: account.email,
+                      password: demoPassword,
+                      role: account.role,
+                    });
+                  }}
+                >
+                  <span className="login-demo-avatar" aria-hidden="true">
+                    {account.name
+                      .split(" ")
+                      .map((part) => part[0])
+                      .join("")}
+                  </span>
+                  <span className="login-demo-text">
+                    <span className="login-demo-role">{account.role}</span>
+                    <strong>{account.name}</strong>
+                    <span className="login-demo-detail">
+                      {pending && demoRole === account.role
+                        ? "Signing in…"
+                        : account.detail}
+                    </span>
+                  </span>
+                  <span className="login-demo-arrow" aria-hidden="true">
+                    →
+                  </span>
+                </button>
+              ))}
+            </div>
+            <p className="login-demo-note">Sample data · resets regularly</p>
+          </aside>
+        )}
       </main>
     </div>
   );
