@@ -1,0 +1,9 @@
+.git
+node_modules
+src/app
+src/tests
+src/docs
+docs
+**/.DS_Store
+src/backend/config/database_information.php
+src/backend/config/flow_ai_config.php

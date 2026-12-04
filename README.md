@@ -2,6 +2,10 @@
 
 Flow is a full-stack web platform that helps college students plan their degree and stay on track to graduate. Instead of jumping between the degree audit, course catalog, spreadsheets, and advising notes, students and advisors get one place to see where a student is, what's left, and how to get to graduation.
 
+## Live demo
+
+Try Flow with the one-click demo accounts on the login page: a student and an advisor. Demo data resets whenever the server restarts. The first visit after a quiet period can take up to a minute while the free server wakes up.
+
 ## Features
 
 **For students**
@@ -66,6 +70,17 @@ npm run build
 ```
 
 This generates `src/app/`. To test it locally, open `http://127.0.0.1:8080/app/#/login`. To deploy, upload `src/app/`, `src/backend/`, and `src/assets/` to your web server, keeping their folder names.
+
+### Demo with Docker
+
+The `Dockerfile` builds a self-contained demo: React frontend, PHP backend on Apache, and MySQL 8.4 in one container, seeded with a sample Accounting program, a student, and an advisor.
+
+```sh
+docker build -t flow-demo .
+docker run -p 8080:10000 -e GROQ_API_KEY=your-key flow-demo
+```
+
+Open `http://localhost:8080`. `GROQ_API_KEY` is optional; without it, Flow AI is unavailable. See `deploy/` for the database build and seed scripts.
 
 ### Tests
 
