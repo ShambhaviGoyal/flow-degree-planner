@@ -29,7 +29,6 @@ def package(output):
         add(name,(ROOT/'src'/name).read_bytes())
     (output/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
     shutil.copyfile(ROOT/'src/scripts/install-advising-messages.php',output/'install.php')
-    shutil.copyfile(ROOT/'src/docs/advising-messages-backend-288.md',output/'README.md')
     with zipfile.ZipFile(str(output)+'.zip','w',zipfile.ZIP_DEFLATED) as z:
         for f in sorted(output.rglob('*')):
             if f.is_file():z.write(f,Path(output.name)/f.relative_to(output))

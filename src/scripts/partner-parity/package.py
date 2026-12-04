@@ -151,7 +151,6 @@ return [
         manifest['outstanding']=[]
         manifest['validation']=report
     shutil.copy2(SOURCE/'src/database/partner-parity/schools.sql',output/'schools-registry.sql')
-    shutil.copy2(SOURCE/'src/docs/partner-parity/deployment.md',output/'DEPLOYMENT.md')
     manifest['files']={str(p.relative_to(output)):hashlib.sha256(p.read_bytes()).hexdigest() for p in output.rglob('*') if p.is_file()}
     (output/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
     return manifest

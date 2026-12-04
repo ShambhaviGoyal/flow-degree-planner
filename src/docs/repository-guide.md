@@ -66,7 +66,7 @@ The profile resolves the student through the signed-in student's user_id or veri
 
 ## Deployment
 
-Build locally. Upload the contents of src/app, src/backend, and src/assets as app/, backend/, and assets/ in the team web directory. Keep the server's credentials under backend/config/database_information.php. Configure reset_url to end in /app/#/reset-password. Open /CSE442/2026-Fall/cse-442d/app/#/login. Do not upload node_modules or run Vite on Aptitude. The old student-register build directory and old page URLs are retired.
+Build locally. Upload the contents of src/app, src/backend, and src/assets as app/, backend/, and assets/ in your web root. Keep the server's credentials under backend/config/database_information.php. Configure reset_url to end in /app/#/reset-password, then open /app/#/login. Do not upload node_modules or run Vite on the server. For a self-contained demo, use the Dockerfile at the repository root (see the README).
 
 ## Checks
 
@@ -79,7 +79,5 @@ Run `npm run build`, `npm run format:check`, and `npm run test:php`. PHP integra
 - Courses, flowsheet, advising, career tools, logout, and remember-me remain placeholders.
 - Advisor/admin login roles have no dashboard pages yet; React explains this after sign-in.
 - Recovery still needs account-scoped code verification and failed-attempt enforcement.
-
-Keep task branches and PRs scoped according to the course guidelines. This migration changes team frontend and API contracts, so review it together before deployment.
 
 The default entry is login. Original page navigation and wording are preserved. No added site navigation, homepage, or separate sign-up page is included.
