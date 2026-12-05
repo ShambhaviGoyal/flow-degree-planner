@@ -4,6 +4,8 @@ Flow is a full-stack web platform that helps college students plan their degree 
 
 ## Live demo
 
+**[flow-degree-planner.onrender.com](https://flow-degree-planner.onrender.com/)**
+
 Try Flow with the one-click demo accounts on the login page: a student and an advisor. Demo data resets whenever the server restarts. The first visit after a quiet period can take up to a minute while the free server wakes up.
 
 ## Features

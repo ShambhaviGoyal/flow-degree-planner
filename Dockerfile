@@ -52,6 +52,8 @@ RUN rm -rf /var/www/html && mkdir -p /var/www/html \
  && rm -f /var/www/html/backend/config/*.example
 COPY --from=frontend /build/src/app /var/www/html/app
 COPY src/assets /var/www/html/assets
+# Relative redirect from / to the app, so it works behind any proxy or port.
+COPY deploy/index.html /var/www/html/index.html
 RUN chown -R www-data:www-data /var/www/html
 
 ENV PORT=10000
